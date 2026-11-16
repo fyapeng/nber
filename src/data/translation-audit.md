@@ -1,7 +1,7 @@
 # Translation Audit
 
-- Generated at: `2026-11-09T13:14:06Z`
-- Paper count: `21`
+- Generated at: `2026-11-16T13:02:50Z`
+- Paper count: `31`
 - Glossary version: `econ-zh-v7-f0ad525007`
 - Suspect translation hits: `0`
 - Preferred-term misses: `0`
@@ -35,32 +35,45 @@ No structural translation quality warnings were found.
 
 | Fragment | Papers |
 | --- | --- |
-| Airbnb | w35989 |
-| Boehm | w36004 |
-| Coarsened Exact Matching | w35989 |
-| Diffidence | w36001 |
-| GBV | w35986 |
-| Kroner | w36004 |
-| Lucas Tree | w36001 |
-| Marine Degree Days | w35994 |
-| Markowitz | w35988 |
-| Medicare Part | w35997 |
-| MMP | w36004 |
-| MOUD | w35997 |
-| NET | w35987 |
-| NET Center | w35987 |
-| NP-hard | w35993 |
-| p-hacking | w35999 |
-| precautionary augment | w36001 |
-| RCTs | w35999 |
-| Set | w35997 |
-| ShotSpotter | w36005 |
-| Stanford Task Network | w35987 |
-| TaskNet | w35987 |
-| Treatment Episode Data | w35997 |
-| USD PPP | w35991 |
-| ZIP | w35989 |
-| ZLB | w35985 |
+| ACA | w36020 |
+| alpha-gal syndrome | w36025 |
+| Bill Act | w36034 |
+| boll weevil | w36031 |
+| CSLs | w36015 |
+| DSGE | w36016 |
+| feppml | w36017 |
+| fereg | w36017 |
+| FixedEffectModels.jl | w36017 |
+| fixest | w36017 |
+| Friedman-Savage | w36010 |
+| GLFixedEffectModels.jl | w36017 |
+| HRS | w36020 |
+| HRSA | w36006 |
+| ICE | w36026 |
+| IFC | w36022 |
+| Julia | w36017 |
+| Krylov | w36017 |
+| LMIC | w36029 |
+| LMICs | w36029 |
+| Lucas | w36022 |
+| Lyft | w36013 |
+| MDPNP | w36006 |
+| Medicare | w36006 |
+| NGOs | w36012 |
+| OBBBA | w36034 |
+| One Big Beautiful | w36034 |
+| Phelps | w36008 |
+| Phelps-Winter | w36008 |
+| ppmlhdfe | w36017 |
+| private foreign hurdle | w36022 |
+| PyFixest | w36017 |
+| Python | w36017 |
+| Reading First | w36018 |
+| reghdfe | w36017 |
+| RMP | w36006 |
+| Social Security Administration | w36031 |
+| Stata | w36017 |
+| Winter | w36008 |
 
 ## Maintenance Notes
 
