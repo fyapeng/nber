@@ -1,7 +1,7 @@
 [
   {
     "batch_date": "2026-11-23",
-    "last_updated": "2026-11-23T15:10:28Z",
+    "last_updated": "2026-11-23T22:08:35Z",
     "paper_count": 24,
     "papers": [
       {
@@ -24,7 +24,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36040",
@@ -43,7 +43,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36060",
@@ -64,7 +64,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36057",
@@ -85,7 +85,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36041",
@@ -106,7 +106,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36038",
@@ -128,7 +128,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36043",
@@ -151,7 +151,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36048",
@@ -171,7 +171,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36055",
@@ -192,7 +192,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36053",
@@ -212,7 +212,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36050",
@@ -232,7 +232,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36049",
@@ -254,7 +254,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36045",
@@ -274,7 +274,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36046",
@@ -294,7 +294,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36044",
@@ -319,7 +319,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36056",
@@ -339,7 +339,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36054",
@@ -362,7 +362,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36047",
@@ -382,7 +382,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36058",
@@ -404,7 +404,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36042",
@@ -424,7 +424,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36037",
@@ -433,7 +433,7 @@
         "authors": [
           "Nano Barahona",
           "Natalia Fabra",
-          "Imelda Imelda",
+          "Imelda",
           "Juan-Pablo Montero"
         ],
         "abstract": "Low Emission Zones (LEZs), which exclude polluting vehicles from parts of a city, are spreading. Yet how their design affects welfare is poorly understood. Unlike price instruments, LEZs ration access inefficiently, imposing costs on inframarginal drivers of restricted vehicles. In our model, welfare is quasi-convex in LEZ size, yielding bang-bang principles: LEZs should be as large as possible or not implemented at all; cleaner vehicles (e.g., hybrids) could be exempt as transition technologies but later restricted, which may require planner commitment. Using new-car purchases, we find Madrid’s LEZ shifted buyers toward cleaner cars, but the surplus losses of switchers and inframarginal drivers exceeded emission savings.",
@@ -446,7 +446,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36039",
@@ -466,7 +466,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36051",
@@ -487,7 +487,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       },
       {
         "id": "w36059",
@@ -508,7 +508,7 @@
         },
         "translation_error": null,
         "translation_prompt_version": "econ-zh-v7-f0ad525007",
-        "fetched_at": "2026-11-23T15:10:28Z"
+        "fetched_at": "2026-11-23T22:08:35Z"
       }
     ]
   },
