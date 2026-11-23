@@ -1,7 +1,7 @@
 # Translation Audit
 
-- Generated at: `2026-11-16T13:02:50Z`
-- Paper count: `31`
+- Generated at: `2026-11-23T15:10:28Z`
+- Paper count: `24`
 - Glossary version: `econ-zh-v7-f0ad525007`
 - Suspect translation hits: `0`
 - Preferred-term misses: `0`
@@ -35,45 +35,27 @@ No structural translation quality warnings were found.
 
 | Fragment | Papers |
 | --- | --- |
-| ACA | w36020 |
-| alpha-gal syndrome | w36025 |
-| Bill Act | w36034 |
-| boll weevil | w36031 |
-| CSLs | w36015 |
-| DSGE | w36016 |
-| feppml | w36017 |
-| fereg | w36017 |
-| FixedEffectModels.jl | w36017 |
-| fixest | w36017 |
-| Friedman-Savage | w36010 |
-| GLFixedEffectModels.jl | w36017 |
-| HRS | w36020 |
-| HRSA | w36006 |
-| ICE | w36026 |
-| IFC | w36022 |
-| Julia | w36017 |
-| Krylov | w36017 |
-| LMIC | w36029 |
-| LMICs | w36029 |
-| Lucas | w36022 |
-| Lyft | w36013 |
-| MDPNP | w36006 |
-| Medicare | w36006 |
-| NGOs | w36012 |
-| OBBBA | w36034 |
-| One Big Beautiful | w36034 |
-| Phelps | w36008 |
-| Phelps-Winter | w36008 |
-| ppmlhdfe | w36017 |
-| private foreign hurdle | w36022 |
-| PyFixest | w36017 |
-| Python | w36017 |
-| Reading First | w36018 |
-| reghdfe | w36017 |
-| RMP | w36006 |
-| Social Security Administration | w36031 |
-| Stata | w36017 |
-| Winter | w36008 |
+| AEA | w36044 |
+| AlphaFold2 | w36045 |
+| bang-bang | w36037 |
+| CFO | w36057 |
+| Duke | w36057 |
+| Federal Reserve CFO | w36057 |
+| LARC | w36059 |
+| LED | w36060 |
+| LEZ | w36037 |
+| LEZs | w36037 |
+| LLM | w36057 |
+| Medicare | w36042 |
+| Medicare Advantage | w36042 |
+| movers design | w36059 |
+| OCs | w36059 |
+| OPEC | w36058 |
+| RCT Registry | w36044 |
+| Survey | w36057 |
+| Tether | w36056 |
+| UIP | w36052 |
+| wealth-to-dividend ratio | w36046 |
 
 ## Maintenance Notes
 
