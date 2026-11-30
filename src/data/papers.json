@@ -1,508 +1,525 @@
 [
   {
-    "id": "w36052",
-    "title": "Long-run Uncovered Interest Parity in Emerging Markets",
-    "title_cn": "新兴市场的长期未抵补利率平价",
+    "id": "w36070",
+    "title": "Eliminating Limits: How Removing Asset and Income Tests Affects Older Households’ SNAP Participation",
+    "title_cn": "取消限制：取消资产与收入审查如何影响老年家庭的 SNAP 参与",
     "authors": [
-      "Alessandro Rebucci",
-      "Sinem Yagmur Toraman",
-      "Giorgio Valente",
-      "Nicolò Capirone"
+      "Melissa McInerney",
+      "Melinda S. Morrill",
+      "De Fen Hsu"
     ],
-    "abstract": "Uncovered interest parity (UIP) tends to hold at long horizons for advanced-economy currencies. Whether it holds in emerging markets remains a more open question. We show it does not, and that sovereign credit risk can explain the failure. Using monthly zero-coupon local-currency yield curves for all emerging market currencies for which they are available from 2000 to 2025, we find that the slope of long-horizon UIP regressions is well below one at the five-year maturity for emerging market currencies, while unity cannot be rejected for G10 currencies. However, when we augment these regressions with sovereign CDS spreads, this slope rises to values statistically indistinguishable from one for floating emerging market currencies. The correction works best for currencies whose credit risk is most variable. A no-arbitrage asset pricing framework guides the specification of the regressions and the interpretation of the results.",
-    "abstract_cn": "未抵补利率平价（UIP）在发达经济体货币的长期限上往往成立。它在新兴市场是否成立仍是一个更开放的问题。我们表明其并不成立，并指出主权信用风险可以解释这一失灵。利用2000年至2025年所有可获得数据的新兴市场货币的月度本币零息收益率曲线，我们发现，对于新兴市场货币，长期限UIP回归在五年期限上的斜率明显低于1，而对G10货币则不能拒绝斜率为1。然而，当我们在这些回归中加入主权CDS利差后，对于浮动汇率新兴市场货币，该斜率上升至与1在统计上无法区分的数值。这一修正对信用风险波动最大的货币效果最好。一个无套利资产定价框架指导了回归的设定和结果的解释。",
-    "url": "https://www.nber.org/papers/w36052",
-    "public_date": "2026-11-23",
+    "abstract": "One in five older households with gross income below 115% FPL have assets exceeding the federal SNAP limit. Most states have an additional eligibility pathway with looser criteria. Our simulations show these Broad-Based Categorical Eligibility (BBCE) expansions nearly double eligibility among older households. Leveraging staggered state adoptions, we find expansions increase older household SNAP participation by 25%. We find no evidence of increased participation among households eligible under federal rules. Rather, the largest relative impacts are among households with gross income of 115-200% FPL, most of whom are eligible only under BBCE. These results suggest expanded eligibility drives participation gains.",
+    "abstract_cn": "五分之一的总收入低于联邦贫困线（FPL）115% 的老年家庭，其资产超过联邦 SNAP 资产上限。多数州还设有另一条标准更宽松的资格路径。我们的模拟显示，这些广泛类别资格（BBCE）扩展使老年家庭中符合资格的比例几乎翻倍。利用各州交错采纳这一政策变化，我们发现扩展使老年家庭的 SNAP 参与率提高 25%。我们未发现联邦规则下符合资格的家庭参与率上升的证据。相反，相对影响最大的是总收入在 FPL 115%—200% 的家庭，其中大多数仅在 BBCE 下符合资格。这些结果表明，资格范围扩大推动了参与率上升。",
+    "url": "https://www.nber.org/papers/w36070",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36040",
-    "title": "The Emergence of a National Capital Market,1870–1940",
-    "title_cn": "全国性资本市场的兴起，1870—1940",
+    "id": "w36081",
+    "title": "External Stakeholders and the Rigor of Entrepreneurial Experimentation",
+    "title_cn": "外部利益相关者与创业实验的严谨性",
     "authors": [
-      "Pawel Janas"
+      "Jennifer L. Kao",
+      "Abhishek Nagaraj"
     ],
-    "abstract": "This article documents the integration of the American capital market with the first long-run, geolocated, firm-level record of the asset holdings of large institutional investors: over 100,000 holdings of life insurers, 1870–1940. Between 1880 and 1890 the mean distance of insurers’ bonds from home more than doubled and their home-state share fell from over half to under a quarter. The shift occurred within firms, across bond classes and charters. Mortgage lending was national wherever state law permitted it. Integration was largely complete by 1890.",
-    "abstract_cn": "本文利用大型机构投资者资产持有的首个长期、带地理定位、企业层面记录——1870—1940 年间寿险公司超过 10 万笔持仓——记录了美国资本市场的一体化。1880—1890 年间，保险公司所持债券距其本部的平均距离增加了一倍以上，其本州份额从超过一半降至不足四分之一。这一转变发生在企业内部，并跨债券类别和公司特许类型出现。只要州法律允许，抵押贷款便是全国性的。到 1890 年，一体化已基本完成。",
-    "url": "https://www.nber.org/papers/w36040",
-    "public_date": "2026-11-23",
+    "abstract": "Startups rely on early-stage experimentation to establish the value of their ideas. They must choose between cheaper but less rigorous tests that confirm optimistic priors and more rigorous tests that better reveal their venture’s potential. Building on the recent Bayesian Entrepreneurship literature, we investigate the extent to which the rigor of these experiments depends on the degree to which external stakeholders, who are less optimistic than founders, can influence startup decision-making. We examine this prediction in the biopharmaceutical industry, where startups can choose between more vs. less rigorous clinical trials to assess product safety and efficacy. Leveraging detailed data on clinical trial rigor and a difference-indifferences design, we show that following the entry of a venture capital firm, startups conduct more rigorous trials. These patterns do not appear to be fully explained by easing capital constraints, variation in regulatory requirements, or practical and ethical constraints on trial design. Consistent with Bayesian Entrepreneurship, the shift towards rigor varies with factors that shape the gap between founder and investor priors: product novelty, competition, and investor specialization. Our results highlight the endogenous nature of startup experimentation: external stakeholders shape not only whether startups experiment but how rigorously they test their ideas.",
+    "abstract_cn": "初创企业依赖早期实验来确定其想法的价值。它们必须在成本较低但严谨性不足、用于证实乐观先验的检验，与更严谨、能更好揭示企业潜力的检验之间做出选择。基于近期贝叶斯创业研究文献，我们考察这些实验的严谨程度在多大程度上取决于外部利益相关者影响初创企业决策的程度，而这些外部利益相关者比创始人更不乐观。我们在生物制药行业检验这一预测；在该行业中，初创企业可以在严谨程度较高与较低的临床试验之间选择，以评估产品安全性和有效性。利用关于临床试验严谨程度的详细数据和双重差分设计，我们发现，在风险投资公司进入后，初创企业会开展更严谨的试验。这些模式似乎不能完全由资本约束缓解、监管要求差异，或试验设计上的实践与伦理约束来解释。与贝叶斯创业研究一致，向更严谨实验的转变会随塑造创始人与投资者先验差距的因素而变化：产品新颖性、竞争和投资者专业化。我们的结果凸显了初创企业实验的内生性：外部利益相关者不仅影响初创企业是否进行实验，也影响其检验自身想法的严谨程度。",
+    "url": "https://www.nber.org/papers/w36081",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36060",
-    "title": "Light Pollution: Effects on Sleep, Work, and Mental Health",
-    "title_cn": "光污染：对睡眠、工作与心理健康的影响",
+    "id": "w36072",
+    "title": "Union Earnings Gaps and Membership Dynamics",
+    "title_cn": "工会工资差距与会员动态",
     "authors": [
-      "Joan Costa-i-Font",
-      "Janet Currie",
-      "Soodeh Saberian"
+      "Henry S. Farber",
+      "Stephen Machin"
     ],
-    "abstract": "This study examines the impact of artificial streetlights on sleep, as well as downstream effects on mental health, absenteeism, and physical activity. We exploit variation resulting from the replacement of traditional sodium streetlights with light-emitting diode (LED) lights in Burnaby, British Columbia, Canada. Using data from the Canadian Community Health Survey, we examine discontinuities in difficulty sleeping at the municipal border with Vancouver, which did not adopt new lighting. We also estimate a within-Burnaby model exploiting the rollout of LED lights across neighborhoods, and a difference-in-differences design using matched Vancouver and Burnaby neighborhoods. The estimates show that conversion reduces difficulty sleeping immediately, and that improvements in mental health, absenteeism, and physical activity follow with a lag of two to three years. The largest gains occur with warmer-toned LEDs that more closely mimic natural light.",
-    "abstract_cn": "本研究考察人工路灯对睡眠的影响，以及其对心理健康、缺勤和身体活动的下游效应。我们利用加拿大不列颠哥伦比亚省本拿比市将传统钠灯路灯替换为发光二极管（LED）灯所产生的变化。使用加拿大社区健康调查数据，我们考察在与未采用新照明的温哥华接壤的市界处入睡困难的不连续性。我们还估计了一个本拿比市内模型，利用 LED 灯在各社区逐步推广所带来的变化，并使用匹配的温哥华与本拿比社区构建双重差分设计。估计结果显示，照明转换会立即减少入睡困难，而心理健康、缺勤和身体活动的改善则在两到三年后滞后出现。最大的改善出现在更接近自然光的暖色调 LED 灯情形下。",
-    "url": "https://www.nber.org/papers/w36060",
-    "public_date": "2026-11-23",
+    "abstract": "This paper revisits estimation of the union-nonunion earnings gap based on the experience of job losers in the 1994-2024 Displaced Workers Survey (DWS). A central focus is placed on earnings changes associated with union status changes for full-time private sector job losers who find a new full-time private sector job. An important feature of the analysis is that we directly account for classification error in union status in order to correct the attenuation of estimates of the earnings gap. This is particularly serious when measuring earnings changes associated with union status changes in longitudinal data. Two results are highlighted. First, in the low union environment in the U.S., losers of union jobs are surprisingly likely to be union members in their new job (on the order of 60 percent). Second, estimated difference-in-difference union earnings gaps that account for classification error are substantial but asymmetric among union joiners and leavers. Union leavers suffer a substantial earnings loss relative to union stayers of about 28 percent, while union joiners enjoy a 19 percent earnings gain relative to those who remain nonunion.",
+    "abstract_cn": "本文基于1994—2024年失业工人调查（DWS）中失业者的经历，重新审视工会成员与非工会成员收入差距的估计。分析的核心关注点是：对于失去全职私营部门工作并找到新的全职私营部门工作的劳动者，其工会身份变化所伴随的收入变化。本分析的一个重要特征是，我们直接考虑工会身份的分类误差，以校正收入差距估计中的衰减偏误；在纵向数据中测量与工会身份变化相关的收入变化时，这一问题尤为严重。本文突出两点结果。第一，在美国工会覆盖率较低的环境下，失去工会工作的人在新工作中仍为工会成员的可能性出人意料地高，约为60%。第二，考虑分类误差后，采用双重差分估计的工会收入差距仍然显著，但在加入工会者与离开工会者之间呈不对称性。离开工会者相对于留在工会者遭受约28%的显著收入损失，而加入工会者相对于保持非工会身份者则获得约19%的收入增长。",
+    "url": "https://www.nber.org/papers/w36072",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36057",
-    "title": "CFOs Meet LLMs",
-    "title_cn": "CFO 与大型语言模型相遇",
+    "id": "w36073",
+    "title": "Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance",
+    "title_cn": "不确定性与不完全保险下纵向一体化的竞争效应",
     "authors": [
-      "John R. Graham",
-      "Campbell R. Harvey",
-      "Manish Jha"
+      "Ali Hortaçsu",
+      "Keisuke Ito",
+      "Eric Richert"
     ],
-    "abstract": "Business sentiment is closely watched, but measurement is slow and costly: surveys reach a limited number of firms, arrive periodically, and take time to field and compile. We show that large language models hold the potential to address some of these shortcomings. We prompt an LLM to role-play as the CFO of a specific company on a specific date, for every public-company CFO who responded to the Duke–Federal Reserve CFO Survey from 2002- 2025. We find that LLM-generated forecasts reasonably match the cross-section of CFO expectations, with accuracy increasing with the amount of information provided to the LLM. We discuss the potential as well as the hurdles to using digital twins to mimic individual decision-makers.",
-    "abstract_cn": "企业信心受到密切关注，但其测度缓慢且成本高昂：调查只能覆盖有限数量的企业，周期性发布，且实地开展和汇总都需要时间。我们表明，大语言模型有望弥补其中一些不足。对于 2002—2025 年间回应杜克—美联储 CFO 调查（Duke–Federal Reserve CFO Survey）的每一位上市公司 CFO，我们提示一个 LLM 扮演某一特定日期、某一特定公司的 CFO。我们发现，LLM 生成的预测能在相当程度上匹配 CFO 预期的横截面分布，且准确度随提供给 LLM 的信息量增加而提高。我们讨论了使用数字孪生模拟个体决策者的潜力与障碍。",
-    "url": "https://www.nber.org/papers/w36057",
-    "public_date": "2026-11-23",
+    "abstract": "Vertical integration is often thought to mitigate market power in electricity markets, since integrated generators serving retail demand have less incentive to raise wholesale prices. We show integration can be anti-competitive when firms are risk averse and limited to standard forward contracts, which hedge fixed quantities and incompletely insure demand shocks. To hedge retail obligations, integrated firms buy forward contracts, creating an incentive to raise wholesale price. Using unit-hour auction data, we find integrated firms hold large long positions and bid less competitively than generation-only rivals. Recently introduced load-following contracts allow hedging of quantity risk, intensify competition, and raise welfare.",
+    "abstract_cn": "纵向一体化通常被认为能够缓解电力市场中的市场势力，因为服务零售需求的一体化发电商提高批发价格的激励较弱。我们表明，当企业风险厌恶且只能使用标准的远期合约时，一体化可能具有反竞争效应；标准远期合约对冲固定数量，无法充分抵御需求冲击。为对冲零售义务，一体化企业会买入远期合约，从而产生抬高批发价格的激励。利用机组-小时拍卖数据，我们发现一体化企业持有大量多头头寸，其报价竞争性低于仅从事发电业务的竞争对手。近期引入的负荷跟踪合约能够对冲数量风险，加剧竞争并提高福利。",
+    "url": "https://www.nber.org/papers/w36073",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36041",
-    "title": "Does Treating Addiction Rebuild Lives? Evidence from Buprenorphine",
-    "title_cn": "治疗成瘾能否重建生活？来自丁丙诺啡的证据",
+    "id": "w36085",
+    "title": "All the President's Congressmen: Partisan Bias in Congressional Economic Speeches",
+    "title_cn": "总统的国会议员：国会经济演讲中的党派偏见",
     "authors": [
-      "Sarah Eichmeyer",
-      "Aljoscha Janssen",
-      "Jonathan Zhang"
+      "Martin H. Saavedra"
     ],
-    "abstract": "Does treating addiction improve economic circumstances as well as health? Using two decades of Veterans Health Administration records on over 140,000 patients with opioid use disorder and consumer credit data, we exploit staggered facility-level buprenorphine adoption and quasi-random emergency physician assignment. A five-percentage-point increase in the share of clinicians with buprenorphine prescribing experience doubles overdose survivors’ long-term medication use and reduces two-year mortality by an estimated 3.7 percentage points. Instrumenting receipt yields a 22 percent credit score gain. At $300,000 per statistical life-year, estimated survival benefits alone exceed added medical costs within three years",
-    "abstract_cn": "治疗成瘾是否能在改善健康的同时改善经济状况？本文利用退伍军人健康管理局二十余年间超过140,000名阿片类药物使用障碍患者的记录以及消费者信用数据，借助机构层面交错采用丁丙诺啡以及急诊医生的准随机分配进行识别。具有丁丙诺啡处方经验的临床医生占比提高5个百分点，会使药物过量幸存者的长期用药翻倍，并使两年死亡率估计降低3.7个百分点。对接受治疗进行工具变量估计，得到信用评分提高22%。按每统计生命年300,000美元计算，仅估计的生存收益就在三年内超过增加的医疗成本。",
-    "url": "https://www.nber.org/papers/w36041",
-    "public_date": "2026-11-23",
+    "abstract": "Casual observation suggests that politicians describe the economy using more positive language when their party controls the White House. This paper asks whether this phenomenon is new. Using over 150 years of data, I show that partisan bias in congressional speeches about the economy has existed for at least a century and increased during the 1950s. Republicans and Democrats, as well as members of the House and the Senate, exhibit similar levels of bias, and the bias persists after controlling for politicians' home-state political and economic environments. Partisan bias decreases with years in power, converging before the end of a second presidential term. Sentiment in congressional speeches is correlated with the business cycle, and sharing the president's party increases the sentiment of economic speeches by more than a recession decreases it.",
+    "abstract_cn": "日常观察表明，当本党控制白宫时，政客们会用更积极的措辞描述经济。本文考察这一现象是否为新近出现。利用超过150年的数据，本文表明，国会演讲中关于经济的党派偏见至少已存在一个世纪，并在20世纪50年代上升。共和党人和民主党人，以及众议院和参议院议员，表现出相似程度的偏见；在控制议员所在州的政治和经济环境后，这种偏见依然存在。党派偏见随执政年数增加而减弱，并在第二个总统任期结束前趋于收敛。国会演讲中的情感倾向与经济周期相关，且与总统同属一个政党会提高经济类演讲的情感倾向，其幅度大于衰退降低该情感倾向的幅度。",
+    "url": "https://www.nber.org/papers/w36085",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36038",
-    "title": "Five Facts About Stablecoins",
-    "title_cn": "关于稳定币的五个事实",
+    "id": "w36078",
+    "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights",
+    "title_cn": "预测分析算法：通信、隐私与权重",
     "authors": [
-      "Lin William Cong",
-      "Gordon Y. Liao",
-      "Eswar S. Prasad",
-      "Tony Zhang"
+      "Weili Ding",
+      "Steven F. Lehrer",
+      "Tian Xie"
     ],
-    "abstract": "We document five facts about payment stablecoins using wallet-level blockchain data from 2020 to 2025. First, stablecoins serve as a transaction currency: onchain volume exceeds Bitcoin’s despite a much smaller supply, velocity has risen sharply, and transactions have shifted toward low-value transfers. Second, using transaction timing to refine exchange-based attribution, we find activity spread across the Americas, Europe, and Asia and fewer cross-regional flows than the standard method implies. Third, we estimate a structural cash-management model on the holdings data and find that the costs of accessing stablecoin wallets have fallen since 2023. Fourth, stablecoins are becoming the settlement currency of a fast-growing onchain credit market, and their growth appears to reallocate rather than destroy credit. Fifth, smart contracts are involved in about a third of Ethereum stablecoin transactions and over two thirds of volume, and protocols such as x402 demonstrate sub-cent machine-to-machine payments. Stablecoins behave as tokenized money, with implications for financial markets and regulation.",
-    "abstract_cn": "我们利用 2020 至 2025 年的钱包层面区块链数据，记录了关于支付稳定币的五个事实。第一，稳定币充当交易货币：尽管供应量小得多，其链上交易量仍超过比特币，流通速度大幅上升，交易已转向低价值转账。第二，利用交易时点改进基于交易所的归属，我们发现活动分布于美洲、欧洲和亚洲，且跨区域流动少于标准方法所暗示的水平。第三，我们在持有数据上估计一个结构性现金管理模型，发现自 2023 年以来接入稳定币钱包的成本已经下降。第四，稳定币正成为快速增长的链上信贷市场的结算货币，其增长似乎是在重新配置信贷，而非摧毁信贷。第五，约三分之一的以太坊稳定币交易和超过三分之二的交易量涉及智能合约，x402 等协议展示了低于 1 美分的机器对机器支付。稳定币具有代币化货币的特征，对金融市场和监管均有影响。",
-    "url": "https://www.nber.org/papers/w36038",
-    "public_date": "2026-11-23",
+    "abstract": "Developing regulations and informing individuals on how machine learning algorithms make decisions requires a transparent metric that provides interpretable information. We propose prediction weights that measure the contribution of each observation’s outcome variable in the underlying training dataset when generating a prediction. We derive prediction weight formulas for popular econometric methods and machine learning strategies. Using data from both the film industry and housing markets, we demonstrate how prediction weights can be communicated without providing the underlying technical details of complex machine learning algorithms. Prediction weights provide an interpretable understanding of how algorithms extract information from data and can assist in determining their credibility.",
+    "abstract_cn": "制定监管规则并向个人说明机器学习算法如何做出决策，需要一个能提供可解释信息的透明指标。我们提出预测权重，用以衡量在生成预测时，底层训练数据集中每个观测值的结局变量所作出的贡献。我们为常用计量经济学方法和机器学习策略推导了预测权重公式。利用电影行业和住房市场的数据，我们展示了如何在不提供复杂机器学习算法底层技术细节的情况下传达预测权重。预测权重提供了对算法如何从数据中提取信息的可解释理解，并有助于判断其可信度。",
+    "url": "https://www.nber.org/papers/w36078",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36043",
-    "title": "Mental Models of Fiscal Policy",
-    "title_cn": "财政政策的心智模型",
+    "id": "w36083",
+    "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation",
+    "title_cn": "第三次大转型：从受人类约束的创新转向自主人工智能驱动的创新",
     "authors": [
-      "Francesco Bianchi",
-      "Era Dabla-Norris",
-      "Radhika Goyal",
-      "Victoria Haver",
-      "Salma Khalid"
+      "Oded Galor"
     ],
-    "abstract": "We study how individuals form expectations about fiscal adjustment. Using survey data from more than 27,000 respondents across 13 countries, we jointly elicit beliefs about current fiscal conditions, expectations of tax increases and spending cuts, and open-ended explanations for those expectations. We classify these explanations into economic mental models, political narratives, and experience-based heuristics. Respondents reporting similar fiscal conditions nevertheless form systematically different expectations of adjustment. Economic mental models are associated with stronger expectations of tax increases and spending cuts in the fiscal configurations we examine, whereas experience-based reasoning is associated with weaker adjustment expectations. These differences are also reflected in intended economic behavior and portfolio allocations. In a randomized experiment, fiscal information increases the likelihood that respondents articulate economic reasoning, primarily among responses that would otherwise fall outside the three primary frameworks.",
-    "abstract_cn": "我们研究个体如何形成对财政调整的预期。我们使用来自 13 个国家逾 27,000 名受访者的调查数据，同时引出受访者对当前财政状况的信念、对增税与削减支出的预期，以及对这些预期的开放式解释。我们将这些解释归类为经济心智模型、政治叙事和基于经验的启发式。报告相似财政状况的受访者，对财政调整的预期却存在系统性差异。在我们考察的财政状况组合中，经济心智模型与更强的增税和削减支出预期相关，而基于经验的推理则与更弱的调整预期相关。这些差异也反映在受访者意欲采取的经济行为和投资组合配置上。在一项随机实验中，提供财政信息提高了受访者阐述经济推理的可能性，且这一效应主要体现在原本不属于上述三类主要框架的回答中。",
-    "url": "https://www.nber.org/papers/w36043",
-    "public_date": "2026-11-23",
+    "abstract": "Why haven't advances in AI accelerated aggregate productivity growth? Could an apparently stable balanced-growth regime conceal an impending phase transition that would trigger the Third Great Transition in human history, following the Neolithic and Industrial Revolutions? This research advances the hypothesis that the AI Revolution will unleash a phase transition in which the prevailing balanced-growth regime and its gravitational pull will vanish, while a radically faster growth trajectory will emerge as a new attractor, bringing about a profound metamorphosis of the growth process. It advances a dynamic theory of the AI Revolution in which a deceptively stable balanced-growth regime endogenously generates the conditions for its own demise. As diminishing returns to AI advances relative to the technological frontier align the growth rates of technological knowledge and AI capability, aggregate productivity growth may remain stable. Yet absolute AI capability advances relentlessly toward the cognitive threshold that unleashes autonomous AI-driven innovation, fundamentally transforming the engine of innovation. Recursive AI improvement propels the economy toward either a substantially higher balanced-growth path or a regime of perpetually accelerating growth. Beneath the deceptive calm of stable productivity growth lies the inexorable buildup of transformative forces, destined to unleash an unprecedented transformation of the human condition.",
+    "abstract_cn": "为什么 AI 的进步尚未加速总量生产率增长？一个看似稳定的平衡增长体制，是否可能掩盖着一场即将到来的相变，而这场相变将引发继新石器革命和工业革命之后人类历史上的第三次大转型？本研究提出如下假说：AI 革命将引发一场相变，届时既有的平衡增长体制及其引力将消失，而一条远为更快的增长轨迹将作为新的吸引子出现，带来增长过程的深刻蜕变。研究提出一种关于 AI 革命的动态理论，其中看似稳定的平衡增长体制会内生地生成自身终结的条件。当 AI 进步相对于技术前沿的回报递减使技术知识与 AI 能力的增长率趋于一致时，总量生产率增长可能保持稳定。然而，绝对 AI 能力会不断逼近认知阈值，而该阈值一旦被跨越，就会释放自主的 AI 驱动型创新，从根本上改变创新引擎。递归式 AI 改进推动经济要么走向显著更高的平衡增长路径，要么进入持续加速增长的体制。在生产率增长稳定这一具有欺骗性的平静表象之下，变革力量正在不可阻挡地积聚，注定将引发人类境况前所未有的转变。",
+    "url": "https://www.nber.org/papers/w36083",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36048",
-    "title": "Are Revealed Preferences All You Need for AI Alignment?",
-    "title_cn": "显示性偏好是否足以实现 AI 对齐？",
+    "id": "w36062",
+    "title": "Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years",
+    "title_cn": "食物系统与国家财富：一万二千年间的食物、氮、人与权力",
     "authors": [
-      "Joshua S. Gans",
-      "Richard T. Holden"
+      "Jeffrey D. Sachs"
     ],
-    "abstract": "AI agents learn what principals want from what principals choose. We offer a criterion for when a principal's decisions, at every belief an AI might hold, are all the AI needs. For acting, they are. Cautious actions, such as deferring to a person, typically divide the principal's actions into blocks, and for choosing costless evidence, decisions are enough exactly when the same evidence is best in every block. Otherwise, the AI acts as its principal would yet can gather the wrong evidence, and greater capability can turn that error into incorrect actions. Choices between two mistakes reveal what decisions miss.",
-    "abstract_cn": "AI 智能体从委托人的选择中学习委托人想要什么。我们给出一个判据，说明在 AI 可能持有的每一种信念下，委托人的决策何时构成 AI 所需的全部信息。就行动而言，决策确实足够。审慎行动（例如将决定权交给某人）通常会把委托人的行动划分为若干区块；而对于选择无成本证据而言，当同一证据在每个区块中都是最优时，决策恰好足够。否则，AI 会按其委托人会采取的方式行动，却可能收集到错误的证据；能力越强，这一错误越可能转化为不正确的行动。在两种错误之间做出的选择，揭示了决策所遗漏的内容。",
-    "url": "https://www.nber.org/papers/w36048",
-    "public_date": "2026-11-23",
+    "abstract": "For twelve thousand years, the size and distribution of humanity were set less by land area than by the means of replacing the nitrogen each harvest removed. This paper classifies food systems by how they replaced it: fallow, manure, sown legumes, flooding and paddy, human excreta and, after 1913, industrial fertilizer. It maps them on the HYDE 3.5 grid from 100 CE to 1900 and tests implied yields and densities against historical records. Population was checked mainly by high mortality, not by land scarcity. Surplus per farm household was similar across systems, but surplus per square kilometer was 35 to 120 times greater under paddy and flood farming than under long fallow, and this governed where cities and states formed. Between 88 and 96 percent of cities above 100,000 stood on intensive or mixed farming, as did 49 of the 52 polities that ever held five million subjects. From 1000 BCE to 1800, the densest 2 percent of land held 38 to 45 percent of humanity. The escape after 1800 came from organized innovation in rotations, nitrogen supply, plant breeding, mechanization and shipping, and remains incomplete in parts of South Asia and Sub- Saharan Africa.",
+    "abstract_cn": "在12,000年间，人口规模和分布与其说由土地面积决定，不如说由补充每次收获所带走氮素的方式决定。本文按补充氮素的方式划分食物体系：休耕、粪肥、播种豆类、洪水灌溉与水稻田、人类排泄物，以及1913年之后的工业化肥。文章在 HYDE 3.5 网格上绘制了公元100年至1900年的分布，并将隐含的单产和人口密度与历史记录进行检验。人口主要受高死亡率制约，而非土地稀缺。各体系中每个农户的剩余相近，但稻田和洪水农业下每平方公里剩余比长期休耕高35至120倍，这决定了城市和国家在何处形成。人口超过10万的城市中，88%至96%位于集约或混合农业之上；曾经拥有500万臣民的52个政体中，有49个也是如此。公元前1000年至1800年，最密集的2%土地承载了38%至45%的人口。1800年后的突破来自轮作、氮素供给、植物育种、机械化和航运方面的有组织创新，并在南亚和撒哈拉以南非洲部分地区仍不完整。",
+    "url": "https://www.nber.org/papers/w36062",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36055",
-    "title": "Are Republicans and Democrats Different Taxpayers? Evidence From Property Tax Appeals",
-    "title_cn": "共和党人与民主党人是不同的纳税人吗？——来自房产税申诉的证据",
+    "id": "w36080",
+    "title": "Business Incubators, Training and Entrepreneurship: Short-Term Evidence from Ghana",
+    "title_cn": "商业孵化器、培训与创业：来自加纳的短期证据",
     "authors": [
-      "Brad C. Nathan",
-      "Ricardo Perez-Truglia",
-      "Alejandro Zentner"
+      "Ama B. Abeberese",
+      "Patrick O. Asuming",
+      "Ritam Chaurey"
     ],
-    "abstract": "Democrats and Republicans express some sharply different views about tax policy, but whether these ideological divisions translate into partisan differences in taxpayer behavior is far less clear. We study this question in the context of a common form of tax avoidance: property tax appeals. In a survey, we find that Americans, on average, believe Republican homeowners are more likely to appeal their property taxes than Democratic homeowners with similarly valued homes. Yet linking administrative property tax records from Dallas County with voting records reveals that this stereotype is not borne out in practice: the partisan gap in appeals is small, both in absolute terms (0.29 percentage points) and relative to several demographic gaps in appeals we use as benchmarks. Similar appeal rates could nonetheless conceal differences in motives. Using quasi-experimental and field experimental evidence, we find that Democrats and Republicans appeal for broadly similar reasons. In sum, despite differing tax policy preferences and public perceptions about their behavior, Democrats and Republicans are strikingly similar in both their propensity to appeal their property taxes and their underlying motives.",
-    "abstract_cn": "民主党人和共和党人对税收政策表达了一些截然不同的看法，但这些意识形态分歧是否转化为纳税人行为上的党派差异，则远不清楚。我们在一种常见的避税形式——房产税申诉——的背景下研究这一问题。在一项调查中，我们发现，平均而言，美国人认为共和党房主比住房价值相近的民主党房主更可能对其房产税提出申诉。然而，将达拉斯县的行政房产税记录与投票记录相链接后发现，这一刻板印象在现实中并不成立：申诉中的党派差距很小，无论从绝对值看（0.29 个百分点），还是相对于我们用作基准的若干申诉率上的人口特征差距看，都是如此。不过，相似的申诉率可能掩盖动机差异。利用准实验和田野实验证据，我们发现民主党人和共和党人提出申诉的原因大体相似。总之，尽管税收政策偏好不同，公众对其行为的认知也不同，但民主党人和共和党人在申诉房产税的倾向以及其潜在动机上都惊人地相似。",
-    "url": "https://www.nber.org/papers/w36055",
-    "public_date": "2026-11-23",
+    "abstract": "There has been a rise in business incubators worldwide, reflecting the view that entrepreneurship is a catalyst for growth. We conduct a randomized controlled trial to evaluate the effect of a six-month university-based incubator training program in Ghana for students interested in starting a business. Six months after the program ended, treated students were more likely to have started an operational business and reported improved business knowledge. These findings suggest that training programs can be an important channel through which incubators support entrepreneurship.",
+    "abstract_cn": "全球企业孵化器数量不断增加，反映出一种观点：创业是增长的催化剂。我们在加纳开展了一项随机对照试验，评估一个为期六个月、依托大学的孵化器培训项目对有意创业学生的影响。项目结束六个月后，接受干预的学生更有可能创办实际运营的企业，并报告其商业知识有所提升。这些发现表明，培训项目可以成为孵化器支持创业的重要渠道。",
+    "url": "https://www.nber.org/papers/w36080",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36053",
-    "title": "Shrink Responsibly: Empirical Bayes in Economics",
-    "title_cn": "负责任地收缩：经济学中的经验贝叶斯",
+    "id": "w36068",
+    "title": "Middle Powers and a Rupturing Global Order",
+    "title_cn": "中等强国与正在破裂的全球秩序",
     "authors": [
-      "Peter Hull",
-      "Michal Kolesár"
+      "George Cui",
+      "Nicolas Fernandez-Arias",
+      "Pierre-Olivier Gourinchas",
+      "Gee Hee Hong",
+      "Nan Li",
+      "Andrea F. Presbitero",
+      "Petia Topalova",
+      "Shihangyin (Frank) Zhang",
+      "Robert Zymek"
     ],
-    "abstract": "Empirical researchers are often interested in the relative causal impact of individuals or institutions such as teachers, schools, hospitals, or neighborhoods. Regression-based estimates of such unit-specific parameters are often noisy; empirical Bayes (eB) methods can help isolate the signal from the estimation noise. This article provides an overview of eB methodology, showing how eB shrinkage can improve compound decisions—such as selecting individuals with the highest causal impacts—even when the working model motivating the shrinkage is misspecified. Not all analyses benefit from eB shrinkage, however, and we discuss which types of causal summaries are best estimated directly and how to do so robustly. We illustrate practical takeaways with a running analysis of public elementary and middle school value-added.",
-    "abstract_cn": "实证研究者常常关心个体或机构（如教师、学校、医院或社区）的相对因果影响。对此类单位特定参数的回归估计往往噪声较大；经验贝叶斯（eB）方法有助于将信号与估计噪声分离。本文概述经验贝叶斯方法，说明即使驱动收缩的工作模型存在错误设定，eB 收缩仍能改善复合决策——例如挑选因果影响最大的个体。然而，并非所有分析都能从 eB 收缩中获益；我们讨论了哪类因果汇总指标最适合直接估计，以及如何稳健地直接估计。我们通过对公立小学和初中学校增加值的贯穿全文分析来说明这些实用结论。",
-    "url": "https://www.nber.org/papers/w36053",
-    "public_date": "2026-11-23",
+    "abstract": "Can middle powers—economies that are not large enough to be great powers themselves, but capable of influencing global outcomes through cooperation and coalition building—sustain trade cooperation if trade fragmentation were to intensify? We find that following the April 2025 US tariff announcement many middle powers strengthened trade ties and expanded preferential trade agreements among themselves while reducing their exposure to the US. Using a quantitative trade model, we show that a coalition of middle powers can raise its welfare in a hypothetical environment in which economies set tariffs unilaterally to maximize their own welfare. We consider two coalition strategies: tariff coordination and deeper internal integration. While the former is easier to sustain, deeper integration delivers larger benefits and is positive-sum. Both types of coalition become self-enforcing once they reach sufficient economic mass, suggesting that a credible coalition of middle powers could chart a path back from a hypothetical ruptured global order towards global trade cooperation.",
+    "abstract_cn": "中等强国——自身规模尚不足以成为大国、但能够通过合作与联盟构建影响全球结果的经济体——能否在贸易碎片化加剧时维持贸易合作？我们发现，在2025年4月美国关税公告之后，许多中等强国加强了彼此之间的贸易联系，扩大了相互间的优惠贸易协定，同时降低了对美国的敞口。采用定量贸易模型，我们表明，在一个各经济体单边设定关税以最大化自身福利的假想环境中，中等强国联盟能够提高其福利。我们考察两种联盟策略：关税协调与更深的内部一体化。前者更易于维持，而更深一体化带来更大收益且是正和的。两类联盟一旦达到足够的经济体量，都会变得自我实施；这表明，一个可信的中等强国联盟可能开辟一条路径，从假想的破裂全球秩序回归全球贸易合作。",
+    "url": "https://www.nber.org/papers/w36068",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36050",
-    "title": "Past Automation and Future AI: How Weak Links Tame the Growth Explosion",
-    "title_cn": "过去的自动化与未来的人工智能：薄弱环节如何抑制增长爆炸",
+    "id": "w36061",
+    "title": "Lost in Transition: Financial Barriers to New Technologies",
+    "title_cn": "转型中的迷失：新技术的金融障碍",
     "authors": [
-      "Charles I. Jones",
-      "Christopher Tonetti"
+      "Philippe Aghion",
+      "Antonin Bergeaud",
+      "Maarten De Ridder",
+      "John Van Reenen"
     ],
-    "abstract": "How much past growth is due to automation, and what does this imply for the future of AI? We perform task-based growth accounting and show that capital task productivity has grown about 5 percentage points per year faster than labor task productivity in the U.S. economy. The main benefit of automation is using rapidly improving machines instead of slowly-improving humans on more tasks. With these historical measures, we calibrate a growth model in which the production of goods and ideas is endogenously automated. Growth accelerates and can explode. However, the acceleration is slowed by \"weak links,\" tasks still performed by labor.",
-    "abstract_cn": "过去增长中有多少源于自动化，这对人工智能的未来意味着什么？我们进行基于任务的增长核算，并表明在美国经济中，资本任务生产率的增长比劳动任务生产率每年快约5个百分点。自动化的主要好处在于，在更多任务上使用快速改进的机器，而不是缓慢改进的人类。基于这些历史度量，我们校准了一个商品生产和思想生产均被内生自动化的增长模型。增长会加速，并可能爆炸式上升。然而，这种加速受到“薄弱环节”的拖慢，即仍由劳动完成的任务。",
-    "url": "https://www.nber.org/papers/w36050",
-    "public_date": "2026-11-23",
+    "abstract": "Advanced economies are reshaped by transitions from old to new technological paradigms. These transitions rely on complementary innovations that spread new technologies across industries. What happens when a financial crisis disrupts investment in these innovations? Using a Schumpeterian endogenous growth model with financial frictions, we show that investment in new technologies is more sensitive to tighter financial conditions than investment in mature technologies. The key mechanism is path dependence: firms build expertise in the technologies they previously developed, leading young firms to self-select into emerging technologies. As young firms are more financially constrained, shocks to financing disproportionately depress innovation in new technologies. We validate this mechanism using causal evidence on green patenting by German firms around the Global Financial Crisis. The aggregate fraction of patenting in carbon reducing technologies stagnated after the crisis. Quantifying our model using the causal estimates from the micro data implies that the slowdown of the sorting of young firms into new technologies accounts for about a fifth of the macro trends in such green innovation.",
+    "abstract_cn": "发达经济体正被从旧技术范式向新技术范式的转型所重塑。这些转型依赖于互补性创新，而互补性创新使新技术在各行业间扩散。当金融危机扰乱对这些创新的投资时，会发生什么？我们使用一个带有金融摩擦的熊彼特式内生增长模型，发现新技术投资对金融条件收紧的敏感程度高于成熟技术投资。关键机制是路径依赖：企业在其此前已开发的技术上积累专业能力，这使年轻企业自我选择进入新兴技术。由于年轻企业面临更强的融资约束，融资冲击会不成比例地压低新技术领域的创新。我们利用全球金融危机前后德国企业绿色专利申请的因果证据验证了这一机制。危机之后，碳减排技术专利申请在总量中的占比陷入停滞。利用微观数据中的因果估计对我们的模型进行量化，结果表明，年轻企业向新技术进行选择排序的放缓，解释了此类绿色创新宏观趋势的约五分之一。",
+    "url": "https://www.nber.org/papers/w36061",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36049",
-    "title": "Bureaucratic Rigidity and Battle Outcomes: Evidence from Military Logistics in the Ming Dynasty",
-    "title_cn": "官僚僵化与战役结果：来自明代军事后勤的证据",
+    "id": "w36075",
+    "title": "Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States",
+    "title_cn": "婚姻、子女与人生优先事项：来自美国青年调查的新证据",
     "authors": [
-      "Jingjing Chen",
-      "Jianlei Han",
-      "Shing-Yi Wang",
-      "Yongxiang Wang"
+      "Melissa Schettini Kearney",
+      "Riley Wilson",
+      "Alden Q. Barson"
     ],
-    "abstract": "Bureaucratic rules meant to improve accountability can undermine state effectiveness. We study a 1492 Ming dynasty reform that shifted military grain delivery from salt merchants to a state relay system with prefecture-to-prefecture handovers and fixed routes. Afterward, court records document more supply shortages at formerly merchant-supplied garrisons than at state-supplied ones. Using 406 defensive battles against foreign invaders, we find the reform reduced victory rates near these garrisons. Declines were largest where resupply mattered most (longer wars, walled-city defenses) and where the state’s rules were most costly (routes crossing more prefectures or exposed to floods, droughts, or rugged terrain).",
-    "abstract_cn": "旨在改善问责的官僚规则可能削弱国家效能。我们研究了明朝1492年的一项改革：该改革将军粮运送从盐商改为国家接力转运体系，实行府到府交接并固定路线。改革后，朝廷记录显示，原先由盐商供应的卫所比由国家供应的卫所出现更多补给短缺。利用406场抵御外来入侵者的防御战，我们发现该改革降低了这些卫所附近的胜率。在补给最为重要之处（持续时间更长的战争、城池防御）以及国家规则成本最高之处（路线跨越更多府，或易受洪水、干旱或崎岖地形影响），胜率降幅最大。",
-    "url": "https://www.nber.org/papers/w36049",
-    "public_date": "2026-11-23",
+    "abstract": "Young adults today are much less likely to be married or have children as compared to similarly aged adults in previous decades. To shed light on these trends, we conducted a survey designed to elicit views toward marriage, children, and life priorities of nearly 8,000 adults in the United States. Survey responses reveal that among never-married adults ages 25 to 34 without children, most view marriage favorably and would like to get married, but few respondents feel a sense of urgency about doing so. A smaller share of respondents is interested in having children, and the desire to have children is highly predictive of both interest in and urgency toward marriage. Attitudes toward marriage and children are generally similar for men and women, and for those with and without college degrees, but self-identified religious respondents and political conservatives are substantially more interested in both children and marriage than those identifying as non-religious or politically liberal. There is also survey evidence consistent with a meaningful role for matching frictions in the marriage market in that there is a widespread view that dating today is exhausting and limited. To gain insight into the priorities of young adults, we conducted a randomized vignette factorial survey experiment. The results reveal that among never-married adults ages 25 to 34 without children, a fulfilling relationship, a fulfilling career, ample finances, and homeownership are all viewed as contributing much more positively to life satisfaction than children. In fact, without a fulfilling relationship, children are considered to contribute negatively to life satisfaction. These patterns are observed for both men and women with and without college degrees. Among ever-married adults with children, the vignette exercise reveals that children contribute positively to life satisfaction, which could be consistent with either ex ante or ex post differences in life priorities.",
+    "abstract_cn": "如今的年轻成年人相比前几十年的同龄成年人，结婚或生育子女的可能性要低得多。为解释这些趋势，我们开展了一项调查，旨在了解美国近 8,000 名成年人对婚姻、子女和生活优先事项的看法。调查回答显示，在 25 至 34 岁、没有子女且从未结婚的成年人中，大多数人正面看待婚姻并希望结婚，但很少有受访者对结婚感到紧迫。对生育子女感兴趣的受访者比例较小，而生育子女的意愿对结婚兴趣和结婚紧迫感都有很强的预测力。男性与女性、拥有大学学位者与没有大学学位者对婚姻和子女的态度总体相似，但自我认同为有宗教信仰的受访者和政治保守派受访者，对子女和婚姻的兴趣都显著高于自我认同为无宗教信仰或政治自由派的受访者。调查证据还与婚姻市场中匹配摩擦发挥重要作用这一判断相一致，因为普遍观点认为如今的约会令人疲惫且机会有限。为深入了解年轻成年人的优先事项，我们开展了一项随机情景析因调查实验。结果显示，在 25 至 34 岁、没有子女且从未结婚的成年人中，令人满足的亲密关系、有成就感的事业、充足的财务状况和拥有住房，都被认为对生活满意度的积极贡献远大于子女。事实上，若没有令人满足的亲密关系，子女被认为对生活满意度有负向贡献。这些模式在男性与女性、拥有大学学位者与没有大学学位者中均能观察到。在有过婚姻经历且有子女的成年人中，情景实验显示子女对生活满意度有正向贡献，这可能与生活优先事项在事前或事后的差异相一致。",
+    "url": "https://www.nber.org/papers/w36075",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36045",
-    "title": "How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2",
-    "title_cn": "人工智能如何影响知识探索：来自 AlphaFold2 的证据",
+    "id": "w36063",
+    "title": "Trade Dynamics When Tariffs are not Tariffs",
+    "title_cn": "当关税并非关税时的贸易动态",
     "authors": [
-      "Myra Mohnen",
-      "Joshua S. Gans"
+      "George A. Alessandria",
+      "Shafaat Yar Khan",
+      "Armen Khederlarian",
+      "Kim J. Ruhl",
+      "Joseph B. Steinberg"
     ],
-    "abstract": "Scientists can respond to artificial intelligence by pushing the frontier of science and asking new questions, or by deepening their understanding of questions already studied. We study how AI shapes this choice in structural biology, where experiments examine a protein's three-dimensional structure and its function. AlphaFold2, released in 2021, predicts the structure of almost every known protein, with a confidence that varies across proteins. Linking 530,471 proteins to the experiments run on them between 2017 and 2025, we compare how experimental activity changed after 2021 across proteins with more and less confident predictions. Where predictions are more confident, the experimental record adds fewer first structures for proteins far from any relative of known structure. It adds more follow-up experiments on proteins whose structure is already known, and the rise is largest for proteins surrounded by relatives of known structure. A model of experimental choice shows how AlphaFold2 can deepen existing knowledge rather than extend it: a prediction replaces an experiment that would establish a protein's structure, and it lowers the cost of experiments that build on that structure.",
-    "abstract_cn": "科学家可以通过推进科学前沿、提出新问题，或通过加深对已有研究问题的理解来回应人工智能。我们研究人工智能如何塑造结构生物学中的这一选择，在该领域中，实验考察蛋白质的三维结构及其功能。2021 年发布的 AlphaFold2 能够预测几乎所有已知蛋白质的结构，且其预测置信度因蛋白质而异。我们将 530,471 种蛋白质与其在 2017 年至 2025 年间所开展的实验相匹配，比较 2021 年后实验活动在预测置信度较高和较低的蛋白质之间如何变化。在预测置信度更高的地方，实验记录为那些与任何已知结构同源物关系较远的蛋白质新增的首次结构更少；对于结构已知的蛋白质，实验记录新增更多后续实验，且这一增长在周围存在已知结构同源物的蛋白质中最大。一个实验选择模型表明，AlphaFold2 可以深化而非拓展已有知识：预测替代了本可确定蛋白质结构的实验，并降低了基于该结构开展实验的成本。",
-    "url": "https://www.nber.org/papers/w36045",
-    "public_date": "2026-11-23",
+    "abstract": "We show that the response of U.S. imports to the tariff increases in the second Trump administration depends on the legal statute used to implement the tariffs. Imports of goods that received tariff increases in 2025 under the IEEPA statute—which were subsequently refunded with interest—fell less than imports of goods tariffed under Section 232 over the same period. We argue that the smaller elasticity of imports to IEEPA tariffs can be attributed to importers placing a positive probability on a refund, thereby reducing the expected tariff used in making decisions. Consistent with this view, we find no statistically significant change in the elasticity of imports to shipping costs, which were not subject to potential refunds. We also find the pass-through of IEEPA tariffs to producer prices is considerably lower than that of Section 232 tariffs.",
+    "abstract_cn": "我们发现，美国进口对关税上调的反应取决于实施关税所依据的法律条文。2025年在 IEEPA 法规下被加征关税、随后又连同利息退还的商品，其进口下降幅度小于同期根据第232条加征关税的商品。我们认为，IEEPA 关税下进口弹性较小，可归因于进口商对退税赋予正概率，从而降低了其决策时使用的预期关税。与这一观点一致，我们发现，对不受潜在退税影响的运输成本，进口弹性没有统计显著变化。我们还发现，IEEPA 关税向生产者价格的传导显著低于第232条关税。",
+    "url": "https://www.nber.org/papers/w36063",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36046",
-    "title": "Valuing the Cost of Incomplete Global Markets",
-    "title_cn": "评估全球市场不完全的成本",
+    "id": "w36066",
+    "title": "A Macroeconomic Model of the Cross-Section of Currencies",
+    "title_cn": "货币横截面的宏观经济模型",
     "authors": [
-      "Karen K. Lewis",
-      "Edith X. Liu"
+      "Aleksei Oskolkov",
+      "Diego J. Perez"
     ],
-    "abstract": "Deviations from complete financial markets in cross-border investments generate economic welfare costs. This paper shows how to value these costs using standard theory and data based on three main results. Our first result shows how welfare valuations can be derived from a general wealth-to-dividend ratio. Next, we establish how aggregate consumption and exchange rate data can be used to uncover diversifiable goods allocations across countries. Finally, we demonstrate how asset pricing data and models can be used to value deviations from complete markets. The paper outlines a range of applications that fall under this framework, including financial intermediary constraint models.",
-    "abstract_cn": "跨境投资中偏离完全金融市场的现象会产生经济福利成本。本文基于三项主要结果，说明如何利用标准理论和数据对这些成本进行估值。第一项结果表明，如何从一般的财富-股息比（wealth-to-dividend ratio）推导福利估值。其次，我们说明如何利用总量消费和汇率数据揭示各国之间可分散的商品配置。最后，我们展示如何利用资产定价数据和模型对偏离完全市场的程度进行估值。本文概述了该框架下的一系列应用，包括金融中介约束模型。",
-    "url": "https://www.nber.org/papers/w36046",
-    "public_date": "2026-11-23",
+    "abstract": "We study the cross-section of currencies using a macroeconomic model that admits a two-factor structure of exchange rates. The factors combine global output shocks and financial shocks that reprice risk. Countries’ exposures depend on their commodity exports and dollar asset holdings. Estimating the model-implied factor structure, we find substantial heterogeneity in the drivers of dollar exchange rates. Currencies of economies with high commodity exposure or low dollar assets respond to global output and risk shocks, whereas those of countries with low commodity exposure and high dollar assets are less volatile and mostly driven by idiosyncratic shocks.",
+    "abstract_cn": "我们使用一个允许汇率具有两因子结构的宏观经济模型研究货币横截面。这些因子结合了全球产出冲击和对风险重新定价的金融冲击。各国的暴露取决于其大宗商品出口和美元资产持有。在估计模型隐含的因子结构后，我们发现美元汇率的驱动因素存在显著异质性。大宗商品暴露高或美元资产低的经济体，其货币会对全球产出冲击和风险冲击作出反应；而大宗商品暴露低且美元资产高的国家，其货币波动较小，且主要由个体特异性冲击驱动。",
+    "url": "https://www.nber.org/papers/w36066",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36044",
-    "title": "Beyond Publication Bias: Characterizing and Understanding Missing Results in Economics",
-    "title_cn": "超越发表偏倚：刻画与理解经济学中的缺失结果",
+    "id": "w36079",
+    "title": "Nonwage Benefits at Small Firms: Evidence from Payroll Records",
+    "title_cn": "小企业的非工资福利：来自工资记录的证据",
     "authors": [
-      "Fernando Hoces de la Guardia",
-      "Edward Miguel",
-      "Gufran Pathan",
-      "Akash Shaji",
-      "Viviane Helena Silva da Rocha",
-      "Erik Ø. Sørensen",
-      "Bertil Tungodden"
+      "Adam Bloomfield",
+      "Nich Tremper",
+      "Sita Slavov"
     ],
-    "abstract": "What scientists choose not to publish can be as important as what they do publish. We measure missing research results at the hypothesis level and use this approach to study under-reporting in economics. Across 5,057 pre-registered hypotheses from 317 studies registered on the American Economic Association RCT Registry between 2015 and 2017, only 42% have publicly available results eight to nine years after pre-registration. Among the available results, 64% are null, and we find little evidence that null results are disproportionately missing. In an RCT, direct engagement with authors increases the share of hypotheses with available results by 6.2 percentage points, while raising awareness alone has no significant effect and additional research assistance provides no further improvement. Direct engagement also increases explanations for unavailable results, reducing the share of hypotheses that remain unaccounted for by 16.4 percentage points. The findings document extensive under-reporting in economics that does not appear to be driven primarily by the suppression of null results, and suggest that reporting pre-registered results may need to become a standard part of the research process rather than something recovered years later.",
-    "abstract_cn": "科学家选择不发表的内容，可能与已发表的内容同样重要。我们在假设层面衡量缺失的研究结果，并用这一方法研究经济学中的报告不足问题。在 2015 年至 2017 年间注册于美国经济学会（AEA）RCT Registry 的 317 项研究、共 5,057 个预注册假设中，在预注册后八到九年，仅有 42% 有公开可得的结果。在可获得的结果中，64% 为零结果，且几乎没有证据表明零结果会不成比例地缺失。在一项随机对照试验中，与作者直接沟通使有可获得结果的假设占比提高 6.2 个百分点，而仅提高知晓度没有显著影响，额外提供研究协助也没有带来进一步改善。直接沟通还增加了对不可获得结果的解释，使仍未得到说明的假设占比下降 16.4 个百分点。这些发现记录了经济学中普遍存在的报告不足，而这种报告不足似乎并非主要由压制零结果所驱动，并表明报告预注册结果可能需要成为研究流程的标准组成部分，而不是多年后再补回的事情。",
-    "url": "https://www.nber.org/papers/w36044",
-    "public_date": "2026-11-23",
+    "abstract": "This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed payroll quarter in the sample, 84.2 percent initially exhibit exactly one benefit category, suggesting that small firms typically adopt benefits incrementally rather than as broad compensation packages. Health-related and retirement benefits are highly persistent but not static, with quarterly stop rates of 3.03 and 2.59 percent, respectively, and start rates of approximately 2.1 percent. Starts are concentrated in Q1. Direct validation indicates that the health-related and retirement benefit payroll indicators closely track underlying benefit availability. Among firms known to continuously offer health insurance, the payroll measure produces an apparent quarterly stop rate of only 0.72 percent. Paid leave is substantially more volatile and provides a noisier signal of availability because its payroll measure is more sensitive to employee utilization and recording. These findings provide evidence on how small firms build and adjust compensation packages and demonstrate the value of payroll records for measuring nonwage compensation.",
+    "abstract_cn": "本文利用覆盖 598,549 家企业、时间为 2018 年至 2025 年第三季度的行政工资平台数据，提供了关于小企业提供非工资福利的新证据。我们构建了企业层面的季度指标，分别衡量与健康相关的福利、退休福利和带薪休假。福利提供较为常见，但远未普及：观察到至少提供一类主要福利的企业占 40%，且福利提供率随企业规模和工资总额显著上升，并在不同行业间差异很大。对于在样本中首次观察到工资发放季度之后才首次观察到某项福利的企业，84.2% 的企业起初恰好只提供一类福利，这表明小企业通常逐步引入福利，而不是一开始就采用覆盖面较广的薪酬包。与健康相关的福利和退休福利具有很强的持续性，但并非静止不变，其季度停止率分别为 3.03% 和 2.59%，启动率约为 2.1%。福利启动集中在第一季度。直接验证表明，与健康相关的福利和退休福利的工资指标与 underlying benefit availability 高度吻合。对于已知持续提供健康保险的企业，工资指标给出的表观季度停止率仅为 0.72%。带薪休假的波动性明显更大，其作为福利可得性的信号也更嘈杂，因为其工资指标对员工使用和记录更为敏感。这些发现为小企业如何构建和调整薪酬包提供了证据，并展示了工资记录在衡量非工资薪酬方面的价值。",
+    "url": "https://www.nber.org/papers/w36079",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36056",
-    "title": "Chips & Tokens at the Fault Lines: Two Stacks in One Fragmenting World",
-    "title_cn": "断层线上的芯片与代币：一个碎片化世界中的两个技术栈",
+    "id": "w36071",
+    "title": "Who Wants Carbon Offsets? And Why It Matters",
+    "title_cn": "谁想要碳抵消？以及为何重要",
     "authors": [
-      "Fabio Natalucci",
-      "Alessandro Rebucci"
+      "Matthew J. Kotchen",
+      "Andrew J. Vogt"
     ],
-    "abstract": "The United States and China have each built the capacity to inflict serious economic damage on each other. This paper argues that the resulting mutual vulnerability now constrains both sides and prevents further economic decoupling. The paper maps this contest across two stacks: the real economy stack of computing, semiconductors and rare earths, and the financial stack of dollar dominance and digital finance. On the real side, an analysis of global earnings call reports, run through large language models, suggests that this mutual vulnerability was already shaping the global corporate narrative in 2025. On the financial side, the paper argues that digital finance could tip this balance either way. Portable U.S. dollar-denominated digital assets could deepen U.S. dollar dominance and erode China's capital controls, tilting the balance toward Washington and inviting more fragmentation. A drift of transactions onto offshore rails like Tether could do the opposite, eroding Washington’s enforcement power behind sanctions and, counterintuitively, restraining it. Both the U.S. and China, meanwhile, run internally inconsistent policies. The U.S. is closing its door to trade while keeping an open financial account, and China is doing the reverse. These configurations are ultimately unsustainable and could undermine the arsenals that sustain the equilibrium.",
-    "abstract_cn": "美国和中国都已建立起对彼此造成严重经济损害的能力。本文认为，由此形成的相互脆弱性如今约束着双方，并阻止进一步经济脱钩。本文将这场竞争映射到两个栈上：由计算、半导体和稀土构成的实体经济栈，以及由美元主导地位和数字金融构成的金融栈。在实体层面，对全球财报电话会议记录进行分析并借助大型语言模型处理，表明这种相互脆弱性在2025年已经塑造着全球企业叙事。在金融层面，本文认为数字金融可能使这一平衡朝任一方向倾斜。可携带的以美元计价的数字资产可能加深美元主导地位并侵蚀中国的资本管制，使天平向华盛顿倾斜，并招致更多碎片化。交易向 Tether 等离岸通道的漂移则可能产生相反效果，侵蚀华盛顿制裁背后的执行能力，并反直觉地对华盛顿形成约束。与此同时，美国和中国都在推行内部不一致的政策。美国在对贸易关闭大门的同时保持金融账户开放，中国则相反。这些政策组合最终不可持续，并可能削弱维持这一均衡的政策武器库。",
-    "url": "https://www.nber.org/papers/w36056",
-    "public_date": "2026-11-23",
+    "abstract": "Markets for carbon offsets suffer from “non-additionality,” meaning that emissions reductions would have occurred even absent the market. This has led to debate about whether carbon offsets support or undermine efforts to address climate change. We develop a model with asymmetric information about offset quality (i.e., additionality) that also captures distinctive demand-side features of these markets: offsets are not the only way to reduce emissions; buyers may differ in the degree to which they care about offset quality; demand for offsets is derived from willingness to pay for perceived emissions reductions; and additional offsets provide a global public good. We identify conditions under which markets for carbon offsets will increase or decrease net emissions, costs, and welfare. The model is general enough to capture offset markets where demand is driven by either regulatory compliance or voluntary incentives, and we find sharp differences across and within these settings. We also show how accounting for the demand side of offset markets can enable policies to eliminate perverse effects of non-additionality.",
+    "abstract_cn": "碳抵消市场存在“非额外性”问题，即即使没有该市场，减排也本会发生。这引发了关于碳抵消是支持还是削弱应对气候变化努力的争论。我们构建了一个模型，其中关于抵消质量（即额外性）存在信息不对称，同时刻画了这些市场在需求侧的独特特征：抵消并非减排的唯一方式；买方对抵消质量的重视程度可能不同；对抵消的需求派生自对感知减排量的支付意愿；额外抵消提供一种全球公共品。我们识别了碳抵消市场在何种条件下会提高或降低净排放、成本和福利。该模型具有足够的一般性，可刻画需求由监管合规或自愿激励驱动的抵消市场，并且我们发现这些情形之间及各自内部存在显著差异。我们还表明，将抵消市场的需求侧纳入考虑，如何使政策能够消除非额外性的反常效应。",
+    "url": "https://www.nber.org/papers/w36071",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36054",
-    "title": "Mortality Effects of the 2025 US Aid Freeze: Evidence from Zambia",
-    "title_cn": "2025 年美国援助冻结的死亡率效应：来自赞比亚的证据",
+    "id": "w36082",
+    "title": "Decision Theory with Degree of Membership in the State Space",
+    "title_cn": "具有状态空间隶属度的决策理论",
     "authors": [
-      "Torsten Figueiredo Walter",
-      "Dean Karlan",
-      "Niclas Moneke",
-      "Ana Radu",
-      "Khozya Zyambo"
+      "Jeff Dominitz",
+      "Charles F. Manski"
     ],
-    "abstract": "We study the impact of the 2025 sudden freeze then subsequent thaw of US foreign aid on HIV prevention, treatment, infection, and death. In Zambia, HIV-related aid was administered through two agencies. Activities under one were disrupted for several months, and those under the other much less. Comprehensive data from all Zambian health facilities reveal immediate differential reductions in preventive HIV measures that mostly later recovered, followed by more HIV-positive pregnant women, more HIV-exposed births, more opportunistic infections, and more recorded deaths. For example, after one year we observe a 14% [95% CI: 3, 25] increase in HIV-positive pregnant women and a 26% [95% CI: 8, 45] increase in deaths among people living with HIV who were receiving antiretroviral therapy.",
-    "abstract_cn": "我们研究2025年美国对外援助突然冻结及随后解冻对HIV预防、治疗、感染和死亡的影响。在赞比亚，HIV相关援助通过两个机构实施。其中一个机构下的活动中断了数月，另一个机构下的活动受扰程度则小得多。来自赞比亚所有卫生机构的综合数据显示，HIV预防措施立即出现差异性减少，其后大多恢复，随后出现更多HIV阳性孕妇、更多HIV暴露新生儿、更多机会性感染和更多记录死亡。例如，一年后我们观察到HIV阳性孕妇增加14%[95% CI：3，25]，接受抗逆转录病毒治疗的HIV感染者死亡增加26%[95% CI：8，45]。",
-    "url": "https://www.nber.org/papers/w36054",
-    "public_date": "2026-11-23",
+    "abstract": "Classical decision theory considers a decision maker (DM) who faces a choice set C and believes that the true state of nature s* lies in a state space S. An objective function w(∙, ∙): C × S → R¹ maps actions and states into welfare. The DM wants to maximize w(∙, s*) but does not know s*. The state space specifies a labeled set of possible states. Possibility is binary: every state in S is possible and no state outside of S is possible. Thinking that this binary perspective on possibility is too rigid, we generalize the classical theory. We begin with a universe of labeled states U and a residual unlabeled state r. Classical theory associates a binary possibility indicator μ(s) with each s ∈ (U, r). The residual state r is not possible, so μ(r) = 0. The state space is S = [s ∈ U: μ(s) = 1]. We expand the range of μ to be the interval [0, 1]. Thus, μ is now a real number measuring degree of membership, a term we adopt from fuzzy set theory. The membership function μ(∙): (U, r) → [0, 1] differs substantively from but is consistent with the subjective probability distributions of Bayesian decision theory. Bayesian theory places a subjective distribution on the elements of a classical state space, each of whose members has degree of membership one. Degree of membership expresses the distinct idea that a DM may want to quantitatively express uncertainty regarding the composition of the state space. A mathematical distinction between subjective probabilities and degrees of membership is that the former must sum to one, but the latter need not. After formalizing basic ideas, we extend three prominent classical decision criteria−maximization of subjective expected welfare, minimax regret, and maximin−to our generalization of classical decision theory.",
+    "abstract_cn": "经典决策理论考虑这样的决策者（DM）：其面临选择集 C，并相信真实自然状态 s* 位于状态空间 S 中。目标函数 w(∙, ∙): C × S → R¹ 将行动与状态映射为福利。决策者希望最大化 w(∙, s*)，但并不知道 s*。状态空间指定了一组有标签的可能状态。可能性是二元的：S 中的每个状态都是可能的，而 S 之外没有任何状态是可能的。我们认为这种关于可能性的二元视角过于僵化，因而对经典理论进行推广。我们从有标签状态的论域 U 和一个剩余的无标签状态 r 出发。经典理论为每个 s ∈ (U, r) 赋予一个二元可能性指示变量 μ(s)。剩余状态 r 不是可能的，因此 μ(r) = 0。状态空间为 S = [s ∈ U: μ(s) = 1]。我们将 μ 的取值范围扩展为区间 [0, 1]。因此，μ 现在是一个衡量隶属度的实数，而“隶属度”一词借自模糊集合论。隶属函数 μ(∙): (U, r) → [0, 1] 在实质上不同于贝叶斯决策理论的主观概率分布，但与后者相一致。贝叶斯理论在经典状态空间的各个元素上赋予一个主观分布，其中每个成员的隶属度均为 1。隶属度表达了一种不同的观念：决策者可能希望定量表达关于状态空间构成的不确定性。主观概率与隶属度之间的一个数学区别是，前者之和必须为 1，而后者则不必。在形式化基本思想之后，我们将三个重要的经典决策准则——主观期望福利最大化、极小极大遗憾和极大极小——扩展至我们对经典决策理论的推广框架中。",
+    "url": "https://www.nber.org/papers/w36082",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36047",
-    "title": "Regret, Survival Beliefs, and Retirement Recommendations",
-    "title_cn": "后悔、生存信念与退休建议",
+    "id": "w36074",
+    "title": "The Impact of Medicare on Life Expectancy",
+    "title_cn": "Medicare 对预期寿命的影响",
     "authors": [
-      "Abigail Hurwitz",
-      "Olivia S. Mitchell"
+      "Andrew Goodman-Bacon",
+      "Charles Hutchinson",
+      "Adriana Lleras-Muney",
+      "Joseph Price",
+      "Dahai Yue"
     ],
-    "abstract": "We examine how information about others’ retirement regret affects annuitization and savings recommendations. In a survey experiment, participants received information about regret over not purchasing annuities or not saving enough for retirement. Responses were concentrated among individuals who underestimated their survival probabilities relative to population benchmarks, consistent with a survival belief-updating mechanism. Among underestimators, annuity regret information increased annuitization recommendations by 16.9 percentage points (approximately 38%), while savings regret information reduced recommendations to significantly increase saving by 15.4 percentage points (approximately 28%). Less regret-averse individuals reduced aggressive savings recommendations, while the positive response to annuity regret information was concentrated among more risk-averse respondents. The annuity effect was strongest among respondents with greater annuity knowledge than less knowledgeable respondents.",
-    "abstract_cn": "我们考察关于他人退休后悔的信息如何影响年金化与储蓄建议。在一项调查实验中，参与者获得了关于未购买年金或退休储蓄不足而后悔的信息。反应集中在那些相对于人口基准低估自身生存概率的个体中，这与生存信念更新机制相一致。在低估者中，年金后悔信息使建议进行年金化的比例提高了16.9个百分点（约38%），而储蓄后悔信息使建议显著增加储蓄的比例降低了15.4个百分点（约28%）。后悔厌恶程度较低的个体减少了激进储蓄建议，而对年金后悔信息的正向反应集中在风险厌恶程度较高的受访者中。年金效应在年金知识较多的受访者中强于知识较少的受访者。",
-    "url": "https://www.nber.org/papers/w36047",
-    "public_date": "2026-11-23",
+    "abstract": "This paper estimates the causal effects of Medicare on mortality rates and life expectancy among the program’s early recipients. We construct a new dataset of more than 26 million white individuals from the 1940 census who are linked to a death record through the FamilySearch Family Tree. We use Medicare’s introduction in 1966 to identify its effects on mortality rates for cohorts born between 1885 and 1915 using two pre-specified reduced-form designs: an interrupted time series and a staggered difference-in-differences. We combine short-run reduced-form estimates with a model of cohort mortality to estimate Medicare’s effects on life expectancy for a subset of these cohorts. We then use the model to investigate mechanisms and evaluate counterfactual eligibility ages. For white men, Medicare’s mortality reductions start small and grow with years of exposure to the program, increasing life expectancy at age 65 by an average of 0.58-1.64 years. Mortality reductions are larger for less-educated men but similar for high- and low-income men. The effects for white women are not robust across methods and specifications. In our counterfactual exercises, we estimate that Medicare eligibility at younger (older) ages could result in significant increases (decreases) in life expectancy.",
+    "abstract_cn": "本文估计 Medicare 对该项目早期受益者死亡率和预期寿命的因果影响。我们构建了一个新数据集，包含来自1940年人口普查的超过2600万名白人个体，并通过 FamilySearch Family Tree 将其与死亡记录相匹配。我们利用1966年 Medicare 的实施，采用两种预设的简约式设计——中断时间序列和交错双重差分——来识别其对1885年至1915年出生队列死亡率的影响。我们将短期简约式估计与队列死亡率模型相结合，以估计 Medicare 对其中部分队列预期寿命的影响。随后，我们利用该模型考察机制并评估反事实资格年龄。对白人男性而言，Medicare 带来的死亡率下降起初较小，并随暴露于该项目的年数增加而扩大，使65岁预期寿命平均提高0.58—1.64年。受教育程度较低的男性死亡率下降幅度更大，但高收入和低收入男性的降幅相近。对白人女性的影响在不同方法和设定下并不稳健。在反事实分析中，我们估计在更年轻（更年长）的年龄获得 Medicare 资格，可能导致预期寿命显著提高（降低）。",
+    "url": "https://www.nber.org/papers/w36074",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36058",
-    "title": "Beyond the First Best: Welfare and OPEC Market Power",
-    "title_cn": "超越最优：福利与 OPEC 市场势力",
+    "id": "w36065",
+    "title": "Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania",
+    "title_cn": "易于征收，难以承受：坦桑尼亚的移动货币税收与网络溢出效应",
     "authors": [
-      "John Asker",
-      "Allan Collard-Wexler",
-      "Charlotte De Cannière",
-      "Jan De Loecker"
+      "Youssef Benzarti",
+      "Santiago Garriga",
+      "Darío Tortarolo"
     ],
-    "abstract": "We introduce an empirical framework to quantify the welfare impact of market power, through coordinated production decisions by a cartel, while allowing for other distortions. We contrast two novel concepts – the marginal and the infra-marginal welfare loss – to a naive approach that fails to recognize the existence of other distortions operating alongside market power. We apply the framework to measure the impact of market power of OPEC in the global crude oil market. We leverage unique micro data on cost and production to quantify the deadweight loss and productive inefficiency due to the OPEC cartel. From 1970 onward, the naive approach implies that OPEC generated 2.2 trillion dollars of welfare losses, two-thirds from productive inefficiency and one-third from deadweight loss. Eliminating cost-minimization violations outside the cartel shrinks losses to around 0.7 trillion dollars, indicating that other frictions in the oil market are complementary to OPEC’s market power.",
-    "abstract_cn": "我们构建了一个实证框架，用于量化卡特尔通过协调生产决策所行使的市场势力带来的福利影响，同时允许其他扭曲存在。我们将两个新概念——边际福利损失与边际内福利损失——与一种未能认识到与市场势力同时存在的其他扭曲的朴素方法进行对比。我们将该框架应用于衡量 OPEC 在全球原油市场中的市场势力影响。我们利用关于成本与生产的独特微观数据，量化 OPEC 卡特尔导致的无谓损失和生产无效率。自 1970 年以来，朴素方法意味着 OPEC 造成了 2.2 万亿美元的福利损失，其中三分之二来自生产无效率，三分之一来自无谓损失。消除卡特尔之外对成本最小化的偏离会使损失缩小至约 0.7 万亿美元，这表明石油市场中的其他摩擦与 OPEC 的市场势力具有互补性。",
-    "url": "https://www.nber.org/papers/w36058",
-    "public_date": "2026-11-23",
+    "abstract": "This paper provides evidence that a tax on mobile money transactions shrinks its base by a third, that the base responds to whether it is taxed rather than to how much, and that the damage spreads through the payment network to users and payments that are not taxed. First, using the complete transaction records of Tanzania's three largest providers around a levy on transfers and withdrawals introduced in July 2021, we show that the levy reduces the volume of taxed transactions by 23 percent and their average value by 13 percent relative to untaxed transactions, an elasticity of about 10. Second, we show that a cut of about 30 percent seven weeks later brings none of it back, nor do two further cuts, while the removal of the levy on transfers in 2023 does, slowly. Third, we find that the damage travels from user to user: senders whose contacts go quiet cut back instead of sending to others, and payments from businesses into wallets, which include wages, fall by about a tenth although they are not taxed. Because the base is this responsive, the levy destroys 47 cents of surplus for every shilling it raises, several times the cost of a value-added tax.",
+    "abstract_cn": "本文提供证据表明，对移动货币交易征税会使其税基缩小三分之一；税基对是否被征税而非征多少做出反应；且损害会通过支付网络扩散到未被征税的用户和支付。首先，利用坦桑尼亚三大移动货币提供商在2021年7月对转账和取款开征一项税费前后的完整交易记录，我们表明，相对于未被征税的交易，该税费使应税交易量下降23%、应税交易平均金额下降13%，弹性约为10。其次，我们表明，七周后约30%的减税没有恢复任何交易，随后两次进一步减税也没有，而2023年取消对转账的征税则缓慢地使其恢复。第三，我们发现损害会在用户之间传导：联系人不再活跃的发送者会减少发送，而不是转向其他人；企业向钱包的付款（包括工资）下降约十分之一，尽管这些付款并未被征税。由于税基反应如此之大，该税费每筹集1先令就会造成47美分的剩余损失，是增值税成本的数倍。",
+    "url": "https://www.nber.org/papers/w36065",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36042",
-    "title": "The Effects of Private Plan Subsidies on Enrollment: Evidence from Medicare Advantage",
-    "title_cn": "私营计划补贴对参保的影响：来自 Medicare Advantage 的证据",
+    "id": "w36064",
+    "title": "Managing Drug Use Through Administrative Burden: Evidence from Medicaid",
+    "title_cn": "通过行政负担管理药物使用：来自 Medicaid 的证据",
     "authors": [
-      "Paul D. Jacobs",
-      "Timothy J. Layton"
+      "Abby E. Alpert",
+      "Ruochen Sun"
     ],
-    "abstract": "Some social insurance programs, including the Medicare program in the United States, allow beneficiaries to choose between public and private insurance firms. In these types of programs, the government will often provide a voucher to those who opt for private firms. A key policy decision is the level of this voucher, and a key input to that decision is the elasticity of enrollment in the public versus the private option with respect to the size of the voucher. We estimate this elasticity in the Medicare program, where recent work has provided remarkably little evidence on how Medicare Advantage (MA) enrollment responds to payment despite the program’s rapid growth. We leverage the fact that the formula determining county-level “benchmark” payments (vouchers) involves coarse thresholds based on county-level spending and counties occasionally move across these thresholds, providing a shock to the vouchers unrelated to beneficiary demand. Using several complementary estimation strategies, we find that a 1 percent increase in a county’s benchmark raises MA enrollment by roughly half a percentage point within three years, implying an elasticity of about 2. Applying this estimate to a policy counterfactual that sets benchmarks at 95 percent of county fee-for-service spending implies a decline in MA enrollment of about 6.1 percentage points, or roughly one-quarter of our sample. We also provide suggestive evidence, consistent with prior work, that the increase in benchmarks gets passed through in the form of additional benefits, providing a mechanism for the enrollment increases.",
-    "abstract_cn": "一些社会保险项目（包括美国的 Medicare 计划）允许受益者在公立与私营保险机构之间进行选择。在这类项目中，政府通常会向选择私营保险机构的人提供补贴券。一个关键政策决策是补贴券的水平，而该决策的一个关键输入是公共选项与私人选项的参保率相对于补贴券规模的弹性。我们在 Medicare 计划中估计这一弹性；尽管 Medicare Advantage（MA）增长迅速，但近期研究对于 MA 参保率如何响应支付所提供的证据却少得惊人。我们利用如下事实：决定县级“基准”支付（补贴券）的公式包含基于县级支出的粗略阈值，且县偶尔会跨过这些阈值，从而形成与受益人需求无关的补贴券冲击。使用多种互补的估计策略，我们发现，一个县的基准提高 1% 会使 MA 参保率在三年内提高约 0.5 个百分点，意味着弹性约为 2。将这一估计应用于一个政策反事实——将基准设定为各县按服务付费支出的 95%——意味着 MA 参保率下降约 6.1 个百分点，约相当于我们样本的四分之一。我们还提供了与先前研究一致的提示性证据：基准提高会以额外福利的形式传导，从而为参保率上升提供了一种机制。",
-    "url": "https://www.nber.org/papers/w36042",
-    "public_date": "2026-11-23",
+    "abstract": "Social safety net programs that allocate benefits to low-income individuals typically rely on administrative hurdles, rather than prices, to ration access. We study the impact of prior authorization, one of the most widely used non-price mechanisms for managing prescription drug use in Medicaid. We introduce a Regression-Discontinuity (RD) design leveraging age-based discontinuities in prior authorization restrictions to isolate its impact on utilization from other features of insurance design. Children below (or above) a certain age must obtain prior authorization for the same drugs that children on the other side of the age cutoff can fill without prior authorization. These age cutoffs vary across plans within a state, providing a unique source of identification. We find significant reductions in prescription drug use and spending for ADHD drugs. Using novel plan-level data on prior authorization approval criteria, which allows us to identify patients eligible for treatment, we show that these effects are primarily driven by the administrative hassles of the prior authorization process rather than by improved targeting of treatment.",
+    "abstract_cn": "向低收入人群分配补助的社会安全网项目，通常依靠行政障碍而非价格来限制服务获取。我们研究预先授权——Medicaid 中管理处方药使用最广泛使用的非价格机制之一——的影响。我们采用断点回归（RD）设计，利用预先授权限制中基于年龄的断点，将其对利用的影响与保险设计的其他特征分离。低于（或高于）某一年龄的儿童必须为同一类药物获得预先授权，而年龄阈值另一侧的儿童则可在无需预先授权的情况下配药。这些年龄阈值在一个州内不同计划之间存在差异，提供了独特的识别来源。我们发现 ADHD 药物的处方药使用和支出显著下降。利用关于预先授权批准标准的新计划层面数据——这使我们能够识别符合治疗条件的患者——我们表明，这些效应主要由预先授权流程的行政繁琐程序所驱动，而非由治疗对象筛选的改善所驱动。",
+    "url": "https://www.nber.org/papers/w36064",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36037",
-    "title": "Designing Low Emission Zones: Theory and Evidence",
-    "title_cn": "低排放区设计：理论与证据",
+    "id": "w36084",
+    "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending",
+    "title_cn": "Jeeves 会怎么做？通胀预期、人工智能建议与家庭支出",
     "authors": [
-      "Nano Barahona",
-      "Natalia Fabra",
-      "Imelda",
-      "Juan-Pablo Montero"
+      "Yuriy Gorodnichenko",
+      "Philipp Heil"
     ],
-    "abstract": "Low Emission Zones (LEZs), which exclude polluting vehicles from parts of a city, are spreading. Yet how their design affects welfare is poorly understood. Unlike price instruments, LEZs ration access inefficiently, imposing costs on inframarginal drivers of restricted vehicles. In our model, welfare is quasi-convex in LEZ size, yielding bang-bang principles: LEZs should be as large as possible or not implemented at all; cleaner vehicles (e.g., hybrids) could be exempt as transition technologies but later restricted, which may require planner commitment. Using new-car purchases, we find Madrid’s LEZ shifted buyers toward cleaner cars, but the surplus losses of switchers and inframarginal drivers exceeded emission savings.",
-    "abstract_cn": "低排放区（LEZs）通过将高污染车辆排除在城市部分地区而不断推广。然而，其设计如何影响福利仍知之甚少。与价格型工具不同，LEZs 以低效率方式配给通行权，对受限车辆的非边际驾驶者造成成本。在我们的模型中，福利关于 LEZ 规模是拟凸的，由此得出“bang-bang”式原则：LEZs 应尽可能大，否则就根本不应实施；更清洁车辆（如混合动力车）可以作为过渡技术获得豁免，但之后应受到限制，而这可能需要计划者承诺。利用新车购买数据，我们发现马德里的 LEZ 使购车者转向更清洁汽车，但转换者和非边际驾驶者的剩余损失超过了排放节约。",
-    "url": "https://www.nber.org/papers/w36037",
-    "public_date": "2026-11-23",
+    "abstract": "Using a large survey, we provide new evidence on how households use generative AI for macroeconomic information and advice. In a randomized controlled trial, we generate exogenous variation in inflation expectations and in access to a conversation with an AI assistant, allowing us to study how interactions with AI shape behavioral responses to expectations. Respondents mostly ask about their household budgets, and the AI generally recommends cutting back on expenditures. We show that this advice changes how expectations translate into planned and actual spending, so the pass-through from beliefs to actions is malleable. At the same time, the conversation leaves respondents' uncertainty, narratives about inflation, and understanding of economic concepts largely unchanged, pointing to a distinct friction: households may know what will happen without knowing what to do about it.",
+    "abstract_cn": "利用一项大型调查，我们提供了关于家庭如何使用生成式人工智能获取宏观经济信息和建议的新证据。在一项随机对照试验中，我们针对通胀预期以及能否获得与人工智能助手对话的机会制造外生变化，从而得以研究与人工智能的互动如何塑造对预期的行为反应。受访者大多询问家庭预算，而人工智能通常建议削减支出。我们表明，这一建议改变了预期如何转化为计划支出和实际支出，因此从信念到行动的传导是可塑的。与此同时，对话基本没有改变受访者的不确定性、关于通胀的叙事以及对经济概念的理解，这指向一种独特的摩擦：家庭可能知道将会发生什么，却不知道该如何应对。",
+    "url": "https://www.nber.org/papers/w36084",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36039",
-    "title": "Democratizing Venture Capital: Tax Incentives and the Geographic Expansion of Startup Investing",
-    "title_cn": "风险投资民主化：税收激励与初创企业投资的地理扩张",
+    "id": "w36076",
+    "title": "Gender Disparities in the Welfare Effect of the Minimum Wage",
+    "title_cn": "最低工资福利效应中的性别差异",
     "authors": [
-      "Murillo Campello",
-      "Guilherme Junqueira"
+      "Decio Coviello",
+      "Erika Deserranno",
+      "Nicola Persico"
     ],
-    "abstract": "Can tax subsidies expand the geographic reach of startup investing? Despite decades of growth, venture capital (VC) remains concentrated in a handful of metropolitan areas, leaving most of the country with limited access to startup financing. We study the 2009–2010 enhancement of the Qualified Small Business Stock (QSBS) program, which eliminated federal capital gains taxes on investments in qualifying startups. By raising the payoff to success, the reform made riskier investments more attractive, including entry into unfamiliar markets. This incentive is especially strong for VC funds. Relative to similarly sized metros that already had VC, the reform raised the probability that a previously unserved metro received VC investment in qualifying sectors by 8 to 10 percentage points. There was no comparable increase in sectors excluded from QSBS or among angel investors, who receive the same tax benefit. Startups in newly served markets performed like those in other non-hub markets, created high-wage jobs, and attracted scientific and technical workers, some from established hubs. Our findings suggest that a sufficiently large subsidy can extend VC into markets it had long bypassed, even with no requirement on where startups are located.",
-    "abstract_cn": "税收补贴能否扩大初创企业投资的地理覆盖范围？尽管经历了数十年的增长，风险投资（VC）仍集中在少数大都市区，全国大部分地区获得初创企业融资的机会有限。我们研究了2009—2010年对合格小企业股票（QSBS）计划的强化，该改革取消了针对合格初创企业投资的联邦资本利得税。通过提高成功投资的收益，这项改革使风险更高的投资更具吸引力，包括进入不熟悉的市场。这一激励对VC基金尤其强烈。相对于已有VC且规模相近的大都市区，该改革使此前未获得VC投资的大都市区在符合QSBS条件的行业获得VC投资的概率提高了8至10个百分点。在被QSBS排除的行业，或同样享受这一税收优惠的天使投资人中，没有出现可比程度的增长。新获得投资市场的初创企业表现与其他非中心市场中的初创企业相似，创造了高工资岗位，并吸引了科技人员，其中一些人来自既有中心。我们的发现表明，足够大的补贴可以将VC扩展到其长期绕过的市场，即使不对初创企业的选址施加任何要求。",
-    "url": "https://www.nber.org/papers/w36039",
-    "public_date": "2026-11-23",
+    "abstract": "We study how women and men working in the same minimum-wage supported job respond to, and benefit from, a minimum wage increase. Using administrative data from a major US retailer, we find that the welfare of women increases less with the minimum wage hike than that of men, even though both attain comparable pay raises. We show that this occurs because women exert more effort in response to the minimum wage increase, driven by their greater need for job retention due to less favorable outside options. This evidence points to a generalizable mechanism whereby disparities outside the firm account for welfare disparities in the impact of an important gender-neutral policy (i.e., the minimum wage) inside the firm.",
+    "abstract_cn": "我们研究在同一类受最低工资支撑的岗位上工作的女性和男性如何对最低工资上调作出反应并从中受益。利用一家美国大型零售商的行政数据，我们发现，最低工资上调带来的女性福利增幅小于男性，尽管二者获得了可比幅度的加薪。我们表明，其原因在于女性会因最低工资上调而付出更多努力，而这又源于她们的外部选择较差、因而更需要保住工作。这一证据指向一个可推广的机制：企业外部的差异解释了企业内部一项重要的性别中性政策（即最低工资）影响下的福利差异。",
+    "url": "https://www.nber.org/papers/w36076",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36051",
-    "title": "Climate Risk, Real Estate, and Property Insurance",
-    "title_cn": "气候风险、房地产与财产保险",
+    "id": "w36077",
+    "title": "Intermediaries, Quality Incentives, and Upgrading along Supply Chains",
+    "title_cn": "中间商、质量激励与沿供应链的升级",
     "authors": [
-      "Benjamin L. Collier",
-      "Benjamin J. Keys",
-      "Philip Mulder"
+      "Jie Bai",
+      "Lauren F. Bergquist",
+      "Ameet Morjaria",
+      "Russell Morton",
+      "Yulu Tang"
     ],
-    "abstract": "Growing climate risk threatens long-lived, fixed physical assets like real estate. To navigate this risk, homeowners and prospective buyers rely on market signals, including property values and insurance costs. The effectiveness of these market signals depends on whether standard economic assumptions hold. In this review, we assess whether housing and insurance markets accurately reflect climate risk, and whether market participants receive and respond to those signals. A rapidly growing literature documents substantial frictions in each part of the chain from climate risk to prices, with downstream consequences for adaptation and recovery. We conclude that these frictions call into question whether the price signals provided by real estate and insurance markets are likely to steer households into outcomes that are resilient to growing climate risk.",
-    "abstract_cn": "日益上升的气候风险威胁着房地产等长期存续的固定实物资产。为应对这一风险，房主和潜在购房者依赖市场信号，包括房产价值和保险成本。这些市场信号的有效性取决于标准经济学假设是否成立。在本综述中，我们评估住房市场和保险市场是否准确反映气候风险，以及市场参与者是否接收到这些信号并对其作出反应。快速增长的文献记录了从气候风险到价格这一链条的各个环节都存在显著摩擦，并对适应与恢复产生下游影响。我们得出结论：这些摩擦使房地产市场和保险市场提供的价格信号能否引导家庭走向能够抵御日益上升的气候风险的结果，受到质疑。",
-    "url": "https://www.nber.org/papers/w36051",
-    "public_date": "2026-11-23",
+    "abstract": "Many low-income countries remain concentrated in low-quality production despite substantial quality premiums in world markets. We study how domestic intermediaries shape incentives for quality upgrading and where it occurs along supply chains. In Uganda's coffee industry, we collect transaction-level prices and lab-based quality measures along the chain. We document that the quality premium falls by roughly half from the export gate to the farm gate. We develop a model in which intermediaries' buyer power and their own upgrading can both compress the premium. Buyer power distorts upgrading incentives and shifts profits away from farmers, while intermediary upgrading adds value and can benefit farmers by raising demand for low-quality coffee. To disentangle these mechanisms, we run a field experiment offering randomized, quality-contingent contracts to farmers and intermediaries to separately identify costs and markdowns. We find that buyer power plays the larger role in compressing the premium and reducing farmer profits, while intermediary upgrading benefits farmers and matters most for aggregate high-quality output. Counterfactuals show that \"cutting out the middleman\" involves a trade-off: it raises farmer profits but sharply reduces high-quality exports. By contrast, easing intermediaries' entry into high-quality trade raises both farmer profits and high-quality exports.",
+    "abstract_cn": "许多低收入国家尽管面对世界市场上的可观质量溢价，仍集中于低质量生产。我们研究国内中间商如何塑造质量升级激励，以及质量升级在供应链的何处发生。在乌干达咖啡产业，我们沿供应链收集交易层面价格和基于实验室的质量测量指标。我们发现，从出口关口到农场门口，质量溢价下降约一半。我们构建一个模型，其中中间商的买方力量和其自身升级都能压缩这一溢价。买方力量扭曲升级激励，并使利润从农民手中转移出去；而中间商升级则增加价值，并可通过提高对低质量咖啡的需求而使农民受益。为区分这些机制，我们开展田野实验，向农民和中间商提供随机化的质量挂钩合同，以分别识别成本与压价幅度。我们发现，买方力量在压缩质量溢价和减少农民利润方面作用更大，而中间商升级使农民受益，并且对高质量总产出最为重要。反事实表明，“去掉中间商”存在权衡：它会提高农民利润，但会大幅减少高质量出口。相比之下，便利中间商进入高质量贸易则会同时提高农民利润和高质量出口。",
+    "url": "https://www.nber.org/papers/w36077",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
   },
   {
-    "id": "w36059",
-    "title": "Supply-Side Drivers of Long-Acting Reversible Contraceptives: Evidence from Medicaid Beneficiaries",
-    "title_cn": "长效可逆避孕药具的供给侧驱动因素：来自 Medicaid 受益者的证据",
+    "id": "w36069",
+    "title": "The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility",
+    "title_cn": "老人与基因：对社会流动性加性遗传模型的十三项检验",
     "authors": [
-      "Maya Rossin-Slater",
-      "Natalia Serna",
-      "Lin-Tung Tsai"
+      "Zachary Ward"
     ],
-    "abstract": "U.S. federal law mandates that most insurers offer contraceptives for free to patients, yet nearly one in three women of reproductive age still report inadequate access to contraceptive services. With demand-side affordability barriers largely removed, supply-side factors—the actions of healthcare facilities and providers—may be critical in explaining this unmet need. This paper examines supply-side determinants of long-acting reversible contraceptive (LARC) use among Medicaid beneficiaries, a population for whom both LARCs and oral contraceptives (OCs) are covered at zero out-of-pocket cost. Unlike OCs, LARCs require clinician insertion and upfront device stocking, making them especially vulnerable to supply-side forces. Using national Medicaid claims data from 2015–2019 and a movers design that separates place-based from patient-based variation, we find that local supply-side factors explain 58.5 percent of geographic variation in LARC use—substantially more than the 37.7 percent explained for OCs. We then estimate the causal effects of a supply-side policy that substantially lowers the cost of stocking LARCs for safety-net providers: the 340B Drug Pricing Program. Leveraging the staggered timing of program participation across clinics in an event-study design, we find that the arrival of the first participating clinic in an enrollee's ZIP code increases LARC use by 4.3 percent without displacing OC use or increasing LARC removals. Together, these findings identify the supply side as both a key source of unmet contraceptive need and a promising target for policy to improve access to the most effective forms of contraception.",
-    "abstract_cn": "美国联邦法律规定，多数保险公司须向患者免费提供避孕药具，但仍有近三分之一的育龄女性报告难以充分获得避孕服务。在需求侧的可负担性障碍已基本消除的情况下，供给侧因素——即医疗机构和医务人员的行为——可能是解释这一未满足需求的关键。本文考察 Medicaid 受益者使用长效可逆避孕（LARC）的供给侧决定因素；对这一人群而言，LARC 与口服避孕药（OCs）均以零自付费用获得覆盖。与 OCs 不同，LARC 需要由临床医生置入，并需预先对器械备货，因而尤其容易受到供给侧力量的影响。我们使用 2015—2019 年全国 Medicaid 理赔数据，以及一个将地区层面变异与患者层面变异相分离的迁移者设计（movers design），发现本地供给侧因素解释了 LARC 使用地理变异的 58.5%，明显高于对 OCs 所解释的 37.7%。随后我们估计了一项大幅降低安全网医疗机构 LARC 备货成本的供给侧政策——340B 药品定价计划——的因果效应。我们借助各诊所参与该计划的时点交错这一特征，采用事件研究设计，发现参保人所在邮政编码区域内首家参与诊所的出现使 LARC 使用增加 4.3%，且未挤出 OCs 使用，也未增加 LARC 取出。综合来看，这些发现表明，供给侧既是避孕需求未得到满足的关键来源，也是改善最有效避孕方式可及性的一个有前景的政策着力点。",
-    "url": "https://www.nber.org/papers/w36059",
-    "public_date": "2026-11-23",
+    "abstract": "A prominent view holds that social mobility is largely indistinguishable from genetic inheritance (Clark 2023). In this model, parents pass social status through the genes they transmit rather than the environments they provide. Differences in observed social mobility across time and place therefore reflect differences in assortative mating, heritability, and measurement error. I test thirteen predictions of this model using linked U.S. census records for over 50 million white Americans from 1850 to 1940. Most predictions fail. First, the model is internally inconsistent. Because the model mechanically links intergenerational transmission to who marries whom, parameter estimates from biological relatives should match those from in-laws. But reconciling these estimates across states and birth cohorts requires implausible variation in genetic sorting and impossible values of heritability. Expanding the data through multiple marriage and sibling links to observe 113 education correlations across extended kin, I show that parameters estimated from biological relatives fail to predict in-law correlations, yielding a negative out-of-sample R-squared, a result also found in Sweden and Denmark. Second, the results suggest an important role for shared environments. Sibling correlations exceed father-son correlations, contrary to the model's prediction, and fathers who raise children (whether biological, adoptive, or stepfathers) predict adult outcomes nearly as well regardless of whether they provide the genes. These results reject Clark's formulation and suggest a role for shared environments that matter more for siblings close in age, show little rivalry across children, reflect the influence of rearing parents, and extend beyond the immediate household to cousins and in-laws.",
+    "abstract_cn": "一种流行观点认为，社会流动性在很大程度上与遗传继承难以区分（Clark 2023）。在该模型中，父母通过传递的基因而非提供的环境来传递社会地位。因此，不同时间和地点观察到的社会流动性差异反映了选型婚配、遗传性和测量误差的差异。我使用 1850 年至 1940 年间超过 5000 万美国白人的链接美国人口普查记录，检验该模型的 13 项预测。大多数预测不成立。第一，该模型内部不一致。由于该模型机械地将代际传递与谁和谁结婚联系起来，来自生物学亲属的参数估计应与来自姻亲的参数估计相匹配。但要在各州和出生队列之间调和这些估计，需要遗传分选出现不合理的变化，以及遗传性取不可能的值。通过多重婚姻和兄弟姐妹链接扩展数据，以观察扩展亲属间的 113 个教育相关性，我表明从生物学亲属估计的参数无法预测姻亲相关性，产生负的样本外 R 平方，这一结果在瑞典和丹麦也同样出现。第二，结果表明共享环境具有重要作用。兄弟姐妹相关性超过父子相关性，这与模型预测相反；而抚养孩子的父亲（无论是生物学父亲、养父还是继父）在预测成年结果方面几乎同样好，无论他们是否提供基因。这些结果否定了 Clark 的设定，并表明共享环境发挥作用：它对年龄相近的兄弟姐妹更重要，在子女之间几乎没有竞争性，反映了抚养父母的影响，并超出直系家庭而延伸至堂/表兄弟姐妹和姻亲。",
+    "url": "https://www.nber.org/papers/w36069",
+    "public_date": "2026-11-30",
     "translation_status": {
       "title": "success",
       "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-11-23T22:08:35Z"
+    "fetched_at": "2026-11-30T15:59:00Z"
+  },
+  {
+    "id": "w36067",
+    "title": "Who Benefits from Remote Work?",
+    "title_cn": "谁从远程办公中受益？",
+    "authors": [
+      "Abhinav Gupta",
+      "Arpit Gupta",
+      "Elena Simintzi"
+    ],
+    "abstract": "We examine how remote work affects productivity and employment outcomes for firms at different stages of their lifecycle. Using an instrumental variables design based on pre-pandemic occupational remote work suitability, we find the productivity benefits of remote work are higher for startups than established firms. This differential is consistent with two channels: labor market scaling and equity compensation. Remote startups experience substantially higher hiring rates than remote established firms, overcoming geographical hiring constraints for talent acquisition, and may align incentives for remote workers through equity compensation. Our findings suggest that remote work alleviates key disadvantages that young firms face in hiring, expanding, and competing for talent, while established firms experience challenges when adopting remote working practices.",
+    "abstract_cn": "我们考察远程办公如何影响处于不同生命周期阶段企业的生产率与就业结果。基于疫情前职业层面远程办公适宜性的工具变量设计，我们发现，远程办公带来的生产率收益在初创企业中高于成熟企业。这一差异与两个渠道相一致：劳动力市场规模化与股权薪酬。远程初创企业的招聘率显著高于远程成熟企业，从而克服人才获取中的地理招聘约束，并可能通过股权薪酬使远程员工的激励保持一致。我们的发现表明，远程办公缓解了年轻企业在招聘、扩张和人才竞争方面面临的关键劣势，而成熟企业在采用远程办公实践时则面临挑战。",
+    "url": "https://www.nber.org/papers/w36067",
+    "public_date": "2026-11-30",
+    "translation_status": {
+      "title": "success",
+      "abstract": "success"
+    },
+    "translation_error": null,
+    "translation_prompt_version": "econ-zh-v7-f0ad525007",
+    "fetched_at": "2026-11-30T15:59:00Z"
   }
 ]

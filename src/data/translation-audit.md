@@ -1,7 +1,7 @@
 # Translation Audit
 
-- Generated at: `2026-11-23T22:08:35Z`
-- Paper count: `24`
+- Generated at: `2026-11-30T15:59:00Z`
+- Paper count: `25`
 - Glossary version: `econ-zh-v7-f0ad525007`
 - Suspect translation hits: `0`
 - Preferred-term misses: `0`
@@ -35,27 +35,18 @@ No structural translation quality warnings were found.
 
 | Fragment | Papers |
 | --- | --- |
-| AEA | w36044 |
-| AlphaFold2 | w36045 |
-| bang-bang | w36037 |
-| CFO | w36057 |
-| Duke | w36057 |
-| Federal Reserve CFO | w36057 |
-| LARC | w36059 |
-| LED | w36060 |
-| LEZ | w36037 |
-| LEZs | w36037 |
-| LLM | w36057 |
-| Medicare | w36042 |
-| Medicare Advantage | w36042 |
-| movers design | w36059 |
-| OCs | w36059 |
-| OPEC | w36058 |
-| RCT Registry | w36044 |
-| Survey | w36057 |
-| Tether | w36056 |
-| UIP | w36052 |
-| wealth-to-dividend ratio | w36046 |
+| ADHD | w36064 |
+| BBCE | w36070 |
+| Clark | w36069 |
+| DWS | w36072 |
+| FamilySearch Family Tree | w36074 |
+| FPL | w36070 |
+| HYDE | w36062 |
+| IEEPA | w36063 |
+| Jeeves | w36084 |
+| Medicare | w36074 |
+| SNAP | w36070 |
+| underlying benefit availability | w36079 |
 
 ## Maintenance Notes
 
