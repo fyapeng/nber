@@ -2,7 +2,7 @@
 
 这个项目会自动获取最新一期 NBER Working Papers，抓取论文标题、作者、摘要和原文链接，并用 DeepSeek API 生成中文标题与中文摘要。最终数据会写入 Astro 静态站点并发布到 GitHub Pages。
 
-网站地址：`https://fyapeng.com/nber/`
+网站地址：`https://nber.fyapeng.com/`
 
 ## 功能概览
 
@@ -40,7 +40,7 @@ npm run dev
 启动后访问公众号编辑器：
 
 ```text
-http://localhost:4321/nber/wechat-editor/
+http://localhost:4321/wechat-editor/
 ```
 
 编辑器支持：
@@ -101,7 +101,7 @@ npm run wechat:draft -- --issue=3
 npm run wechat:draft -- --issue=1 --update=已有草稿的_MEDIA_ID
 ```
 
-默认上传设置为：作者 `YAPO`、视觉空白摘要、开启评论且不限粉丝、阅读原文指向 `https://fyapeng.com/nber/`、不自动发布。脚本只写入草稿箱，最终发布仍在微信公众平台后台人工确认。
+默认上传设置为：作者 `YAPO`、视觉空白摘要、开启评论且不限粉丝、阅读原文指向 `https://nber.fyapeng.com/`、不自动发布。脚本只写入草稿箱，最终发布仍在微信公众平台后台人工确认。
 
 ### 自动化边界
 
