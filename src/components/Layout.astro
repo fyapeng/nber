@@ -27,21 +27,25 @@ const onEditor = path.includes("/wechat-editor");
     <meta name="theme-color" content="#f3f0e8" />
     <title>{title}</title>
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet" />
   </head>
   <body>
     <header class="topbar">
       <div class="wrap topbar__inner">
         <a class="brand" href={base} aria-label="NBER Weekly 首页">
           <img src={`${base}brand/sencium-icon-dark.png`} alt="" width="28" height="28" />
-          <b>申椿</b><span>Sencium</span>
+          <b>申椿 · NBER</b>
         </a>
         <nav class="sites" aria-label="站点">
+          <a href="https://sencium.org/">主站</a>
+          <a href="https://senecon.sencium.org/">学堂</a>
+          <a href="https://methods.sencium.org/">方法</a>
+          <i class="sep" aria-hidden="true"></i>
           <a href={base} aria-current={onEditor ? undefined : "page"}>NBER Weekly</a>
           <a href="https://top5papers.sencium.org/">五大期刊</a>
           <a href="https://senlab.sencium.org/">SenLab</a>
-          <i class="sep" aria-hidden="true"></i>
-          <a href={`${base}wechat-editor/`} aria-current={onEditor ? "page" : undefined}>公众号编辑器</a>
-          <a href="https://github.com/fyapeng/nber" target="_blank" rel="noreferrer noopener">GitHub</a>
         </nav>
       </div>
     </header>

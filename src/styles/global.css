@@ -14,8 +14,8 @@
   --accent-soft: #f1e1da;
   --link: #24507a;
   --focus: rgba(158, 47, 34, 0.28);
-  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
-  --sans: "Inter", "Segoe UI", system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --serif: "Noto Serif SC", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: "Noto Sans SC", "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
   --mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
   --maxw: 1160px;
   --rail: 252px;
@@ -74,7 +74,7 @@ main, .wrap { width: min(var(--maxw), calc(100% - 48px)); margin: 0 auto; }
 .sites .sep { width: 1px; margin: 6px 6px; background: var(--rule); flex: none; }
 
 /* ---------- masthead ---------- */
-.masthead { padding: 44px 0 26px; border-bottom: 3px double var(--ink); }
+.masthead { padding: 34px 0 22px; border-bottom: 2px solid var(--ink); }
 .masthead__kicker {
   display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 10px;
   font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
@@ -82,8 +82,8 @@ main, .wrap { width: min(var(--maxw), calc(100% - 48px)); margin: 0 auto; }
 .masthead__kicker b { color: var(--accent); font-weight: 600; }
 .masthead__row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; }
 .masthead__title {
-  margin: 0; font-family: var(--serif); font-weight: 500; letter-spacing: .01em;
-  font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1;
+  margin: 0; font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em;
+  font-size: clamp(1.8rem, 3.2vw, 2.5rem); line-height: 1.25;
 }
 .masthead__title i { font-style: italic; font-weight: 400; color: var(--ink-2); }
 .masthead__sub { margin: 14px 0 0; max-width: 620px; color: var(--ink-2); font-size: 1.02rem; }
