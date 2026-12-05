@@ -267,7 +267,7 @@ a.entry__en:hover { color: var(--link); text-decoration: underline; text-decorat
 .site-footer p { margin: 0; max-width: 720px; }
 .site-footer a { color: var(--ink-2); }
 
-.eyebrow { margin: 0 0 6px; color: var(--accent); font-size: .76rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+.eyebrow { margin: 0 0 6px; color: var(--accent); font-size: .78rem; font-weight: 500; letter-spacing: .04em; }
 
 /* ---------- small screens ---------- */
 @media (max-width: 980px) {

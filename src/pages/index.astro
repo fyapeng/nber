@@ -10,6 +10,6 @@ const issues = (archive as any[])
   .sort((a, b) => b.date.localeCompare(a.date));
 ---
 
-<Layout title="NBER Weekly · 本周 NBER 工作论文">
+<Layout>
   <IssueView papers={papers} batchDate={meta.batch_date || ""} lastUpdated={meta.last_updated} issues={issues} latest />
 </Layout>

@@ -9,13 +9,26 @@ interface Props {
 }
 
 const {
-  title = "NBER Weekly · 本周 NBER 工作论文",
+  title = "",
   description = "每周 NBER Working Papers 中文导读",
   theme = "auto",
 } = Astro.props;
+const siteTitle = "NBER 每周论文 · Sencium NBER Weekly";
+const pageTitle = title ? `${title} · ${siteTitle}` : siteTitle;
 const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 const path = Astro.url.pathname;
 const onEditor = path.includes("/wechat-editor");
+const canonicalUrl = new URL(path, Astro.site ?? "https://nber.sencium.org").toString();
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://nber.sencium.org/#website",
+  "url": "https://nber.sencium.org/",
+  "name": siteTitle,
+  "description": "每周 NBER Working Papers 中文导读",
+  "inLanguage": "zh-CN",
+  "publisher": { "@id": "https://sencium.org/#organization" },
+});
 ---
 
 <!doctype html>
@@ -24,12 +37,24 @@ const onEditor = path.includes("/wechat-editor");
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#f3f0e8" />
-    <title>{title} · 申椿</title>
-    <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+    <meta name="theme-color" content="#141413" />
+    <title>{pageTitle}</title>
+    <meta property="og:site_name" content="申椿 Sencium" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content="https://nber.sencium.org/brand/icon-512.png" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" href={`${base}favicon.ico`} sizes="any" />
+    <link rel="icon" type="image/svg+xml" href={`${base}brand/favicon.svg`} />
+    <link rel="icon" type="image/png" sizes="48x48" href={`${base}brand/favicon-48x48.png`} />
+    <link rel="apple-touch-icon" sizes="180x180" href={`${base}brand/apple-touch-icon.png`} />
+    <link rel="manifest" href={`${base}site.webmanifest`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json" set:html={jsonLd} />
   </head>
   <body>
     <header class="topbar">
@@ -40,7 +65,7 @@ const onEditor = path.includes("/wechat-editor");
         </a>
         <nav class="sites" aria-label="站点">
           <a href="https://sencium.org/">主站</a>
-          <a href="https://senecon.sencium.org/">学堂</a>
+          <a href="https://ocw.sencium.org/">学堂</a>
           <a href="https://methods.sencium.org/">方法</a>
           <i class="sep" aria-hidden="true"></i>
           <a href={base} aria-current={onEditor ? undefined : "page"}>NBER Weekly</a>
@@ -63,13 +88,14 @@ const onEditor = path.includes("/wechat-editor");
   <div class="sn-inner">
     <a class="sn-brand" href="https://sencium.org/">申椿主站</a>
     <div class="sn-links">
-        <a href="https://senecon.sencium.org/">申椿学堂</a>
+        <a href="https://ocw.sencium.org/">申椿学堂</a>
         <a href="https://methods.sencium.org/">实证方法</a>
         <a href="https://ume.sencium.org/">理解现代经济学</a>
         <a href="https://healthecon.sencium.org/">健康经济学</a>
         <a href="https://senlab.sencium.org/">SenLab 文献库</a>
         <a href="/" aria-current="location">NBER Weekly</a>
         <a href="https://top5papers.sencium.org/">Top5 论文</a>
+        <a href="https://med.sencium.org/">诊疗手册</a>
         <a href="https://senecon-see.sencium.org/">结构估计导论</a>
         <a href="https://senecon-ote.sencium.org/">最优运输理论</a>
         <a href="https://wechat-editor.sencium.org/">排版工具</a>
