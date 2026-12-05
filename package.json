@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/build-sitemap.mjs dist https://nber.sencium.org",
     "preview": "astro preview",
     "wechat:draft": "node scripts/wechat-draft.mjs"
   },

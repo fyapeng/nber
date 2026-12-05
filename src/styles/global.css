@@ -306,3 +306,25 @@ a.entry__en:hover { color: var(--link); text-decoration: underline; text-decorat
   .journal-head p { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .entry.flash { animation: none; } }
+
+/* 申椿站群导航 */
+.sencium-network {
+  background: #222b28;
+  color: #f3f1e9;
+  padding: 20px clamp(20px, 5vw, 72px);
+  font: 14px/1.6 system-ui, sans-serif;
+}
+.sencium-network .sn-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+}
+.sencium-network .sn-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.sencium-network a { color: #e3e6dc; font: inherit; text-decoration: none; padding: 3px 0; }
+.sencium-network a.sn-brand { color: #fff; font-family: Georgia, serif; font-weight: bold; }
+.sencium-network a:hover, .sencium-network a:focus-visible { color: white; text-decoration: underline; text-underline-offset: 4px; }
+.sencium-network a[aria-current] { text-decoration: underline; text-underline-offset: 4px; }
+/* end sencium-network */
