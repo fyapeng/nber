@@ -13,8 +13,8 @@ const {
   description = "每周 NBER Working Papers 中文导读",
   theme = "auto",
 } = Astro.props;
-const siteTitle = "NBER 每周论文 · Sencium NBER Weekly";
-const pageTitle = title ? `${title} · ${siteTitle}` : siteTitle;
+const siteTitle = "NBER 导读 · NBER Weekly";
+const pageTitle = title ? `${title} · NBER 导读` : siteTitle;
 const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 const path = Astro.url.pathname;
 const onEditor = path.includes("/wechat-editor");
