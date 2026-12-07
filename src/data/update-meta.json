@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T15:59:23Z",
+  "last_updated": "2026-12-07T23:56:08Z",
   "source": "NBER Email",
   "source_mode": "email",
   "source_url": "https://www.nber.org/papers",
@@ -32,7 +32,8 @@
     "w36101: used authors from the detail page.",
     "w36086: used title from the detail page.",
     "w36086: used authors from the detail page.",
-    "w36106: detail request failed after retries: 403 Client Error: Forbidden for url: https://www.nber.org/papers/w36106",
+    "w36106: used title from the detail page.",
+    "w36106: used authors from the detail page.",
     "w36096: used title from the detail page.",
     "w36096: used authors from the detail page.",
     "w36088: used title from the detail page.",
@@ -56,7 +57,6 @@
     "w36095: used title from the detail page.",
     "w36095: used authors from the detail page.",
     "w36102: used title from the detail page.",
-    "w36102: used authors from the detail page.",
-    "1 translation fields were skipped."
+    "w36102: used authors from the detail page."
   ]
 }

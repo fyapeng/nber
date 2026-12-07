@@ -17,7 +17,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36097",
@@ -41,7 +41,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36091",
@@ -62,7 +62,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36093",
@@ -82,7 +82,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36104",
@@ -104,7 +104,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36087",
@@ -124,7 +124,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36098",
@@ -147,7 +147,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36092",
@@ -167,7 +167,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36103",
@@ -189,7 +189,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36089",
@@ -209,7 +209,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36101",
@@ -228,7 +228,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36086",
@@ -250,26 +250,28 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36106",
-    "title": "w36106",
-    "title_cn": "数字避风港",
+    "title": "A Theory of Strategic Sovereignty",
+    "title_cn": "战略主权的一种理论",
     "authors": [
-      "Unknown authors"
+      "Sultan Mehmood",
+      "Shahir Safi",
+      "Leonard Wantchekon"
     ],
-    "abstract": "",
-    "abstract_cn": "",
+    "abstract": "Foreign powers often intervene to weaken governments they oppose. Yet visible intervention can strengthen an incumbent’s political position at home without making citizens more supportive of it. We develop a theory of strategic sovereignty to explain this paradox. Citizens with domestic grievances care not only about whether political change occurs, but also about whether that change reflects their own objectives and remains under domestic control. We separate foreign intervention into its intensity, which weakens the regime materially, and its visibility, which determines how strongly the foreign power appears to own domestic political change. In a global game of regime change, citizens choose among protest, mobilization in defense of sovereignty, and inactivity, while their valuation of the incumbent remains fixed. Visible foreign ownership weakens the autonomy and appeal of domestic protest, moving citizens who continue to oppose the incumbent out of protest, making domestic replacement less likely without requiring greater alignment with the regime. More intervention strengthens the opposition when the sponsor claims no ownership and can weaken it when the claim is sufficiently visible. A foreign power can also choose more visible ownership than the domestic movement prefers. With costly repression, greater foreign visibility can also reduce both protest and repression while increasing incumbent survival. When the incumbent can negotiate a democratic exit, the same foreign support can promote democratization without a public ownership claim and impede it with one. Historical episodes from the Bay of Pigs, communist Albania, and contemporary Iran illustrate how foreign involvement can reshape the political meaning of domestic opposition even when underlying grievances remain unchanged. Foreign intervention can therefore weaken the state materially while weakening its domestic opposition politically.",
+    "abstract_cn": "外国势力经常进行干预，以削弱其所反对的政府。然而，公开可见的干预可能增强现任政府在国内的政治地位，却不会使公民更支持它。我们提出一种战略主权理论来解释这一悖论。怀有国内不满的公民不仅关心政治变革是否发生，还关心这种变革是否反映其自身目标并仍处于国内控制之下。我们将外国干预分解为强度与可见性：强度在物质上削弱政权，可见性则决定外国势力看起来在多大程度上主导了国内政治变革。在政权更迭的全局博弈中，公民在抗议、为捍卫主权而动员以及不作为之间进行选择，而他们对现任政府的评价保持不变。可见的外国主导权会削弱国内抗议的自主性和吸引力，使那些继续反对现任政府的公民退出抗议，从而在不要求其与现政权更趋一致的情况下，使国内替代更难发生。当干预发起方不主张主导权时，更多干预会增强反对派；当其主导权主张足够可见时，更多干预则可能削弱反对派。外国势力还可以选择比国内运动所偏好的更可见的主导权。在镇压代价高昂时，更高的外国可见性还可以同时减少抗议和镇压，并提高现任政府的存续概率。当现任政府能够通过谈判实现民主退出时，同样的外国支持在不公开主张主导权时可以促进民主化，而在公开主张主导权时则会阻碍民主化。猪湾事件、共产主义阿尔巴尼亚和当代伊朗的历史片段表明，即使根本性不满未变，外国介入也可以重塑国内反对派的政治含义。因此，外国干预可以在物质上削弱国家，同时在政治上削弱其国内反对派。",
     "url": "https://www.nber.org/papers/w36106",
     "public_date": null,
     "translation_status": {
       "title": "success",
-      "abstract": "skipped_empty"
+      "abstract": "success"
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36096",
@@ -291,7 +293,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36088",
@@ -312,7 +314,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36099",
@@ -335,7 +337,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36108",
@@ -356,7 +358,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36107",
@@ -376,7 +378,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36110",
@@ -398,7 +400,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36100",
@@ -417,7 +419,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w35995",
@@ -438,7 +440,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36090",
@@ -460,7 +462,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36109",
@@ -485,7 +487,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36095",
@@ -506,7 +508,7 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   },
   {
     "id": "w36102",
@@ -528,6 +530,6 @@
     },
     "translation_error": null,
     "translation_prompt_version": "econ-zh-v7-f0ad525007",
-    "fetched_at": "2026-12-07T15:59:23Z"
+    "fetched_at": "2026-12-07T23:56:08Z"
   }
 ]

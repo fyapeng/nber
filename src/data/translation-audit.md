@@ -1,12 +1,12 @@
 # Translation Audit
 
-- Generated at: `2026-12-07T15:59:23Z`
+- Generated at: `2026-12-07T23:56:08Z`
 - Paper count: `25`
 - Glossary version: `econ-zh-v7-f0ad525007`
 - Suspect translation hits: `0`
 - Preferred-term misses: `0`
-- Failed or skipped fields: `1`
-- Translation quality warnings: `1`
+- Failed or skipped fields: `0`
+- Translation quality warnings: `0`
 
 ## Review Workflow
 
@@ -25,15 +25,11 @@ No preferred-term misses were found.
 
 ## Failed Or Skipped Fields
 
-| Paper | Field | Status | Error |
-| --- | --- | --- | --- |
-| w36106 | abstract | skipped_empty |  |
+No failed or skipped translation fields were found.
 
 ## Translation Quality Warnings
 
-| Paper | Field | Issue | Current output |
-| --- | --- | --- | --- |
-| w36106 | abstract | empty translation |  |
+No structural translation quality warnings were found.
 
 ## English Fragments
 
