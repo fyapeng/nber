@@ -1,12 +1,12 @@
 # Translation Audit
 
-- Generated at: `2026-11-30T15:59:00Z`
+- Generated at: `2026-12-07T15:59:23Z`
 - Paper count: `25`
 - Glossary version: `econ-zh-v7-f0ad525007`
 - Suspect translation hits: `0`
 - Preferred-term misses: `0`
-- Failed or skipped fields: `0`
-- Translation quality warnings: `0`
+- Failed or skipped fields: `1`
+- Translation quality warnings: `1`
 
 ## Review Workflow
 
@@ -25,28 +25,37 @@ No preferred-term misses were found.
 
 ## Failed Or Skipped Fields
 
-No failed or skipped translation fields were found.
+| Paper | Field | Status | Error |
+| --- | --- | --- | --- |
+| w36106 | abstract | skipped_empty |  |
 
 ## Translation Quality Warnings
 
-No structural translation quality warnings were found.
+| Paper | Field | Issue | Current output |
+| --- | --- | --- | --- |
+| w36106 | abstract | empty translation |  |
 
 ## English Fragments
 
 | Fragment | Papers |
 | --- | --- |
-| ADHD | w36064 |
-| BBCE | w36070 |
-| Clark | w36069 |
-| DWS | w36072 |
-| FamilySearch Family Tree | w36074 |
-| FPL | w36070 |
-| HYDE | w36062 |
-| IEEPA | w36063 |
-| Jeeves | w36084 |
-| Medicare | w36074 |
-| SNAP | w36070 |
-| underlying benefit availability | w36079 |
+| Mincer | w36094, w36101 |
+| Competition Bureau | w36092 |
+| CPS | w36101 |
+| Employment and Wages | w36093 |
+| FAST | w36109 |
+| Firearm Assault Shoot | w36109 |
+| HCEF | w36101 |
+| HCV | w36097 |
+| K-12 | w36095 |
+| Master Equation | w36091 |
+| Mirrlees | w36090 |
+| Occupational Employment and | w36093 |
+| PAYG | w36100 |
+| Quarterly Census | w36093 |
+| Team | w36109 |
+| VAMs | w36107 |
+| Wage Statistics | w36093 |
 
 ## Maintenance Notes
 

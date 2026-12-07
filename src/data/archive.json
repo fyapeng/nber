@@ -1,5 +1,543 @@
 [
   {
+    "batch_date": "2026-12-07",
+    "last_updated": "2026-12-07T15:59:23Z",
+    "paper_count": 25,
+    "papers": [
+      {
+        "id": "w36094",
+        "title": "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI",
+        "title_cn": "不惧与低薪：当劳动者对 AI 的看法出现分歧时的职业选择",
+        "authors": [
+          "Joshua S. Gans",
+          "Peter Landry"
+        ],
+        "abstract": "Training for an occupation pays off only if AI does not take its work first. We extend Mincer's occupational choice model so that AI takes an occupation's premium at a rate rising with its pay, and workers may misjudge AI's pace. Workers who share an underestimate of AI accept less pay, leaving them underpaid, slowing automation, and keeping open occupations that would otherwise close, while overestimation can have the opposite effects. When workers disagree, the most optimistic train, choosing the most exposed occupations, so pay can reflect underestimation even where fear is widespread. Pay reveals entrants' relative beliefs; only realised losses reveal whether they underestimate AI.",
+        "abstract_cn": "只有 AI 未先取代某一职业的工作，针对该职业的培训才会有回报。我们扩展了 Mincer 的职业选择模型，使 AI 以随该职业薪酬上升而提高的速度攫取职业溢价，并且劳动者可能误判 AI 的推进速度。共同低估 AI 的劳动者会接受较低薪酬，导致其薪酬过低、自动化放缓，并使原本会消失的职业继续存在；而高估 AI 则可能产生相反效果。当劳动者看法不一致时，最乐观者会接受培训并选择暴露程度最高的职业，因此即使恐惧情绪普遍存在，薪酬也可能反映出低估。薪酬揭示进入者的相对信念；只有已实现的损失才能揭示他们是否低估了 AI。",
+        "url": "https://www.nber.org/papers/w36094",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36097",
+        "title": "The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.",
+        "title_cn": "在美国消除丙型肝炎的投资回报率",
+        "authors": [
+          "Tomas J. Philipson",
+          "Deyu Zhang",
+          "Shumaila Abbasi",
+          "Qi Zhao",
+          "Katherine J. Kosch",
+          "Manish Mittal"
+        ],
+        "abstract": "This paper evaluates the net present value of an investment in eliminating the hepatitis C virus (HCV) in the United States. We construct 35-year projections of HCV-related medical costs and disease burden. We monetize avoided health losses and reductions in treatment and prevention expenditures under a counterfactual elimination scenario and compare these benefits to the investment costs required to achieve elimination. A ten-year national elimination program requiring approximately $134 billion would generate an estimated $23.7 trillion in societal value over 35 years, or roughly $677 billion in societal benefit each year. We find that every dollar invested returns about $142 in present value at a discount rate of 3% and $109 at a discount rate of 10%. A large part of the value is approximately 37 million life-years saved, corresponding to $22 trillion in monetized health gains as valued by federal government metrics. Part of the health gain is that HCV elimination also produces substantial spillover value for the transplant system by reallocating 88,043 liver transplants, or 2,516 per year, and creating approximately 21,000 additional transplantable organs, comparable to reducing the current U.S. waiting list by 18.8%. We find that a small share of the total value accrues to manufacturers delivering the innovative medicines: approximately 0.47% of the total value created, or $3.2 billion per year averaged over the 35-year horizon. These findings indicate that evaluations focused solely on near-term public spending substantially understate the economic case for HCV elimination. Incorporating comprehensive social value may better inform federal and state policy decisions and support evidence-based investments in disease elimination programs.",
+        "abstract_cn": "本文评估了在美国消除丙型肝炎病毒（HCV）投资的净现值。我们构建了HCV相关医疗成本与疾病负担的35年预测。在反事实消除情景下，我们将避免的健康损失以及治疗和预防支出的减少货币化，并将这些收益与实现消除所需的投资成本进行比较。一项为期十年、需要约1340亿美元的国家消除计划，将在35年内产生估计23.7万亿美元的社会价值，即每年约6770亿美元的社会收益。我们发现，每投资1美元，在3%的贴现率下可带来约142美元的现值回报，在10%的贴现率下可带来约109美元的现值回报。其中很大一部分价值在于约3700万个被挽救的生命年，按联邦政府指标估值，相当于22万亿美元的货币化健康收益。健康收益的一部分在于，消除HCV还通过重新分配88,043例肝移植（每年2,516例）并创造约21,000个额外的可移植器官，为移植系统带来可观的溢出价值，这相当于使美国当前等待名单减少18.8%。我们发现，总价值中只有很小一部分归于提供创新药物的制造商：约占所创造总价值的0.47%，或在35年期内平均每年32亿美元。这些发现表明，仅关注短期公共支出的评估会大幅低估消除HCV的经济学依据。纳入综合社会价值可能更好地为联邦和州政策决策提供信息，并支持对疾病消除计划进行基于证据的投资。",
+        "url": "https://www.nber.org/papers/w36097",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36091",
+        "title": "Climate Risk in Dynamic Spatial Equilibrium",
+        "title_cn": "动态空间均衡中的气候风险",
+        "authors": [
+          "Adrien Bilal",
+          "Santiago Franco",
+          "Esteban Rossi-Hansberg"
+        ],
+        "abstract": "We study the economic implications, over time and space, of the aggregate and local risks arising from climate change. We develop a dynamic spatial model of the U.S. economy disaggregated at the county level that features costly forward-looking migration and capital investment decisions, aggregate risk due to uncertain warming trajectories, and local risk due to uncertain exposure to extreme weather. We achieve tractability by leveraging the ‘Master Equation’ representation of the economy. We estimate structural elasticities and county-level damage functions by matching reduced-form estimates linking population, income, and investment to coastal storms and heat waves. We compare two market structures: island capitalists who hold only local capital, and diversified capitalists who hold capital everywhere. Three lessons emerge. Local risk from shifting weather distributions is far larger than aggregate risk from uncertain warming paths in any given year, although the persistence of aggregate risk makes their lifetime costs comparable for exposed investors. Equilibrium responses of capital prices and diversification insure investors against most of this risk. As a result, the welfare cost of climate risk is small relative to the cost of the warming trend itself.",
+        "abstract_cn": "我们研究气候变化带来的总量风险与局部风险在时间和空间上的经济影响。我们构建一个在县层面分解的美国经济动态空间模型，其中包含有成本的前瞻性迁移与资本投资决策、由不确定变暖轨迹导致的总量风险，以及由极端天气暴露程度不确定导致的局部风险。我们利用经济的“主方程”（Master Equation）表示来实现可求解性。通过匹配将人口、收入、投资与沿海风暴和热浪联系起来的简约式估计，我们估计结构弹性和县级损害函数。我们比较两种市场结构：只持有本地资本的岛屿资本家，以及持有各地资本的分散化资本家。可以得出三点启示。在任意给定年份，天气分布变化带来的局部风险远大于不确定变暖路径带来的总量风险，不过总量风险的持续性使得对面临暴露的投资者而言，二者的终身成本相当。资本价格与分散化的均衡反应使投资者免受其中大部分风险的影响。因此，相对于变暖趋势本身的成本，气候风险的福利成本较小。",
+        "url": "https://www.nber.org/papers/w36091",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36093",
+        "title": "The Rise of the Contract Workforce in U.S. Manufacturing",
+        "title_cn": "美国制造业合同劳动力的兴起",
+        "authors": [
+          "Matthew Dey",
+          "Susan N. Houseman"
+        ],
+        "abstract": "Research on labor market issues often relies on employment measures that capture only the direct-hire employees of firms. Although prior studies have pointed to high levels of contract labor in some sectors, lack of data has hampered research into the size of this workforce and its broader implications for workers and labor market analyses. We help fill this data gap with a study of contract workers in U.S. manufacturing. Using microdata from the Occupational Employment and Wage Statistics program and the Quarterly Census of Employment and Wages, we develop a new method for imputing staffing services workers in core manufacturing occupations to detailed industries by occupation, area, and year. We estimate that the share of contract workers in manufacturing’s core occupations rose from 1.7 percent in 1990 to 5.4 percent in 1997. The contract share continued to grow in the 2000s, even as direct-hire employment in manufacturing declined sharply, peaking at 10.0 percent in 2015. The shift to contract workers can explain 22 percent of the employment decline in core manufacturing jobs from 1990 to 2018 and 10 percent of the decline from 1997 to 2018. We find that the share of contract use varies considerably across industries and areas.",
+        "abstract_cn": "关于劳动力市场问题的研究往往依赖仅涵盖企业直接雇佣员工的就业指标。尽管既有研究已指出某些部门的合同工比例较高，但数据缺乏妨碍了对这一劳动力规模及其对劳动者和劳动力市场分析更广泛影响的研究。我们通过对美国制造业合同工的研究帮助填补这一数据缺口。利用职业就业与工资统计（Occupational Employment and Wage Statistics）项目和季度就业与工资普查（Quarterly Census of Employment and Wages）的微观数据，我们开发了一种新方法，按职业、地区和年份将制造业核心职业中的人员派遣服务工人推算到细分行业。我们估计，制造业核心职业中合同工占比从1990年的1.7%上升至1997年的5.4%。合同工占比在2000年代继续上升，尽管制造业直接雇佣就业大幅下降，并于2015年达到10.0%的峰值。向合同工的转变可以解释1990—2018年制造业核心岗位就业下降的22%，以及1997—2018年下降的10%。我们发现，合同工使用占比在不同行业和地区之间差异很大。",
+        "url": "https://www.nber.org/papers/w36093",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36104",
+        "title": "Market Returns, Social Value, and the Direction of Innovation: Evidence from U.S. Biomedical RD",
+        "title_cn": "市场回报、社会价值与创新方向：来自美国生物医学 R&D 的证据",
+        "authors": [
+          "Luis Cabral",
+          "Chiara Gardenghi",
+          "Deepak Hegde",
+          "Junrui Lin"
+        ],
+        "abstract": "What determines the direction of innovation when the organizations that fund it pursue different objectives? We study U.S. biomedical R&D, where a private sector maximizing expected returns and a public sector maximizing social health value face the same menu of diseases and choose how much to invest in each. We construct a new disease-year panel of 85 diseases spanning 2002–2019 and estimate how much each sector values different disease attributes when making investment decisions. We find that the two sectors build systematically different investment portfolios: both favor high-burden diseases, but only private activity responds to commercial attributes such as revenue potential and the existing science base. The sharpest difference is demographic: conditional on burden, scientific opportunity, and revenue potential, private investment is lower, and public funding is higher, for diseases that are relatively more common among Black Americans—a gap that lower revenue explains only in part, and that unequal access to clinical trials does not explain. We show that current public effort compensates the private shortfall only partially and unevenly across diseases. More broadly, whenever one sector values investment opportunities by private return and another by social value, their portfolios diverge and the public sector acts as a partial residual investor—a pattern that is not specific to health. We discuss the implications of our findings for pharmaceutical companies’ investment decisions, payers’ and insurers’ coverage strategies, and public agencies’ priority setting.",
+        "abstract_cn": "当资助创新的组织追求不同目标时，什么决定了创新方向？我们研究美国生物医学研发：私人部门最大化预期收益，公共部门最大化社会健康价值，二者面对相同的疾病选择集，并决定对每种疾病投入多少。我们构建了一个涵盖 2002—2019 年、包含 85 种疾病的新的疾病—年份面板，并估计两个部门在投资决策中对不同疾病属性赋予多大价值。我们发现，两个部门构建的投资组合存在系统性差异：二者都偏好疾病负担高的疾病，但只有私人部门的活动会对收入潜力和现有科学基础等商业属性作出反应。最显著的差异在人口特征上：在给定疾病负担、科学机会和收入潜力的条件下，对于在非裔美国人中相对更常见的疾病，私人投资更低，公共资助更高——这一差距只有一部分可由收入较低解释，而临床试验机会不平等并不能解释该差距。我们表明，当前公共投入只能部分弥补私人投资不足，且在不同疾病之间弥补程度不均。更一般地，只要一个部门按私人收益评估投资机会，另一个部门按社会价值评估投资机会，它们的投资组合就会分化，公共部门则充当部分剩余投资者——这一模式并非健康领域特有。我们讨论研究发现对制药公司投资决策、支付方和保险公司的覆盖策略以及公共机构优先事项设定的含义。",
+        "url": "https://www.nber.org/papers/w36104",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36087",
+        "title": "Optimal Immigration and Long-Run Growth",
+        "title_cn": "最优移民与长期增长",
+        "authors": [
+          "Andrew B. Abel",
+          "Stavros Panageas"
+        ],
+        "abstract": "We introduce immigration into an overlapping-generations growth model. A planner chooses the rate of immigration to maximize the utility of a representative native consumer in the steady state, subject to providing each immigrant with a threshold level of utility. We derive a sufficient condition for the optimal immigration rate to be positive, identifying the components of the marginal cost and marginal benefit of immigration. The planner’s optimal steady state can be implemented in a competitive economy using a fiscal package that taxes (or subsidizes) entry by immigrants and consumption by all residents, along with government bonds.",
+        "abstract_cn": "我们将移民引入一个世代交叠增长模型。计划者在稳态下选择移民率，以最大化代表性本地消费者的效用，同时须使每个移民获得某一阈值水平的效用。我们推导最优移民率为正的充分条件，并识别移民边际成本与边际收益的构成。计划者的最优稳态可在竞争性经济中通过一揽子财政政策加以实施：对移民进入和所有居民的消费征税（或给予补贴），并配合使用政府债券。",
+        "url": "https://www.nber.org/papers/w36087",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36098",
+        "title": "Do Firm Effects Add Up?",
+        "title_cn": "企业效应能加总吗？",
+        "authors": [
+          "Xun Huang",
+          "Thibaut Lamadon",
+          "Magne Mogstad",
+          "Daniel Wilhelm",
+          "Azeem Shaikh"
+        ],
+        "abstract": "Empirical studies often use panel data to regress the wages paid to workers on fixed effects for the identities of the workers and the firms in which they work. Despite the ubiquity of these regressions, the appropriate interpretation of the resulting firm effect estimates remains elusive. We provide necessary and sufficient conditions for firm effect estimates to accurately describe the wage changes that accompany the mobility of workers between firms. We also show the additional assumptions needed for firm effects estimates to be interpreted as the causal wage effects of a randomly drawn worker moving between firms. These additional assumptions do not have testable implications, in contrast to the conditions needed for the estimates to be interpreted descriptively. The key to deriving these results is to show how firm effect estimates add up: the firm effect contrast for any pair of origin and destination firms first sums the wage changes of moving between firms within paths starting at the origin firms and ending in the destination firm, and then takes a positively weighted average of these sums across paths. The paths will generally involve firms other than the origin and destination firms, and these intermediate firms may differ systematically and so can the workers moving between them. As a result, the conditions needed for the firm effects to be interpreted descriptively or causally are likely to fail. We therefore propose alternative estimators that can be given the same descriptive or causal interpretation under weaker conditions. We use Italian employer-employee data to show the empirical relevance of our theoretical results. This analysis examines several prominent conclusions about firm effects and their dispersion.",
+        "abstract_cn": "实证研究常使用面板数据，将支付给工人的工资对工人身份及其所在企业身份的固定效应进行回归。尽管这类回归非常普遍，但对由此得到的企业效应估计的恰当解释仍不明确。我们给出了企业效应估计能够准确描述工人跨企业流动所伴随的工资变化的充要条件。我们还表明，要将企业效应估计解释为随机抽取的工人在企业间流动所带来的因果工资效应，还需要哪些额外假设。与将估计作描述性解释所需的条件不同，这些额外假设不具有可检验含义。推导这些结果的关键在于说明企业效应估计如何加总：对任意一对起点企业和目的地企业，企业效应对比先沿从起点企业出发、到目的地企业结束的各条路径，将路径内企业间流动的工资变化加总，再对这些加总在路径间取正权重平均。这些路径通常涉及起点企业和目的地企业之外的企业，这些中间企业可能存在系统性差异，而在其间流动的工人也可能存在系统性差异。因此，将企业效应作描述性或因果解释所需的条件很可能无法满足。我们因此提出替代估计量，并可在更弱条件下赋予其相同的描述性或因果解释。我们使用意大利雇主—雇员数据说明本文理论结果的实证相关性。该分析考察了关于企业效应及其离散程度的若干重要结论。",
+        "url": "https://www.nber.org/papers/w36098",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36092",
+        "title": "Do Information Sharing Platforms Facilitate Coordination? Evidence from the Collapse of a Cartel",
+        "title_cn": "信息共享平台是否促进协调？来自卡特尔瓦解的证据",
+        "authors": [
+          "Robert Clark",
+          "Jean-François Houde"
+        ],
+        "abstract": "Platforms aggregating sales data face growing scrutiny, yet their effects on collusion and efficiency remain ambiguous. We study Québec’s gasoline industry, where cartels operated until the Competition Bureau’s 2006 investigation, while a market-intelligence provider collected stations’ sales volumes. We model how volume reports complement communication and derive a revealed-preference test: participation should decline when collusion collapses if reports facilitate coordination. Participation fell 13 percentage points but persisted, suggesting both efficiency and collusive value. Volume shifted toward neighborhoods where stations stopped sharing, consistent with more aggressive pricing. We conclude that even passive platforms can facilitate collusion with granular and timely data.",
+        "abstract_cn": "汇总销售数据的平台正面临日益严格的审查，但其对合谋和效率的影响仍不明确。我们研究魁北克汽油行业：在加拿大竞争局（Competition Bureau）2006年调查之前，卡特尔一直在该行业运作，同时一家市场情报提供商收集各加油站的销售量。我们建模分析销量报告如何与沟通形成互补，并推导出一个显示性偏好检验：如果销量报告促进协调，那么合谋瓦解时参与率就应下降。参与率下降了13个百分点，但仍持续存在，这表明数据共享既带来效率价值，也具有合谋价值。销量转向那些加油站停止共享数据的社区，这与更激进的定价相一致。我们的结论是，即使是被动型平台，只要掌握细颗粒且及时的数据，也能促进合谋。",
+        "url": "https://www.nber.org/papers/w36092",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36103",
+        "title": "Optimal Tariffs with Trade Dynamics",
+        "title_cn": "贸易动态下的最优关税",
+        "authors": [
+          "George A. Alessandria",
+          "Jiaxiaomei Ding",
+          "Shafaat Y. Khan",
+          "Carter B. Mix"
+        ],
+        "abstract": "We study how the dynamics of trade adjustment determine the optimal unilateral import tariff. The optimal tariff exploits a tariff-imposing country’s monopsony power on foreign exports. In a static model, that monopsony power is maximized with a tariff equal to the inverse of the foreign country’s export supply elasticity. But, when trade responds gradually to tariff changes, that export supply elasticity—and the imposing country’s monopsony power—also changes over time. We show both analytically and quantitatively that the optimal one-time tariff chosen by a government with full commitment depends on the full dynamic path of the foreign export supply elasticity and aggregate economy. If the government can commit to a path of tariffs, it chooses tariffs that start high and fall to a lower level over time to exploit the relative fixity of trade in the short run and lessen the long-run distortion. Finally, without commitment, there is a protectionism bias that leads the optimal tariff to primarily depend on the short-run foreign export supply elasticity.",
+        "abstract_cn": "我们研究贸易调整的动态如何决定最优单边进口关税。最优关税利用征收关税的国家对外国出口的买方垄断力量。在静态模型中，当关税等于外国出口供给弹性的倒数时，这种买方垄断力量达到最大。但当贸易对关税变化作出渐进反应时，该出口供给弹性——以及征收国的买方垄断力量——也会随时间变化。我们从解析和定量两方面表明，具有完全承诺能力的政府所选择的最优一次性关税，取决于外国出口供给弹性和总体经济的完整动态路径。如果政府能够承诺一条关税路径，它会选择起初较高并随时间下降至较低水平的关税，以利用短期贸易的相对固定性并减轻长期扭曲。最后，在缺乏承诺的情况下，存在保护主义偏向，使最优关税主要取决于短期外国出口供给弹性。",
+        "url": "https://www.nber.org/papers/w36103",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36089",
+        "title": "Structural Macroeconomics with AI Agents",
+        "title_cn": "以 AI 智能体为微观基础的结构宏观经济学",
+        "authors": [
+          "Antonio Coppola",
+          "Andreas Schaab"
+        ],
+        "abstract": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing the optimizing policy of a rational household with that of a frozen, pre-trained language model, which we call an AI agent. We benchmark the resulting estimation against the model’s rational-expectations solution. Frontier language models match standard life-cycle and cross-sectional untargeted moments, while jointly reproducing a set of empirical consumption puzzles that the rational benchmark misses. These include the spending cliff at unemployment-benefit exhaustion, large marginal propensities to consume out of large windfalls, excess sensitivity to anticipated payments, source-dependence of consumption behavior, and widespread pre-retirement withdrawals from retirement accounts. We show that AI agents are able to match these empirical regularities simultaneously in a single calibrated economy disciplined only by static balance-sheet moments, with no parameters or prompts fit to any of the spending responses. We apply the model to evaluate counterfactual reforms to the design of social insurance, a setting where the rational model’s poor empirical fit to the governing empirical moments limits its applicability.",
+        "abstract_cn": "我们提出一种估计和模拟动态结构模型的方法，其中理性预期决策规则被替换为预训练大语言模型的前向传播。我们考虑一个校准的、包含失业风险的两资产消费—储蓄生命周期模型。我们将经济环境和估计目标严格固定，同时把理性家庭的优化策略替换为一个冻结的预训练语言模型，我们称之为 AI 智能体。我们以模型的理性预期解为基准来评估由此得到的估计。前沿语言模型能够匹配标准的生命周期矩和横截面非目标矩，同时联合复现理性基准所遗漏的一系列实证消费谜题。这些谜题包括失业保险金耗尽时的支出悬崖、对大额意外之财的高边际消费倾向、对预期支付的过度敏感性、消费行为的来源依赖性，以及退休前从退休账户中普遍提款。我们表明，AI 智能体能够在一个仅由静态资产负债表矩约束的单一校准经济中同时匹配这些经验规律，且没有任何参数或提示词是针对任何支出反应进行拟合的。我们将该模型应用于评估社会保险设计的反事实改革；在这一情形中，理性模型对关键实证矩的拟合较差，限制了其适用性。",
+        "url": "https://www.nber.org/papers/w36089",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36101",
+        "title": "Pricing the Graduate Ladder: Years, Degrees, and the Measured Return to Education",
+        "title_cn": "为学历阶梯定价：受教育年限、学位与教育回报的测度",
+        "authors": [
+          "Sarah Turner"
+        ],
+        "abstract": "The canonical presentation of the human capital earnings function (HCEF, sometimes called the Mincer equation) as a regression of log wages on years of education is a foundational tool for studying the structure of wages and determinants of inequality. Even as the Census and CPS have recorded the highest degree held since 1990 and 1992, many presentations continue to rely on the years-of-attainment representation. Between 1992 and 2024, the share of adults ages 25 to 64 with graduate degrees increased from 8.0% to 15.3% (and from 5.4% to 12.8% among those ages 25 to 34), making this group an increasingly consequential part of the labor force, particularly at the top of the earnings distribution. From 1992–94 to 2022–24, the log wage premium over high school rose 6 log points for the BA and 10, 17, and 19 log points for master’s, professional, and doctoral degrees. These differential changes are not proportional to assigned years of education. Specifying educational attainment by earned credentials rather than by a linear function in years of schooling raises the share of the 1999–2001 to 2022–24 rise in the variance of log wages attributed to education prices from 38% to 47%. Differences of these magnitudes, combined with the existence of data series extending more than three decades, make the case for models and measurement specifying educational attainment in terms of degrees rather than years of attainment.",
+        "abstract_cn": "人力资本收入函数（HCEF，有时称为 Mincer 方程）的经典呈现方式，是将对数工资对受教育年限进行回归；这是研究工资结构和不平等决定因素的基础工具。尽管人口普查和 CPS 分别自 1990 年和 1992 年起已记录个人所获最高学位，许多表述仍依赖受教育年限的呈现方式。1992 年至 2024 年间，25 至 64 岁成年人中拥有研究生学位的比例从 8.0% 升至 15.3%（25 至 34 岁人群中从 5.4% 升至 12.8%），使该群体成为劳动力队伍中日益重要的一部分，尤其是在收入分布顶端。从 1992–94 年到 2022–24 年，相对于高中学历，学士学位的对数工资溢价上升了 6 个对数点，硕士、专业学位和博士学位的对数工资溢价分别上升了 10、17 和 19 个对数点。这些差异性变化与所设定的受教育年限并不成比例。按所获学历凭证而非受教育年限的线性函数来设定受教育程度，会使 1999–2001 年至 2022–24 年对数工资方差上升中归因于教育价格的比例从 38% 提高到 47%。如此量级的差异，加之已有跨度超过三十年的数据序列，为在模型和测量中以学位而非受教育年限来设定受教育程度提供了依据。",
+        "url": "https://www.nber.org/papers/w36101",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36086",
+        "title": "Misallocation in Differentiated Product Markets: Evidence from Collusion under Uniform Pricing",
+        "title_cn": "差异化产品市场中的错配：来自统一定价下合谋的证据",
+        "authors": [
+          "Daniel V. Chaves",
+          "Robert Clark",
+          "Marco Duarte",
+          "Jean-François Houde"
+        ],
+        "abstract": "We develop a method to quantify misallocation from collusion, accounting for demand-side frictions using a novel model of spatial differentiation. By estimating a non-cooperative equilibrium model, we recover marginal costs and decompose inefficiencies due to collusion versus other frictions. We apply this to Quebec City’s retail gasoline market, which transitioned to uniform-price collusion. We show that colluding on a common focal price causes substantial misallocation, accounting for 80\\% of allocative efficiency gains from marginal-cost pricing. Measures ignoring demand-side frictions overstate collusion’s effect by a factor of eight. Finally, uniform-price collusion introduces dynamic inefficiencies by maintaining excess capacity and reducing investment.",
+        "abstract_cn": "我们提出一种方法，用于量化合谋造成的错配，并借助一个新的空间差异化模型来考虑需求侧摩擦。通过估计一个非合作均衡模型，我们还原边际成本，并将无效率分解为合谋导致的部分与其他摩擦导致的部分。我们将该方法应用于魁北克市零售汽油市场，该市场已转向统一定价合谋。我们发现，围绕共同焦点价格进行合谋会造成显著错配，其规模占按边际成本定价所能带来的配置效率收益的80%。忽略需求侧摩擦的测度会把合谋效应高估为原来的8倍。最后，统一定价合谋会通过维持过剩产能和减少投资而引入动态无效率。",
+        "url": "https://www.nber.org/papers/w36086",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36106",
+        "title": "w36106",
+        "title_cn": "数字避风港",
+        "authors": [
+          "Unknown authors"
+        ],
+        "abstract": "",
+        "abstract_cn": "",
+        "url": "https://www.nber.org/papers/w36106",
+        "public_date": null,
+        "translation_status": {
+          "title": "success",
+          "abstract": "skipped_empty"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36096",
+        "title": "Not All Bids Are Equal: Racial Gaps in the Housing Market",
+        "title_cn": "并非所有出价都平等：住房市场中的种族差距",
+        "authors": [
+          "Zach Babat",
+          "Jonathan Goodman",
+          "Lu Han",
+          "Christopher Timmins"
+        ],
+        "abstract": "We study racial disparities in the acceptance of purchase offers for single-family homes using records of winning and losing bids in the Denver and Colorado Springs metropolitan areas from 2014 to 2024. Comparing offers for the same listing and conditioning on price, financing, contract terms, and buyer-agent fixed effects, we estimate that Asian, Black, and Hispanic bidders are 3.5, 4.1, and 4.3 percentage points less likely, respectively, to win than comparable white bidders. A conditional logit model estimated on sales by individual sellers implies bid-equivalent penalties of 1.1-1.6 percent. The estimated penalties are larger for listings with more bidders and in faster-moving markets, consistent with stronger seller alternatives expanding the scope for non-price considerations. The estimated penalties also vary with seller and neighborhood characteristics. These findings identify offer acceptance as an important margin of racial disparity in access to homeownership.",
+        "abstract_cn": "我们利用2014年至2024年丹佛和科罗拉多斯普林斯大都市区中标与未中标报价的记录，研究独栋住宅购房报价接受中的种族差异。我们在同一房源内比较报价，并控制价格、融资、合同条款和买方经纪人固定效应，估计亚裔、黑人和西班牙裔报价者的中标概率分别比可比白人报价者低3.5、4.1和4.3个百分点。基于单个卖方销售数据估计的条件Logit模型显示，这相当于报价低1.1%—1.6%的惩罚。对于报价者更多的房源以及成交更快的市场，估计的惩罚更大，这与卖方替代选择更强会扩大非价格考量作用空间相一致。估计的惩罚也随卖方和社区特征而变化。这些发现表明，报价接受是获得住房所有权方面种族差异的一个重要边际。",
+        "url": "https://www.nber.org/papers/w36096",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36088",
+        "title": "Where It All Begins: Eurodollars and International Monetary Policy Transmission under Bretton Woods",
+        "title_cn": "一切始于何处：欧洲美元与布雷顿森林体系下的国际货币政策传导",
+        "authors": [
+          "Guillaume Bazot",
+          "Eric Monnet",
+          "Matthias Morys"
+        ],
+        "abstract": "The origins of modern financial globalization are often traced to the emergence of the Eurodollar market in the 1960s, but its implications for monetary policy under Bretton Woods remain unclear. This paper revisits international monetary transmission between 1948 and 1971 using a new monthly series of exogenous U.S. monetary policy shocks based on unanticipated daily changes in the Fed discount rate. We show that U.S. monetary tightening strongly affected U.S. inflation, output, and unemployment, while attracting capital inflows primarily through borrowing Eurodollars from the foreign branches of U.S. banks. After the restoration of current account convertibility in 1958, U.S. monetary shocks also increased Eurodollar and foreign interest rates, pointing to growing international financial integration. However, they had no significant effects on foreign output or credit, suggesting that domestic financial regulation and market segmentation continued to insulate Japanese and European economies from international shocks despite the expansion of offshore dollar markets.",
+        "abstract_cn": "现代金融全球化的起源常被追溯至20世纪60年代欧洲美元市场的出现，但其在布雷顿森林体系下对货币政策的影响仍不清晰。本文利用基于美联储贴现率未预期日度变化构建的新的月度外生美国货币政策冲击序列，重新考察1948年至1971年间的国际货币传导。我们发现，美国货币紧缩强烈影响了美国的通胀、产出和失业，同时主要通过美国银行海外分支机构借入欧洲美元来吸引资本流入。1958年经常账户可兑换性恢复后，美国货币政策冲击还提高了欧洲美元利率和外国利率，表明国际金融一体化程度上升。然而，这些冲击对外国产出或信贷没有显著影响，这表明尽管离岸美元市场扩张，国内金融监管和市场分割仍使日本和欧洲经济体免受国际冲击的影响。",
+        "url": "https://www.nber.org/papers/w36088",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36099",
+        "title": "The Limits of Capital: Grant and Loan Experiments with an Anti-Poverty Program in Uganda",
+        "title_cn": "资本的限度：乌干达一项反贫困项目中的赠款与贷款实验",
+        "authors": [
+          "Lasse Brune",
+          "Kim Fe Cramer",
+          "Dean Karlan",
+          "Natalia Seimel",
+          "Christopher R. Udry"
+        ],
+        "abstract": "We study the shape of returns to capital by randomly varying lump-sum grant size within a Ugandan multi-faceted anti-poverty program. The small grants program substantially raises consumption, productive assets, and well-being, but a threefold larger grant adds little beyond modest asset accumulation. This is true whether granted to individuals or to a community loan fund designed to generate more efficient capital allocation. Groups allocate loans to members with higher program returns, but not with higher marginal returns to capital. A cross-randomized market-development intervention raises program returns and thus supports an interpretation that complementary inputs, not capital, bind at the margin.",
+        "abstract_cn": "我们通过在乌干达一个多层面反贫困项目内随机改变一次性赠款规模，研究资本回报的形态。小额赠款项目显著提高了消费、生产性资产和福祉，但将赠款规模扩大至三倍，除了带来适度的资产积累外，几乎没有额外作用。无论赠款是发放给个人，还是发放给旨在实现更有效资本配置的社区贷款基金，这一结论都成立。小组会将贷款分配给项目回报更高的成员，而不是资本边际回报更高的成员。一项交叉随机化的市场开发干预提高了项目回报，因此支持这样一种解释：在边际上起约束作用的是互补性投入，而非资本。",
+        "url": "https://www.nber.org/papers/w36099",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36108",
+        "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh",
+        "title_cn": "利率上限、企业贷款与银行市场势力：来自孟加拉国的证据",
+        "authors": [
+          "Yusuke Kuroishi",
+          "Cameron LaPoint",
+          "Yuhei Miyauchi"
+        ],
+        "abstract": "Why is corporate credit expensive in developing economies? We study banks’ market power using Bangladesh’s 2009 lending rate cap and credit registry data. Using difference-in-differences designs with variation in pre-regulation branch-level interest rates, we find that a one-percentage-point cap-induced rate reduction increased outstanding corporate lending by 36% through increases in the number of loans and average loan balances. We find no statistically significant increase in measured portfolio risk and no pricing spillovers to other product segments. The findings are consistent with banks’ pricing power restricting corporate credit provision and highlight competition among banks as an important margin of financial development.",
+        "abstract_cn": "为什么发展中经济体的企业信贷如此昂贵？我们利用孟加拉国 2009 年的贷款利率上限和信贷登记数据，研究银行的市场势力。我们基于监管前分支机构层面利率的差异，采用双重差分设计，发现上限导致利率下降 1 个百分点，会使企业贷款余额增加 36%，其渠道是贷款笔数和平均贷款余额增加。我们没有发现所测度的组合风险出现统计上显著的上升，也没有发现对其他产品细分市场的定价外溢。这些发现与银行定价权限制企业信贷供给这一解释相一致，并凸显银行间竞争是金融发展的一个重要边际。",
+        "url": "https://www.nber.org/papers/w36108",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36107",
+        "title": "The Returns to College(s): Evaluating College Value-Added",
+        "title_cn": "大学（及具体高校）的收益率：评估高校的增值作用",
+        "authors": [
+          "Jack Mountjoy",
+          "Brent R. Hickman"
+        ],
+        "abstract": "We empirically evaluate the prospects of credible value-added measures (VAMs) for individual U.S. colleges. Using linked administrative data spanning the state of Texas, we first estimate a variety of college-specific VAMs using the most prominent observational methods. We then use quasi-experimental enrollment variation from admission discontinuities to evaluate these VAMs. The most popular VAMs, which simply average the outcomes of students from each college, overpredict colleges’ causal impacts on degree completion and earnings by a factor of two. Regression-adjusted VAMs with typical controls like test scores and demographics overpredict degree gains, but accurately predict earnings gains. More stringent VAMs that incorporate application and admission controls accurately predict degree gains, but underpredict earnings gains, especially when comparing students admitted to the same schools. We find that such students who willingly decline a more selective admission offer tend to have unusually high earnings at their less selective choice, consistent with self-selection. These results provide new evidence on college VAM credibility and student selection into colleges.",
+        "abstract_cn": "我们实证评估美国各所高校个体层面可信增值指标（VAMs）的前景。利用覆盖得克萨斯州全州的关联行政数据，我们首先使用最主流的观察性方法估计各类高校特定VAMs；随后利用来自录取断点的准实验入学变化来评估这些VAMs。最常用的VAMs只是对每所高校学生的结果取平均，会把高校对学位完成和收入的因果影响高估约一倍。加入考试成绩和人口学特征等典型控制变量的回归调整VAMs会高估学位获得方面的增益，但能准确预测收入增益。更严格的VAMs纳入申请和录取控制变量，能准确预测学位增益，但会低估收入增益，尤其是在比较被同一组学校录取的学生时。我们发现，愿意拒绝更具选择性的录取通知的学生，在其选择的选择性较低的高校往往有异常高的收入，这与自选择一致。这些结果为高校VAM的可信度以及学生进入高校的选择提供了新证据。",
+        "url": "https://www.nber.org/papers/w36107",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36110",
+        "title": "Reference Points as Information",
+        "title_cn": "参照点作为信息",
+        "authors": [
+          "Mark Dean",
+          "Benjamin Enke",
+          "Thomas Graeber",
+          "Pietro Ortoleva"
+        ],
+        "abstract": "We develop a model of reference dependence based on the idea that reference points provide comparative information. When people are uncertain how much they value an option, they may still be able to tell whether it is better or worse than a reference point on each dimension, thus obtaining ordinal comparative information. We show that value uncertainty and comparative information generate familiar regularities such as thinking in gain-loss categories; avoiding losses; income targeting and bunching; a preference for advantages over tradeoffs; behavioral attenuation; simultaneous overreaction to small and underreaction to large changes; and---when allowing for caution regarding value uncertainty---the endowment effect. The model predicts that reference effects are generally most pronounced when value uncertainty is high and the reference point well-known. We also develop a theory of endogenous reference point formation in which the reference point is given by the option that delivers the most informative comparison for valuation. This yields several novel predictions, including when the reference point is determined by the status quo, expected outcomes, or similarity-based memory. Finally, we formulate a theory of endogenous choice bracketing, showing narrow brackets can be optimal when they produce sufficiently precise comparative information.",
+        "abstract_cn": "我们构建了一个参照依赖模型，其核心思想是参照点提供比较信息。当人们不确定自己对某一选项的估值有多高时，他们仍可能判断该选项在每个维度上优于还是劣于某一参照点，从而获得序数比较信息。我们表明，价值不确定性与比较信息会生成一系列常见规律，例如：以收益—损失类别进行思考；避免损失；收入目标与聚束；对优势而非权衡取舍的偏好；行为衰减；同时对小幅变化反应过度、对大幅变化反应不足；以及在允许对价值不确定性保持谨慎时出现禀赋效应。模型预测，参照效应通常在价值不确定性较高且参照点广为人知时最为显著。我们还构建了内生参照点形成理论，其中参照点由为估值提供最具信息量比较的选项给定。这产生若干新预测，包括参照点何时由现状、预期结果或基于相似性的记忆决定。最后，我们提出内生选择分组理论，表明当窄分组产生足够精确的比较信息时，窄分组可以是最优的。",
+        "url": "https://www.nber.org/papers/w36110",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36100",
+        "title": "Social Security Math and Modeling: A Primer for Economists",
+        "title_cn": "社会保障的数学与建模：面向经济学家的入门指南",
+        "authors": [
+          "Kent Smetters"
+        ],
+        "abstract": "Renewed interest in Social Security motivates this comprehensive primer for public economists. Topics include accounting metrics, lifetime incidence, microfoundations of macro responses, policy equivalencies, welfare, the role of missing insurance markets, and political economy. I show analytically that standard “headline” accounting measures, including the long-run actuarial balance, convey little economic information while less prominent “appendix” measures of open- and closed-group obligations capture transversality and capital effects. Household saving responses to pay-as-you-go (PAYG) financing and reform are algebraically bounded. The classic intergenerational zero-sum result is extended to elastic labor supply. Despite this, I give an example of Pareto-improving privatization as well as a condition ruling out such gains. Without fairly priced private annuities, the disposition of non-annuitized assets at death determines whether PAYG raises or lowers stationary welfare. Common trust fund equity proposals cost future generations more, after adjusting for risk, than raising payroll taxes today. A median voter generally supports continuing actuarially unfair PAYG but may selfishly favor efficient education spending on the next generation. Some reforms are not time consistent under standard trigger strategies, so their savings projected today may not materialize.",
+        "abstract_cn": "对社会保障重新燃起的兴趣促成了这篇面向公共经济学家的综合性入门综述。讨论主题包括会计指标、终身归宿、宏观反应的微观基础、政策等价性、福利、保险市场缺失的作用以及政治经济学。我通过解析推导表明，标准的“标题式”核算指标——包括长期精算平衡——几乎不传递经济信息，而较不显眼的“附录”指标，即开放组和封闭组负债，则能反映横截性与资本效应。家庭储蓄对现收现付（PAYG）融资与改革的反应在代数上有界。经典的代际零和结果被扩展到弹性劳动供给情形。尽管如此，我给出了一个帕累托改进型私有化的例子，以及一个排除此类收益的条件。如果没有定价合理的私人年金，死亡时未年金化资产的处置方式就决定了现收现付制是提高还是降低稳态福利。常见的将信托基金投资于股票的提议，在风险调整后，给未来世代带来的成本高于今天提高工资税。中间选民通常支持继续实行精算上不公平的现收现付制，但可能出于自利而支持对下一代进行有效率的教育支出。一些改革在标准触发策略下不具有时间一致性，因此今天预测的节余可能不会实现。",
+        "url": "https://www.nber.org/papers/w36100",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w35995",
+        "title": "The Innovation Engel Curve",
+        "title_cn": "创新恩格尔曲线",
+        "authors": [
+          "Vasco M. Carvalho",
+          "Nir Jaimovich",
+          "Sergio Rebelo"
+        ],
+        "abstract": "Linking U.S. household purchases to firms’ sales and patent records, we find that firms deriving a disproportionate share of their revenue from affluent households are less innovation-intensive than firms serving broader markets. We incorporate this pattern into a general equilibrium model to quantify how income concentration affects growth and welfare. When AI raises research productivity but concentrates income gains at the top, weaker demand for mass-market products can offset or reverse the growth gains from higher research productivity. Even when growth and aggregate welfare rise, households outside the top group can be worse off.",
+        "abstract_cn": "我们将美国家庭购买与企业销售及专利记录相连接，发现从富裕家庭获得不成比例收入份额的企业，其创新密集度低于服务更广泛市场的企业。我们将这一模式纳入一般均衡模型，以量化收入集中如何影响增长与福利。当 AI 提高研究生产率、但将收入增益集中于顶层时，大众市场产品需求走弱可能抵消甚至逆转研究生产率提高带来的增长收益。即使增长和总量福利上升，顶层之外的家庭也可能状况更差。",
+        "url": "https://www.nber.org/papers/w35995",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36090",
+        "title": "Equality of Opportunity vs Equality of Outcomes: A Theory of Optimal Predistribution",
+        "title_cn": "机会平等与结果平等：最优预分配理论",
+        "authors": [
+          "Raj Chetty",
+          "Henrik Kleven",
+          "Damián Vergara",
+          "Danny Yagan"
+        ],
+        "abstract": "We generalize the Mirrleesian framework to incorporate two features central to public policy debates: (i) the use of “predistributive” policies, such as public education, that reduce inequality before individuals enter the labor market and (ii) social preferences for equality of opportunity. In our model, income inequality arises from heterogeneity in two dimensions: preferences for work and family background. The government accepts inequality arising from preferences, but seeks to offset inequality arising from family background. Taxes and transfers redistribute income regardless of the source of income differences, whereas predistributive policies affect skills based solely on family background. We derive simple policy rules in terms of estimable parameters, providing a normative framework for interpreting the empirical literature on economic mobility. Governments optimally place greater weight on predistribution relative to redistribution when the earnings elasticity with respect to taxes is large and when the earnings elasticity with respect to education is large. Predistribution is also favored when income inequality is driven primarily by preference heterogeneity, because predistribution targets background disadvantage while preserving preference-driven differences. Calibrations based on existing empirical estimates suggest that, relative to the Mirrleesian benchmark, optimal policy is more progressive overall, but the tax and transfer system is less progressive.",
+        "abstract_cn": "我们将 Mirrlees 框架推广至纳入公共政策辩论中的两个核心特征：（i）使用公共教育等预分配政策，在个体进入劳动力市场之前降低不平等；（ii）对机会平等的社会偏好。在我们的模型中，收入不平等源于两个维度的异质性：工作偏好和家庭背景。政府接受由偏好导致的不平等，但力求抵消由家庭背景导致的不平等。税收和转移支付无论收入差异来源如何都进行收入再分配，而预分配政策仅根据家庭背景影响技能。我们以可估计参数的形式推导出简单政策规则，为解释经济流动性实证文献提供规范框架。当收入对税收的弹性较大、且收入对教育的弹性较大时，政府最优地赋予预分配相对于再分配更大的权重。当收入不平等主要由偏好异质性驱动时，预分配也更受青睐，因为预分配针对背景劣势，同时保留由偏好驱动的差异。基于现有实证估计的校准表明，相对于 Mirrlees 基准，最优政策总体上更具累进性，但税收和转移支付体系的累进性较低。",
+        "url": "https://www.nber.org/papers/w36090",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36109",
+        "title": "Police can Improve Arrest Rates for Shootings: A Quasi-experimental Evaluation of the Denver FAST Unit",
+        "title_cn": "警方能够提高枪击案的逮捕率：对丹佛 FAST 小组的准实验评估",
+        "authors": [
+          "Anthony A. Braga",
+          "Philip J. Cook",
+          "Ajenai Clemmons",
+          "Lisa Barao",
+          "Aaron Chalfin",
+          "John MacDonald",
+          "Ben Struhl"
+        ],
+        "abstract": "For many years, arrest rates for nonfatal shootings in US cities have been disturbingly low, with recent estimates suggesting that only one-third of these incidents are cleared by arrest. In 2020, the Denver Police Department launched the Firearm Assault Shoot Team (FAST), a specialized unit tasked with investigating nonfatal shootings with the same urgency as homicides. We evaluate the impact of this organizational change on the likelihood that nonfatal shootings result in an arrest. We estimate the impact of the FAST unit on the frequency with which nonfatal shootings are cleared by arrest. Using data from the period spanning 2017-2023, we estimate that the FAST unit increased the arrest rate for nonfatal shootings by approximately 19 percentage points, from 26% to 45%. These results are robust to alternative identification strategies, multiple comparison groups – including other gun assaults, homicides and burglaries – and a battery of placebo tests. We also report evidence consistent with an important mechanism underlying these gains – FAST detectives carry sufficiently light caseloads to devote more time to developing witnesses and securing victim cooperation. Our findings suggest that specialized investigative units, coupled with manageable caseloads, can substantially improve clearance rates for nonfatal shootings.",
+        "abstract_cn": "多年来，美国城市非致命枪击案的逮捕率一直低得令人不安，近期估计显示，此类事件中仅约三分之一经逮捕结案。2020年，丹佛警察局成立了枪支袭击枪击调查组（Firearm Assault Shoot Team，FAST），这是一个专职小组，负责以与凶杀案同等的紧迫性调查非致命枪击案。我们评估这一组织变革对非致命枪击案最终实现逮捕的可能性所产生的影响。我们估计 FAST 小组对非致命枪击案经逮捕结案频率的影响。利用2017—2023年期间的数据，我们估计 FAST 小组使非致命枪击案的逮捕率提高约19个百分点，从26%升至45%。这些结果在替代识别策略、多个对照组——包括其他枪支袭击、凶杀和入室盗窃——以及一系列安慰剂检验下均保持稳健。我们还报告了与这些成效背后的一个重要机制相一致的证据：FAST 警探的案件负担足够轻，因而能够投入更多时间发掘证人并争取受害者配合。我们的发现表明，专门调查小组配合可控的案件负担，能够大幅提高非致命枪击案的结案率。",
+        "url": "https://www.nber.org/papers/w36109",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36095",
+        "title": "Skills That Pay: The Differential Returns to Academic Achievement",
+        "title_cn": "有回报的技能：学业成就的差异化回报",
+        "authors": [
+          "Cameron Conrad",
+          "Nolan G. Pope",
+          "George W. Zuo"
+        ],
+        "abstract": "Schools devote thousands of instructional hours to different subjects, but without evidence on how achievement in each subject influences long-run outcomes, policymakers cannot optimally allocate students’ time. Using linked Maryland administrative data, we show that achievement in different K-12 subjects predicts adult outcomes very differently. A one standard deviation increase in math scores predicts $8,100 higher annual earnings at ages 29-32, nearly four times the $2,200 gradient for English, although both predict college completion. Degree attainment and field explain most of the English earnings gradient but only about half of the math gradient. Within subjects, applied reasoning skills such as mathematical modeling and writing predict earnings more strongly than content knowledge. Math and English act as substitutes for early milestones but as complements for BA completion and earnings.",
+        "abstract_cn": "学校在不同科目上投入数千个教学课时，但如果缺乏证据说明各科目成绩如何影响长期结果，政策制定者就无法最优地分配学生的学习时间。使用关联的马里兰州行政数据，我们发现不同 K-12 科目的成绩对成年后结果的预测差异很大。数学成绩提高一个标准差，预测 29-32 岁时年收入高出 8,100 美元，接近英语 2,200 美元梯度的四倍，尽管两者都能预测大学学业完成。学位获得和专业领域解释了英语收入梯度的大部分，但只解释了数学梯度的大约一半。在科目内部，数学建模和写作等应用推理技能对收入的预测强于内容知识。数学和英语在早期里程碑上表现为替代关系，但在完成学士学位和收入上表现为互补关系。",
+        "url": "https://www.nber.org/papers/w36095",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      },
+      {
+        "id": "w36102",
+        "title": "Relationships and Responsibility",
+        "title_cn": "关系与责任",
+        "authors": [
+          "Laura E. Boudreau",
+          "Julia Cajal-Grossi",
+          "Canyon Can",
+          "Rocco Macchiavello"
+        ],
+        "abstract": "Do long-term sourcing relationships in global supply chains protect workers from economic shocks? Studying order cancellations during Covid-19 in Bangladesh’s garment sector, we find that buyers relying on long-term supplier relationships cut purchases as much as other buyers but provided more support and preserved more relationships. Employment remained stable at their suppliers but fell by 7-8% elsewhere. Their workers experienced better employment, income, savings, and health during and after the shock. A model clarifies how sourcing and employment relationships sustain each other and rationalizes these facts; this suggests that relational sourcing provides informal insurance to workers in global supply chains.",
+        "abstract_cn": "全球供应链中的长期采购关系能否保护工人免受经济冲击？我们研究孟加拉国服装行业在 COVID-19 期间的订单取消情况，发现依赖长期供应商关系的买方虽然与其他买方削减采购的幅度相同，但提供了更多支持，并保留了更多关系。其供应商处的就业保持稳定，而其他地方的就业下降了 7-8%。在冲击期间和之后，这些供应商的工人在就业、收入、储蓄和健康方面表现更好。一个模型阐明了采购关系与就业关系如何相互维系，并对这些事实作出合理解释；这表明，关系型采购为全球供应链中的工人提供了非正式保险。",
+        "url": "https://www.nber.org/papers/w36102",
+        "public_date": "2026-12-07",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-07T15:59:23Z"
+      }
+    ]
+  },
+  {
     "batch_date": "2026-11-30",
     "last_updated": "2026-11-30T15:59:00Z",
     "paper_count": 25,
