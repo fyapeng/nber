@@ -1,5 +1,782 @@
 [
   {
+    "batch_date": "2026-12-14",
+    "last_updated": "2026-12-14T21:25:22Z",
+    "paper_count": 37,
+    "papers": [
+      {
+        "id": "w36144",
+        "title": "Occupational Income Scores for the U.S. Full-Count Censuses, 1850-1950: Construction and Validation",
+        "title_cn": "美国 1850—1950 年全样本人口普查的职业收入得分：构建与验证",
+        "authors": [
+          "Joseph P. Ferrie"
+        ],
+        "abstract": "We build occupational income scores that vary by year and state, and for farmers by county as well, 1850-1950, to be used in conjunction with the IPUMS 100% files from these censuses. The scores cover every individual with an occupation in the U.S. full-count censuses. The paper also repairs gaps in the occupation coding and provides women with their own scores, built on women’s earnings benchmarks rather than a combined figure that mixes in men’s pay. In generating the scores, occupations that had previously been either untranscribed or uncoded were added for nearly 10 million individuals.",
+        "abstract_cn": "我们构建了1850—1950年按年份和州变化的职业收入得分，并针对农民进一步按县构建得分，以便与这些人口普查的IPUMS 100%文件配合使用。这些得分覆盖美国全计数人口普查中所有有职业的个人。本文还修补了职业编码中的缺口，并为女性提供了单独的得分，这些得分基于女性收入基准，而非混入男性工资的合并数值。在生成这些得分时，此前未被转录或未被编码的职业被补充纳入，涉及近1000万人。",
+        "url": "https://www.nber.org/papers/w36144",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36127",
+        "title": "The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+        "title_cn": "信念的形态：预测偏度与国债",
+        "authors": [
+          "Adem Atmaz",
+          "Michael D. Bauer",
+          "Andrea M. Buffa",
+          "Mikhail Chernov"
+        ],
+        "abstract": "We study how asymmetry in the cross-section of investor beliefs affects Treasury prices and risk premia. Survey forecasts reveal substantial variation in skewness, largely independent of consensus and disagreement. We develop a dynamic equilibrium model in which the mean, variance, and skewness of expected consumption growth are distinct state variables. In equilibrium, belief skewness translates into skewness of interest-rate forecasts and captures information distinct from the time-series skewness of interest rates. The model predicts that higher cross-sectional skewness lowers short rates and bond risk premia. New evidence based on a survey of professional forecasters supports these predictions.",
+        "abstract_cn": "我们研究投资者信念横截面上的不对称性如何影响国债价格和风险溢价。调查预测显示，偏度存在相当大的变异，且在很大程度上独立于共识与分歧。我们构建一个动态均衡模型，其中预期消费增长的均值、方差和偏度是相互独立的状态变量。在均衡中，信念偏度转化为利率预测的偏度，并捕捉到不同于利率时间序列偏度的信息。模型预测，更高的横截面偏度会降低短期利率和债券风险溢价。基于专业预测者调查的新证据支持这些预测。",
+        "url": "https://www.nber.org/papers/w36127",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36139",
+        "title": "Non-Parametric Identification of Demand Using Variation in Product Availability",
+        "title_cn": "利用产品可得性变异对需求的非参数识别",
+        "authors": [
+          "Adam Dearing"
+        ],
+        "abstract": "Without micro data, non-parametric identification of multi-product demand typically relies on instruments for all prices and quantities. Micro data can eliminate the need for quantity instruments, but existing results require rich variation driven by at least as many observed consumer attributes as products. We show that variation in products' availability to consumers within markets alleviates much of the burden on consumer attributes. Such variation identifies marginal diversion ratios arising from quality changes, enabling far less rich consumer-attribute-driven variation to obviate quantity instruments. We consider availability variation from three sources: second-choice data, experiments, and conjoint studies. Identification with second-choice data requires discrete choice and truthful reporting of second choices. Experimental variation accommodates general demand, including continuous choice and behavior other than utility maximization, but faces feasibility constraints. Conjoints combine generality with broader feasibility and can facilitate identification even when responses exhibit stated preference bias.",
+        "abstract_cn": "在没有微观数据时，多产品需求的非参数识别通常需要为所有价格和数量寻找工具变量。微观数据可以消除对数量工具变量的需要，但现有结果要求存在足够丰富的变异，且驱动这种变异的可观测消费者属性数量至少不少于产品数量。我们表明，市场内产品对消费者可获得性的变异，可以缓解消费者属性所承担的大部分识别负担。这种变异能够识别由质量变化引起的边际分流比率，从而使丰富程度低得多的、由消费者属性驱动的变异也能取代数量工具变量。我们考虑三类可获得性变异来源：第二选择数据、实验和联合分析研究。利用第二选择数据识别，需要离散选择以及第二选择的如实报告。实验变异可以容纳一般需求，包括连续选择和效用最大化之外的行为，但面临可行性约束。联合分析将一般性与更广的可行性结合起来，并且即使回答存在陈述性偏好偏差，也能有助于识别。",
+        "url": "https://www.nber.org/papers/w36139",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36129",
+        "title": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement",
+        "title_cn": "预测信息：将人工智能预测纳入实证测量的实务指南",
+        "authors": [
+          "Ryan E. Kessler",
+          "Dmitry Taubinsky"
+        ],
+        "abstract": "Evaluating product changes using A/B tests, conjoint analyses, and quasi-experiments is time consuming, expensive, and often still leaves a meaningful margin for error. We develop a statistical framework for using auxiliary forecasts, such as those produced by agentic AI, to augment these empirical analyses. We characterize the optimal use of the forecasts, both in isolation and in combination with empirical estimates. To compare the value of different forecasting methodologies, we introduce forecast information as the fraction of the variation in the forecasts attributable to the underlying true values of the product changes, and provide a method for estimating it from a small set of population moments. We show that forecast information is a sufficient statistic for the value of the auxiliary forecasts in prediction and — under joint normality of true values and forecasts — in decision making, with higher forecast information implying greater value. We apply our framework to agentic AI forecasts of the impacts of over 1,500 product changes evaluated via A/B tests at Amazon. Forecast information increases with model capability and with access to in-context examples from other A/B tests. Augmenting A/B test estimates with forecasts from a higher-capability model given such examples improves prediction accuracy and decision making as much as increasing each A/B test’s sample size by 38 percent and 37 percent, respectively.",
+        "abstract_cn": "采用 A/B 测试、联合分析和准实验评估产品变更既耗时又成本高昂，而且往往仍会留下相当大的误差空间。我们构建了一个统计框架，利用辅助预测（例如由智能体式人工智能生成的预测）来增强这些实证分析。我们刻画了这些预测单独使用以及与实证估计结合使用时的最优方式。为比较不同预测方法的价值，我们引入预测信息这一概念，将其定义为预测变异中可归因于产品变更潜在真实值的比例，并提供一种利用少量总体矩估计该指标的方法。我们证明，预测信息是辅助预测在预测中的价值的充分统计量；并且在真值与预测服从联合正态分布时，它在决策中也是充分统计量，预测信息越高意味着价值越大。我们将该框架应用于智能体式人工智能对 Amazon 通过 A/B 测试评估的 1,500 多项产品变更影响的预测。预测信息随模型能力提高以及能够获取来自其他 A/B 测试的上下文示例而增加。用能力更强的模型在给定此类示例时作出的预测来增强 A/B 测试估计，对预测准确性和决策的改善幅度，分别相当于将每个 A/B 测试的样本量增加 38% 和 37%。",
+        "url": "https://www.nber.org/papers/w36129",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36113",
+        "title": "Early Childhood Programs Change Test Scores but Do They Change Brain Activity?",
+        "title_cn": "幼儿教育项目改变了考试成绩，但是否也改变大脑活动？",
+        "authors": [
+          "Karen J. Ye",
+          "Anya Samek",
+          "Keith Yoder",
+          "Jean Decety",
+          "Ali Hortaçsu",
+          "John A. List"
+        ],
+        "abstract": "Early childhood programs impact test scores, but do they also affect brain activity, and how do these neural changes impact future skills? To study these questions, we use a field experiment that randomized children to preschool or to a control group for one year. Following the intervention, we simultaneously collected data on children’s neural activity during academic and executive functioning tasks using electroencephalography (EEG). Compared to children in the control group, children assigned to preschool had greater brain activity related to executive functioning. Further, this activity was predictive of academic skills, particularly in math, up to four years after the intervention.",
+        "abstract_cn": "幼儿教育项目会影响考试成绩，但它们是否也会影响大脑活动，这些神经变化又如何影响未来技能？为研究这些问题，我们开展了一项田野实验，将儿童随机分配到学前班或对照组，为期一年。干预结束后，我们使用脑电图（EEG）同步收集了儿童在学业任务和执行功能任务中的神经活动数据。与对照组儿童相比，被分配到学前班的儿童在与执行功能相关的大脑活动上更强。此外，这种活动能够预测干预后长达四年的学业技能，尤其是数学技能。",
+        "url": "https://www.nber.org/papers/w36113",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36125",
+        "title": "Cross-asset Risk Allocation of Dealer Banks",
+        "title_cn": "交易商银行的跨资产风险配置",
+        "authors": [
+          "Falk Bräuning",
+          "Wenxin Du",
+          "Hillary Stein"
+        ],
+        "abstract": "We study the interrelation between trading desk risk limits and asset market dynam- ics across multiple asset classes. We first show that desk limits respond endogenously to risk-adjusted intermediation income. We then document significant spillovers between the limits of different asset classes, using a causal identification scheme that hinges on exogenous desk closures and associated loss in intermediation capacity. In response to idiosyncratic desk closures, remaining desks in a given asset market experience higher trading margins, and banks increase trading limits in these assets, but the increase comes at the expense of a limit reduction in other asset classes. Overall, the results highlight a novel channel linking asset markets through the internal capital allocation of dealer banks.",
+        "abstract_cn": "我们研究交易台风险限额与多个资产类别中资产市场动态之间的相互关系。我们首先表明，交易台限额对风险调整后的中介收入作出内生反应。随后，我们记录不同资产类别限额之间存在显著溢出，所用因果识别方案依赖于外生交易台关闭及相关中介能力损失。面对特质性交易台关闭，某一特定资产市场中剩余交易台的交易利润率上升，银行会提高这些资产的交易限额，但这种提高以其他资产类别限额下降为代价。总体而言，结果凸显了一条通过交易商银行内部资本配置连接资产市场的新渠道。",
+        "url": "https://www.nber.org/papers/w36125",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36121",
+        "title": "Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions",
+        "title_cn": "超越信念：学校过渡中落实摩擦的实验证据",
+        "authors": [
+          "Carla Coccia",
+          "Eric V. Edmonds",
+          "Martina Jakob",
+          "Mauricio Romero"
+        ],
+        "abstract": "Why do households underinvest in education despite high returns? We study barriers to acting on schooling plans in a randomized trial across 231 schools in rural Guatemala. We contrast an information-only intervention with a mentoring intervention that combines the same information with individualized counseling and socioemotional training. In the control group, 65 percent of students planned to enter lower secondary school, and 34 percent of planners did not enroll. Information had no detectable effect. Mentoring increased enrollment by 7.6 percentage points relative to information. The estimated gain was larger among students who planned to enroll, though the difference was imprecisely estimated.",
+        "abstract_cn": "为什么家庭在回报率高的情况下仍对教育投资不足？我们利用危地马拉农村地区 231 所学校的一项随机试验，研究阻碍学生按就学计划采取行动的障碍。我们对比了一项仅提供信息的干预与一项导师指导干预，后者在提供相同信息的同时，辅以个性化咨询和社会情感培训。在控制组中，65% 的学生计划升入初中，而计划升学者中有 34% 并未实际入学。信息没有产生可检测的效果。相对于仅提供信息，导师指导使入学率提高了 7.6 个百分点。估计的增益在计划入学的学生中更大，尽管这一差异的估计不精确。",
+        "url": "https://www.nber.org/papers/w36121",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36118",
+        "title": "Coworkers and Careers: Workplace Skill Composition and the Upward Mobility of Non-College Workers",
+        "title_cn": "同事与职业生涯：工作场所技能构成与非大学学历劳动者的向上流动",
+        "authors": [
+          "Francis M. Dillon",
+          "Edward L. Glaeser",
+          "William R. Kerr"
+        ],
+        "abstract": "Does workplace skill composition shape the careers of non-college workers? Using LEHD data, we show that greater exposure to college-educated coworkers predicts substantially higher long-run earnings, even within firms. Event studies around large worker movements show that earnings differences emerge gradually following changes in coworker composition. These gains also appear to persist when workers subsequently change employers. Linking workers to occupations observed in the Census and ACS, we further find that workplace task exposure predicts the task content of later occupations. Together, the evidence is consistent with workplace learning shaping portable human capital and the long-run careers of non-college workers.",
+        "abstract_cn": "工作场所的技能构成是否会影响非大学学历劳动者的职业生涯？我们利用 LEHD 数据表明，与受过大学教育的同事接触更多，会显著预测更高的长期收入，即使在同一企业内部也是如此。围绕大规模劳动者流动的事件研究显示，同事构成发生变化后，收入差异会逐渐显现。当劳动者随后更换雇主时，这些收益似乎仍能持续。通过将劳动者与人口普查（Census）和美国社区调查（ACS）中观察到的职业相匹配，我们进一步发现，工作场所任务接触能够预测其后续职业的任务内容。总体而言，这些证据与以下解释相一致：工作场所学习塑造了可携带人力资本，并影响非大学学历劳动者的长期职业生涯。",
+        "url": "https://www.nber.org/papers/w36118",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36124",
+        "title": "Gender Views: A Mission Impossible for Women and a Restricted Path for Men",
+        "title_cn": "性别观念：女性“不可能完成的任务”与男性受限的路径",
+        "authors": [
+          "Joshua T. Dean",
+          "Christine L. Exley",
+          "David Klinowski",
+          "Muriel Niederle",
+          "Heather Sarsons"
+        ],
+        "abstract": "We introduce a framework for measuring beliefs about how society views women and men who engage in several career-advancing behaviors, such as being confident, competitive, or a leader, negotiating, and self-promoting. For each behavior, we elicit whether people expect a woman and a man to be praised and to be criticized. Women face two mission impossible results: compared with men, fewer people expect them to be praised (66 versus 91 percent) and more expect them to be criticized (61 versus 21 percent). To measure societal incentives, we also elicit beliefs about the counterfactual: women and men who do not engage in these behaviors. Men face a restricted path: deviating from career-advancing behavior costs them more, in both lost praise and added criticism.",
+        "abstract_cn": "我们构建了一个框架，用于衡量人们对于社会如何看待采取若干有助于职业发展的行为的女性与男性所持有的信念，这些行为包括表现自信、好胜或担任领导、进行谈判以及自我推销。对于每种行为，我们 elicits 人们是否预期女性或男性会受到赞扬和批评。女性面临两项“不可能完成的任务”式结果：与男性相比，预期女性受到赞扬的人更少（66% 对 91%），预期女性受到批评的人更多（61% 对 21%）。为了衡量社会激励，我们还 elicits 人们对反事实情形的信念：即未采取这些行为的女性与男性。男性面临一条受限路径：偏离有助于职业发展的行为会让他们付出更大代价，既损失更多赞扬，也招致更多批评。",
+        "url": "https://www.nber.org/papers/w36124",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36120",
+        "title": "The What and How of Measuring Digital Platform Work",
+        "title_cn": "数字平台工作的测量：测什么与如何测",
+        "authors": [
+          "Anne Polivka"
+        ],
+        "abstract": "The rapid expansion of digital technologies and online platforms has transformed labor markets, creating new forms of digitally mediated work commonly described as digital platform employment (DPE). Despite growing scholarly, policy, and public interest in platform work, there remains no widely accepted definition of what constitutes a digital platform worker. As a result, estimates of the size and characteristics of the platform workforce vary substantially across studies, institutions, and countries, limiting comparability and complicating efforts to assess its economic significance and inform policy. This paper develops a conceptual framework for defining and measuring digital platform employment based on seven guiding questions concerning the type and location of work, the role of labor services, customer relationships, the degree of platform control, and the amount of platform work required for an individual to be classified as a platform worker. The framework provides a structured basis for developing consistent and comparable measures of DPE. The paper demonstrates how alternative answers to these questions yield measures that capture different segments of the platform economy and are therefore suited to different analytical and policy objectives. Applying the framework to recent household surveys conducted by national statistical offices, the paper shows that existing measures reflect diverse conceptual choices. Greater transparency regarding these choices would improve the interpretation, comparability, and policy relevance of estimates of digital platform employment.",
+        "abstract_cn": "数字技术的快速扩张和在线平台的发展已经改变了劳动力市场，催生出通常被称为数字平台就业（DPE）的新型数字化中介工作形式。尽管学界、政策和公众对平台工作的兴趣日益上升，但对于什么构成数字平台劳动者，仍没有一个被广泛接受的定义。因此，不同研究、机构和国家对平台劳动力规模与特征的估计差异很大，限制了可比性，也使评估其经济重要性并为政策提供依据的努力更加复杂。本文提出了一个界定和衡量数字平台就业的概念框架，该框架建立在七个指导性问题之上，涉及工作的类型和地点、劳动服务的作用、客户关系、平台控制程度，以及个人被归类为平台劳动者所需的平台工作量。该框架为制定一致且可比的 DPE 衡量指标提供了结构化基础。本文表明，对这些问题作出不同回答会得到捕捉平台经济不同部分的衡量指标，因而适用于不同的分析和政策目标。将该框架应用于国家统计机构近期开展的住户调查后，本文表明现有衡量指标反映了不同的概念选择。提高这些选择的透明度，将有助于改善数字平台就业估计的解释、可比性和政策相关性。",
+        "url": "https://www.nber.org/papers/w36120",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36131",
+        "title": "Mixed-Frequency Considerations for Functional VARs",
+        "title_cn": "函数型 VAR 的混频考量",
+        "authors": [
+          "Stephanie Ettmeier",
+          "Chi Hyun Kim",
+          "Frank Schorfheide"
+        ],
+        "abstract": "We extend the functional vector autoregression (fVAR), which models cross-sectional densities jointly with macroeconomic aggregates, to a mixed-frequency setting via state-space methods and distinguish two sources of information loss: low-frequency sampling of the cross-section, and observation of yearly averages in place of period-level outcomes. Using an analytical decomposition, simulation experiments, and German administrative earnings data (SIAB), we show that low-frequency sampling introduces only minor distortions under sufficient shrinkage, whereas temporal aggregation can distort estimated distributions and impulse responses when idiosyncratic volatility is high relative to the heterogeneity of unit-specific means. Under weak shrinkage, low-frequency sampling can induce aliasing: spurious cycles at the sampling frequency. We show how to detect and damp such cycles, document that numerical marginal data density approximations become unreliable under weak shrinkage, and propose two ex-ante diagnostics for temporal aggregation.",
+        "abstract_cn": "我们将函数型向量自回归（fVAR）——该模型将横截面密度与宏观经济总量联合建模——通过状态空间方法扩展至混合频率设定，并区分两类信息损失：横截面的低频抽样，以及以年度平均值替代时期层面结果进行观测。利用分析性分解、模拟实验和德国行政收入数据（SIAB），我们表明：在足够收缩下，低频抽样仅引入较小扭曲；而当个体特异性波动相对于单位特定均值的异质性较高时，时间加总会扭曲估计分布和脉冲响应。在弱收缩下，低频抽样可能引致混叠：在抽样频率上出现虚假周期。我们展示如何检测并抑制此类周期，记录数值边际数据密度近似在弱收缩下变得不可靠，并提出两种针对时间加总的事前诊断方法。",
+        "url": "https://www.nber.org/papers/w36131",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36143",
+        "title": "Finance and the Politics of Corporate Externalities",
+        "title_cn": "金融与企业外部性的政治",
+        "authors": [
+          "Nadya Malenko"
+        ],
+        "abstract": "Can financial markets help address corporate externalities when the rules under which firms operate are themselves shaped by politics? Much of the finance literature studies how investors influence corporate externalities through capital allocation and corporate governance, taking these rules as given. However, regulation itself can respond to investors’ actions and citizens’ financial holdings. Differences in whose preferences are represented in corporate and political decision-making can provoke political opposition to investor action, while the global reach of finance can create tensions with local political interests. This paper discusses several directions for future research arising from these interactions between finance and politics, with applications to climate change, artificial intelligence, financial stability, and other corporate externalities.",
+        "abstract_cn": "金融市场能否帮助应对企业外部性，尤其是在企业运营所遵循的规则本身由政治塑造的情况下？金融学文献大多研究投资者如何通过资本配置和公司治理影响企业外部性，并将这些规则视为给定。然而，监管本身可以对投资者的行动和公民的金融资产持有作出反应。在企业决策和政治决策中，谁的偏好得到代表存在差异，这可能引发针对投资者行动的政治反对；而金融的全球影响力又可能与地方政治利益产生紧张关系。本文讨论由金融与政治之间这些互动所引出的若干未来研究方向，并将其应用于气候变化、人工智能、金融稳定及其他企业外部性。",
+        "url": "https://www.nber.org/papers/w36143",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36128",
+        "title": "The Effects of Exposure to Waterborne Lead on AFQT Scores",
+        "title_cn": "水中铅暴露对 AFQT 成绩的影响",
+        "authors": [
+          "Joseph P. Ferrie",
+          "Bhashkar Mazumder",
+          "Karl Schulze"
+        ],
+        "abstract": "Lead pipes are much more likely to contaminate drinking water at both very high (low acidity) and very low (high acidity) levels of pH. We exploit differences in water chemistry across cities with historical lead piping to identify the causal effects of waterborne lead exposure on cognitive ability. Combining historical piping and pH measurement data with the AFQT scores of the universe of applicants to the US military from 1976 to 1991, we find that childhood exposure to lead pipes in cities with extreme pH levels lowers AFQT scores by at least 1.3 percentiles. By contrast, differences in water’s pH levels have no effect where pipes are not made of lead. Lead exposure corresponds to reductions in the present value of lifetime earnings of about $14,000. Under conservative assumptions, a policy that removes lead service lines in cities with extreme pH would be highly cost effective, with a marginal value of public funds (MVPF) of 3.0.",
+        "abstract_cn": "铅管在 pH 值的两个极端——很高（低酸性）和很低（高酸性）——时都更可能污染饮用水。本文利用拥有历史铅管管道的城市间水化学差异，识别水体铅暴露对认知能力的因果效应。将历史管道数据与 pH 测量数据，与 1976 年至 1991 年美国军队全部申请者的 AFQT 分数相匹配，我们发现，在 pH 水平极端的城市，童年期暴露于铅管会使 AFQT 分数至少降低 1.3 个百分位。相比之下，在管道并非铅制的城市，水的 pH 水平差异没有影响。铅暴露对应终身收入现值约减少 14,000 美元。在保守假设下，在 pH 极端的城市拆除铅质供水管线的政策将极具成本效益，其公共资金边际价值（MVPF）为 3.0。",
+        "url": "https://www.nber.org/papers/w36128",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36117",
+        "title": "Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance",
+        "title_cn": "稀土供应链：旨在实现战略主导的掠夺性定价",
+        "authors": [
+          "Jaedo Choi",
+          "Nitya Pandalai-Nayar",
+          "Hiroshi Toma"
+        ],
+        "abstract": "Rare earth elements are critical inputs for high-technology industries, yet their global supply chain, particularly in the refining stage, is dominated by China. We develop a quantitative multi-country general equilibrium model with three vertically linked sectors (mining, refining, and advanced manufacturing). In this model, an incumbent refining firm deters entry through strategic overproduction, which endogenously determines the market structure of the refining sector. Using confidential US microdata and an instrument based on China's 2011 export restriction, we estimate the demand elasticity of rare earths. Calibrating the model to match key moments in global rare earth trade and the estimated elasticity, we show that low input substitutability gives China strategic power. We use the model to evaluate the 2011 restriction, US subsidies, US supply chain diversification strategies, and China's export taxes. The US gains most when its subsidy is set just below the entry threshold, where the Chinese incumbent limit-prices most aggressively to deter entry. Refining diversification builds more resilience than mining diversification.",
+        "abstract_cn": "稀土元素是高技术产业的关键投入品，但其全球供应链尤其是精炼环节由中国主导。我们构建了一个包含三个纵向关联部门（采矿、精炼和先进制造）的量化多国一般均衡模型。在该模型中，现有精炼企业通过策略性过度生产阻止进入，从而内生决定精炼部门的市场结构。我们使用美国保密微观数据和基于中国2011年出口限制构造的工具变量，估计稀土的需求弹性。通过校准模型使其匹配全球稀土贸易的关键矩和估计出的弹性，我们表明投入品低替代性赋予中国战略影响力。我们运用该模型评估2011年出口限制、美国补贴、美国供应链多元化策略以及中国出口税。当美国补贴设定在略低于进入门槛时，美国获益最大；此时中国现有企业为阻止进入会最激进地实施限制性定价。精炼环节多元化比采矿环节多元化更能增强韧性。",
+        "url": "https://www.nber.org/papers/w36117",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36142",
+        "title": "Coverage Without Capacity? Doula Supply and the Effectiveness of Medicaid Doula Coverage Policies",
+        "title_cn": "有覆盖而无服务能力？导乐（doula）供给与 Medicaid 导乐覆盖政策的有效性",
+        "authors": [
+          "Sara Markowitz"
+        ],
+        "abstract": "As Medicaid coverage of doula services expands across the United States, a key question is whether the size and accessibility of the doula workforce are sufficient to serve Medicaid beneficiaries and improve maternal and infant health. Using administrative data, this paper examines trends in and the geographic distribution of doulas who obtain National Provider Identifiers and enroll in Medicaid. Linking these data to natality records reveals a substantial mismatch between the locations of doulas and Medicaid births. I then estimate the effects of Medicaid doula coverage policies on doula supply and birth outcomes. Although these policies increase the number of doulas, the resulting expansion in coverage and doula supply has no measurable effect on health outcomes. These results suggest that expanding coverage alone is insufficient when workforce capacity and access are limited.",
+        "abstract_cn": "随着美国各地 Medicaid 对导乐服务的覆盖范围不断扩大，一个关键问题是：导乐从业队伍的规模与可及性是否足以服务 Medicaid 受益者并改善孕产妇和婴儿健康。本文利用行政数据，考察获得国家提供者标识符（National Provider Identifiers）并加入 Medicaid 的导乐的变化趋势及其地理分布。将这些数据与出生记录链接后发现，导乐所在地与 Medicaid 分娩所在地之间存在显著错配。随后，本文估计 Medicaid 导乐覆盖政策对导乐供给和出生结果的影响。尽管这些政策增加了导乐人数，但由此带来的覆盖范围和导乐供给扩张对健康结果没有可测量的影响。结果表明，在从业队伍容量和可及性有限的情况下，仅扩大覆盖范围并不足够。",
+        "url": "https://www.nber.org/papers/w36142",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36112",
+        "title": "The [Christmas]times They Are A-Changin’",
+        "title_cn": "【圣诞】时代正在改变",
+        "authors": [
+          "Michał Myck",
+          "Daniel S. Hamermesh"
+        ],
+        "abstract": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative to a comparison week in the U.S., and it is low even on Christmas Day. Poland shows a sharp drop in religious activities, including at Christmastime. The biggest change in both countries is in TV-watching, which decreased in Poland, increased in the U.S. at Christmas. Americans now spend more time during Christmas Week with non-resident family members; the social nature of Christmas in Poland changed little relative to a comparison week. Christmas in the U.S. has essentially become a secular public holiday, a focal point for spending time with friends and family. Time use over Christmas in Poland has moved in the same direction.",
+        "abstract_cn": "我们利用波兰（2003、2023 年）和美国（2003-07、2021-25 年）的数据考察圣诞节期间的时间使用情况；这两个国家的数据使这项研究成为可能。在这两个自称宗教性的国家中，近期圣诞周期间用于宗教活动的时间都很少：波兰为 16 分钟/天，美国为 8 分钟/天。在美国，相对于对照周，这一情况没有变化，即使在圣诞节当天也很低。波兰的宗教活动则大幅下降，包括圣诞节期间。两国最大的变化都出现在看电视上：波兰减少，美国在圣诞节期间增加。美国人现在在圣诞周与不同住的家庭成员共度更多时间；波兰圣诞节的社交性质相对于对照周变化不大。美国的圣诞节实质上已成为一个世俗公共假日，是与朋友和家人共度时光的集中时点。波兰圣诞节期间的时间使用也朝同一方向变化。",
+        "url": "https://www.nber.org/papers/w36112",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36136",
+        "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?",
+        "title_cn": "部分自动化理论：工作岗位将被商品化还是赢家通吃？",
+        "authors": [
+          "Tianyu Fan",
+          "Pascual Restrepo"
+        ],
+        "abstract": "AI can automate some components of a job but not all, leaving workers to decide what to delegate. We develop a theory of partial automation. Who wins depends not on how much of a job is automated but on which components are. Automating core components, where the return to job-specific skill is steepest, brings commoditization, as wages compress and top incumbents lose. Automating peripheral components brings winner-takes-all, as wages disperse and top incumbents gain. Using large language models to measure the coreness and automation exposure of O*NET tasks, we find support for the theory in 1980--2020 and forecast AI's effects.",
+        "abstract_cn": "AI 可以自动化一项工作的部分组成部分，但无法自动化全部，从而把决定委托哪些任务留给劳动者。我们构建了一个部分自动化理论。谁受益并不取决于一项工作被自动化的比例，而取决于哪些组成部分被自动化。自动化核心组成部分——在这些部分，岗位特定技能的回报最为陡峭——会带来商品化，表现为工资压缩、顶层在岗者受损。自动化外围组成部分则会带来赢者通吃，表现为工资分散、顶层在岗者获益。我们使用大语言模型衡量 O*NET 任务的核心程度和自动化暴露度，发现该理论在 1980—2020 年得到支持，并据此预测 AI 的影响。",
+        "url": "https://www.nber.org/papers/w36136",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36137",
+        "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm",
+        "title_cn": "心理健康的劳动力市场成本：来自抑郁、焦虑与自伤的证据",
+        "authors": [
+          "Emily Cuddy",
+          "Ronja Helénsdotter",
+          "Elisa Jácome",
+          "Asenat Mantovani"
+        ],
+        "abstract": "Depression and anxiety are among the leading causes of disability worldwide, yet causal evidence on their labor market consequences is scarce. Using Swedish administrative data linking health, social insurance, and employment records, we estimate the labor market costs of severe depression, anxiety, and self-harm. Leveraging the unpredictability in the timing of acute deterioration, we compare individuals hospitalized for these conditions to individuals hospitalized for the same conditions several years later. Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter. Sweden's safety net replaces two-thirds of lost earnings in the first year, but this support fades over time, leaving total income persistently lower. We document that these losses take two forms. Most workers keep their jobs but earn less even after their observed health recovers, consistent with the shock leaving a labor market scar. Workers who lose their jobs, disproportionately those with more severe crises and weaker job protections, remain in treatment and are certified as unable to work. Three quasi-experiments in the sickness insurance system find little role for benefit disincentives, suggesting that continued illness drives the persistent non-employment.",
+        "abstract_cn": "抑郁和焦虑是全球失能的主要原因之一，但关于其劳动力市场后果的因果证据仍然稀缺。我们利用连接健康、社会保险和就业记录的瑞典行政数据，估计重度抑郁、焦虑和自伤的劳动力市场成本。利用急性恶化发生时点的不可预测性，我们将因这些疾病住院的个体与数年后因相同疾病住院的个体进行比较。精神健康危机使接下来四年的就业下降 13%、收入下降 22%，此后几乎没有恢复。瑞典的安全网在第一年替代了三分之二的收入损失，但这一支持随时间减弱，使总收入持续处于较低水平。我们记录到这些损失有两种形式。多数劳动者保住了工作，但即使在其可观测的健康状况恢复后收入仍较低，这与该冲击留下劳动力市场疤痕相一致。失去工作的劳动者——不成比例地更多是病情更严重、工作保障更弱者——仍在接受治疗并被认定无工作能力。疾病保险制度中的三项准实验发现，保险待遇的负向激励作用很小，表明持续患病推动了持续的非就业。",
+        "url": "https://www.nber.org/papers/w36137",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36132",
+        "title": "Working from Home: Heterogeneous Gains and the Role of Managers",
+        "title_cn": "居家办公：异质性收益与管理者的作用",
+        "authors": [
+          "Alessandra Fenizia",
+          "Tom Kirchmaier"
+        ],
+        "abstract": "Evidence on how working from home (WFH) affects productivity is strikingly mixed. Using administrative data from a setting where workers rotate exogenously between home and office and an algorithm assigns tasks, we estimate the average and distributional effects of WFH. WFH reduces absenteeism and, conditional on working, raises productivity by 8%, primarily through reduced distractions. The average masks substantial heterogeneity: 29% of workers are less productive when assigned to WFH. When supervisors match tasks to work locations, productivity gains increase from 8% to 18%. Who works from home and how remote work is managed critically shape its effects.",
+        "abstract_cn": "关于居家办公（WFH）如何影响生产率的证据呈现出明显的不一致。我们使用来自一个工人外生地在居家办公与办公室之间轮换、且任务由算法分配的环境的行政数据，估计了居家办公的平均效应与分布效应。居家办公减少了缺勤，并且在工作的条件下使生产率提高8%，主要通过减少干扰实现。平均值掩盖了显著的异质性：29%的工人在被分配居家办公时生产率下降。当主管将任务与工作地点相匹配时，生产率增益从8%提高到18%。谁居家办公以及远程工作如何管理，对其效应具有关键影响。",
+        "url": "https://www.nber.org/papers/w36132",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36133",
+        "title": "How the Great Recession Shaped U.S. Fertility Rates",
+        "title_cn": "大衰退如何塑造了美国生育率",
+        "authors": [
+          "Geer Ang",
+          "Martha Bailey",
+          "Lisa Dettling"
+        ],
+        "abstract": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession explains around one-quarter of the decline in U.S. birth rates between 2007 and 2019, almost exclusively through its effects on the fertility rates of Hispanic/Latina women. A mediation analysis suggests the collapse in construction employment as a key mechanism.",
+        "abstract_cn": "本文研究大衰退如何导致 2007 年后美国生育率下降。利用衰退严重程度在通勤区之间的差异，我们发现，更严重的衰退解释了 2007—2019 年美国生育率降幅的约四分之一，且几乎完全是通过其对西班牙裔/拉丁裔女性生育率的影响实现的。中介分析表明，建筑业就业的崩塌是一个关键机制。",
+        "url": "https://www.nber.org/papers/w36133",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36105",
+        "title": "The Center of the World Economy: Past, Present, and Future",
+        "title_cn": "世界经济的中心：过去、现在与未来",
+        "authors": [
+          "Jeffrey D. Sachs"
+        ],
+        "abstract": "Where is the center of the world economy, and how has it moved? This paper computes the geographic centers of world output, population and land on the sphere, distinguishing the center of mass, the Fréchet mean and the geodesic median, and adds a transport-cost center, the Weber point on a land–sea network with ports, chokepoints and Arctic ice. In 2026, on gridded purchasing-power-parity output, the geodesic median lies on the Russia–Kazakhstan border between Troitsk and Kostanay (about 54°N, 63°E). It is a broad plateau rather than a point, and the Fréchet mean departs from it only as an artifact of squared distance on a sphere. When overland carriage costs more than about 1.4 times sea carriage, the transport optimum leaves the continental interior for the Suez crossroads, recasting Mackinder's Heartland against Mahan's sea power as the value of a single parameter; pricing the value of time places today's ratio near that threshold. Historically, the center lay in or near India until about 1750, reached the Tarim Basin around 1820, was pulled west to the North Sea by 1950, has returned east to the Urals, and under convergence moves toward the Persian Gulf by 2100.",
+        "abstract_cn": "世界经济中心位于何处，又如何移动？本文在球面上计算世界经济产出、人口和土地的地理中心，区分质心、Fréchet 均值和测地中位数，并增加一个运输成本中心，即包含港口、咽喉要道和北极冰区的陆海网络上的韦伯点。2026 年，基于网格化购买力平价产出数据，测地中位数位于俄罗斯—哈萨克斯坦边界、特罗伊茨克与科斯塔奈之间（约北纬 54°、东经 63°）。它呈现为一个宽缓的高原而非一个点，Fréchet 均值与它的偏离仅是球面平方距离造成的人为产物。当陆路运输成本超过海运成本约 1.4 倍时，运输最优位置离开大陆内陆，转向苏伊士枢纽，从而将麦金德的心脏地带与马汉的海权之间的对立重新表述为单一参数取值的问题；对时间价值进行定价后，当今的比率接近该阈值。历史上，该中心直到约 1750 年一直位于印度境内或附近，约 1820 年到达塔里木盆地，到 1950 年被拉向西至北海，此后已东返至乌拉尔，并在趋同情形下到 2100 年向波斯湾移动。",
+        "url": "https://www.nber.org/papers/w36105",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36141",
+        "title": "The H-1B Wage Gap and the Bonus Bias",
+        "title_cn": "H-1B 工资差距与奖金偏差",
+        "authors": [
+          "George J. Borjas"
+        ],
+        "abstract": "The salaries of newly hired H-1B workers are about 17 percent lower than the earnings of comparable natives. The estimate compares administrative data on base pay of H-1B workers with survey data on native earnings that typically include bonuses. It has been argued that much of the wage gap may reflect this difference in earnings concepts. This paper quantifies the bonus bias. I estimate the H-1B wage gap using the American Community Survey, the March CPS (ASEC), and the CPS Outgoing Rotation Groups (ORG), where the earnings measure does not explicitly include bonuses. Once well-known problems with the ORG earnings data are addressed (imputation, topcoding, and part-year work), the bonus bias is only about 3 percentage points, the same figure implied by comparing the ASEC and ORG earnings reported by the same native worker and by the bonus payments reported in the Survey of Income and Program Participation.",
+        "abstract_cn": "新雇佣的 H-1B 工作者的工资比可比的本地劳动者收入低约 17%。该估计将 H-1B 工作者基本工资的行政数据与通常包含奖金的本地人收入调查数据进行比较。有观点认为，工资差距中的很大一部分可能反映了这一收入概念上的差异。本文对奖金偏差进行了量化。我使用美国社区调查（American Community Survey）、3 月 CPS（ASEC）以及 CPS 轮换样本组（ORG）来估计 H-1B 工资差距，这些数据中的收入衡量指标并未明确包含奖金。在解决了 ORG 收入数据中众所周知的问题（插补、顶编码和部分年度工作）之后，奖金偏差仅约为 3 个百分点，这一数字与通过比较同一本地劳动者报告的 ASEC 和 ORG 收入、以及收入与项目参与调查（Survey of Income and Program Participation）中报告的奖金支付所隐含的数字相同。",
+        "url": "https://www.nber.org/papers/w36141",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36140",
+        "title": "The Labor Market Returns to College Grades",
+        "title_cn": "大学成绩的劳动力市场回报",
+        "authors": [
+          "Kennedy Johnston",
+          "Jonathan Meer"
+        ],
+        "abstract": "How strong is the association between college grades and early-career labor market outcomes? We link course-level grades for graduates of Texas public universities to earnings data and estimate a set of descriptive relationships. Higher GPAs are strongly associated with higher first-year earnings, with a rich set of observable characteristics attenuating the earnings shortfall at low GPA levels, but explaining little of the premium at high levels. The gaps are largest for men and engineering graduates.",
+        "abstract_cn": "大学成绩与职业生涯早期劳动力市场结果之间的关联有多强？我们将得克萨斯州公立大学毕业生的课程层面成绩与收入数据相匹配，并估计了一组描述性关系。较高的 GPA 与较高的第一年收入强烈相关；一组丰富的可观测特征削弱了低 GPA 水平下的收入缺口，但对高 GPA 水平下的溢价解释甚少。这一差距在男性毕业生和工程专业毕业生中最大。",
+        "url": "https://www.nber.org/papers/w36140",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36126",
+        "title": "Geographic Funding Risk and Market Power in Deposit Markets",
+        "title_cn": "地理融资风险与存款市场中的市场势力",
+        "authors": [
+          "Juan Martin Morelli",
+          "Matias Moretti",
+          "Venky Venkateswaran"
+        ],
+        "abstract": "We develop a spatial model to study how banks’ geographic footprints shape deposit pricing. In the model, deposit spreads reflect both markups and risk premia from undiversified geographic funding risk. We discipline the model with rich micro data and find sizable risk premia, especially in small counties, where banks are less diversified. Evidence from past mergers shows that the estimated responses of spreads to risk premia and markups line up well with the model’s predictions. Changes in banks’ geographic footprints since the 1990s have reduced risk premia, mostly in small counties, while markups have changed only modestly. The potential for further diversification gains remains large: acquisitions of local banks by large regional ones would lower risk premia by about half in the median county. Such acquisitions, however, would reduce lending in the targets’ counties, as acquirers reallocate part of the targets’ lending to their other markets.",
+        "abstract_cn": "我们构建一个空间模型，研究银行的地理覆盖范围如何影响存款定价。在该模型中，存款利差既反映加成，也反映未分散的地理融资风险所带来的风险溢价。我们利用丰富的微观数据对模型加以约束，发现风险溢价规模可观，尤其是在银行分散程度较低的小县。来自过去并购的证据表明，估计出的利差对风险溢价和加成的反应与模型预测高度吻合。自20世纪90年代以来，银行地理覆盖范围的变化降低了风险溢价，且主要发生在小县，而加成的变化幅度较小。进一步分散化收益的潜力仍然很大：大型区域性银行收购本地银行，将使中位县的风险溢价降低约一半。然而，此类收购会减少被收购银行所在县的贷款，因为收购方会将目标银行的部分贷款重新配置到其他市场。",
+        "url": "https://www.nber.org/papers/w36126",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36134",
+        "title": "Do Recreational Marijuana Laws Ignite Youth Vaping?",
+        "title_cn": "娱乐用大麻法律会引发青少年吸食电子烟吗？",
+        "authors": [
+          "Joaquin Arellanes",
+          "Anthony Chuo",
+          "Dhaval M. Dave",
+          "Joseph J. Sabia"
+        ],
+        "abstract": "Recreational marijuana laws (RMLs) legalize marijuana access for adults while adolescents remain prohibited from purchasing the product, raising an important question about how adult-use legalization affects underage consumers and related substance markets. Using 2015–2023 State Youth Risk Behavior Surveillance System data and a generalized difference-in-differences framework, we find no evidence that RMLs increase youth use of electronic nicotine delivery systems (ENDS). Instead, RML adoption is followed by lagged reductions in male nicotine vaping, concentrated in states and periods permitting retail marijuana sales. RMLs also reduce youth marijuana use and male dual marijuana-ENDS use. These findings fit prior evidence that marijuana and ENDS are economic complements: adult-use legalization reduces rather than increases marijuana consumption among youths. The pattern is also consistent with regulated adult markets reducing adolescents' effective marijuana access through changes in illicit supply and enforcement of minimum purchasing ages. More broadly, the findings demonstrate that legalization can generate cross-market effects among consumers excluded from the newly legal market.",
+        "abstract_cn": "娱乐性大麻法（RMLs）使成年人可以合法获取大麻，而青少年仍被禁止购买该产品，这引发了一个重要问题：成人使用合法化如何影响未成年消费者及相关物质市场。利用 2015–2023 年州青年风险行为监测系统数据和广义双重差分框架，我们发现没有证据表明 RMLs 会增加青少年对电子尼古丁递送系统（ENDS）的使用。相反，RML 采纳后会出现男性尼古丁电子烟使用的滞后下降，且集中在允许零售大麻销售的州和时期。RMLs 还减少青少年大麻使用以及男性对大麻和 ENDS 的双重使用。这些发现与既有证据一致，即大麻和 ENDS 是经济互补品：成人使用合法化减少而非增加青少年的大麻消费。这一模式也与受监管的成人市场通过非法供应变化和最低购买年龄执法降低青少年有效大麻可及性相一致。更广泛地说，这些发现表明，合法化可以在被排除在新合法市场之外的消费者中产生跨市场效应。",
+        "url": "https://www.nber.org/papers/w36134",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36115",
+        "title": "Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare",
+        "title_cn": "公共带薪休假与私人福利：关于挤出效应与福利的证据",
+        "authors": [
+          "Johanna Catherine Maclean",
+          "Stefan Pichler",
+          "Nicolas R. Ziebarth"
+        ],
+        "abstract": "The United States is one of the few high-income countries without a national paid leave program. Since 2017, ten U.S. states and the District of Columbia have enacted paid family and medical leave (PFML) programs, financed through payroll taxes. Do firms adjust their fringe benefits when such social insurance is introduced? We use restricted-use, representative firm-job-level data from the National Compensation Survey for 2009-2023 and estimate staggered difference-in-differences models that exploit the start of PFML benefits in D.C., Washington, Massachusetts, and Connecticut between 2020 and 2022. We find substantial crowd-out. The share of jobs with employer-provided paid family leave falls by 4.7 percentage points, or 30% of its pre-reform level of 15.6%. Paid personal leave and paid vacation decline by 7.3 and 4.0 percentage points, respectively. Medium-sized firms drive these effects. In contrast, we find little evidence that employers cut short- or long-term disability insurance, and no significant effects on wages, hours worked, or hours of paid leave. In a sufficient-statistics framework, we calibrate the risks of becoming a parent and of a severe health shock, as well as leave durations, with 2024 Current Population Survey and state administrative data. Public PFML provides expected benefits of $354 per worker-year, while crowd-out of private paid time off costs $154. PFML increases welfare as long as employees value a dollar of public benefits by at least $1.14. Without crowd-out, this threshold would be $0.70.",
+        "abstract_cn": "美国是少数没有全国性带薪休假项目的高收入国家之一。自2017年以来，美国已有十个州和哥伦比亚特区颁布了带薪家庭与医疗休假（PFML）项目，并通过工资税融资。当此类社会保险引入时，企业是否会调整其附加福利？我们使用2009—2023年国家薪酬调查（National Compensation Survey）中受限使用的、具有代表性的企业—岗位层面数据，并利用2020—2022年间哥伦比亚特区、华盛顿州、马萨诸塞州和康涅狄格州PFML待遇开始实施的时点，估计交错双重差分模型。我们发现存在显著挤出。提供雇主带薪家庭休假的岗位比例下降4.7个百分点，相当于改革前15.6%水平的30%。带薪事假和带薪休假分别下降7.3和4.0个百分点。中型企业驱动了这些效应。相比之下，我们几乎找不到证据表明雇主削减了短期或长期残疾保险，也未发现对工资、工作时长或带薪休假小时数有显著影响。在充分统计量框架中，我们使用2024年当前人口调查（Current Population Survey）和州行政数据，校准了成为父母和遭受严重健康冲击的风险以及休假持续时间。公共PFML每工人年提供354美元的预期待遇，而对私人带薪休假的挤出造成154美元成本。只要雇员对1美元公共待遇的估值至少为1.14美元，PFML就会提高福利。若没有挤出，这一门槛将为0.70美元。",
+        "url": "https://www.nber.org/papers/w36115",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36114",
+        "title": "How Do Venture Capitalists Make Decisions? Ten Years Later",
+        "title_cn": "风险投资家如何做出决策？十年之后",
+        "authors": [
+          "Paul Gompers",
+          "Will Gornall",
+          "Steven N. Kaplan",
+          "Ilya A. Strebulaev"
+        ],
+        "abstract": "We survey 1,234 institutional venture capitalists (VCs) at 1,076 firms in 2026 and compare their answers to those of the 885 institutional VCs at 681 firms we surveyed in 2016. Using the framework in Kaplan and Strömberg (2001), we examine how VCs’ practices in pre-investment screening, structuring investments, and post-investment monitoring and advising have changed. Of the 61 comparable outcomes examined across the two surveys, 30 changed significantly, with some VC practices changing substantially since 2016. VCs close deals faster, perform less due diligence, target smaller ownership stakes, are more founder-friendly on control rights but less flexible on redemption rights, and engage less in post-investment value-add. Most of these changes also occur within the firms that answered both surveys. At the same time, core findings from 2016 remain unchanged: VCs see the management team as more important than business-related characteristics, rate deal selection as the most important source of value, and rarely use discounted cash flow techniques. We also document VCs’ use of artificial intelligence, their views on AI startup valuations, and the importance of secondary exits.",
+        "abstract_cn": "我们调查了 2026 年来自 1,076 家公司的 1,234 名机构风险投资家（VCs），并将其回答与我们在 2016 年调查的 681 家公司中的 885 名机构风险投资家的回答进行比较。采用 Kaplan and Strömberg（2001）的框架，我们考察了 VC 在投资前筛选、投资结构设计以及投资后监督与咨询方面的做法如何变化。在两次调查所考察的 61 项可比结果指标中，有 30 项发生了显著变化，其中部分 VC 做法自 2016 年以来变化显著。VC 完成交易更快，尽职调查更少，目标持股比例更小，在控制权上对创始人更友好，但在赎回权上灵活性更低，且较少参与投资后增值活动。这些变化大多也出现在同时回答两次调查的公司中。与此同时，2016 年的核心发现仍未改变：VC 认为管理团队比业务相关特征更重要，将交易选择视为最重要的价值来源，且很少使用贴现现金流方法。我们还记录了 VC 对人工智能的使用、他们对 AI 初创企业估值的看法，以及二级退出的重要性。",
+        "url": "https://www.nber.org/papers/w36114",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36119",
+        "title": "Structural Transformation of Land and the Carbon Balance",
+        "title_cn": "土地的结构转型与碳平衡",
+        "authors": [
+          "Nicolas Coeurdacier",
+          "Cécile Gaubert",
+          "Emeric Henry"
+        ],
+        "abstract": "Structural transformation reallocates not only labor but also land, across agriculture, cities, and forests. This reshapes the carbon balance of the economy. We develop a quantitative spatial model in which agriculture, cities, and forestry compete for land, and calibrate it to newly assembled data for France covering 1950–2020 and approximately 1,500 regions. In the model, higher agricultural productivity raises a location's farmland in the cross-section, but lowers it economy-wide once prices adjust. As agricultural productivity increases in the aggregate, land leaves farming, forests expand in rural areas, and cities sprawl. The quantification reveals that on its own, this structural change would have reallocated even more land out of agriculture, but agricultural subsidies, tilted toward less productive regions, hold some of it back. The carbon implications are ambiguous as reforestation stores carbon while sprawling cities emit more. In our empirical setting the latter dominates, making the reallocation of land that followed structural change a net source of emissions.",
+        "abstract_cn": "结构转型不仅重新配置劳动力，也重新配置土地，涉及农业、城市和森林之间。这重塑了经济的碳平衡。我们构建一个定量空间模型，其中农业、城市和林业竞争土地，并用新汇编的法国 1950—2020 年、约 1,500 个地区的数据进行校准。在模型中，更高的农业生产力在横截面上提高一个地区的农田面积，但一旦价格调整，在经济范围内会降低农田。随着总体农业生产力提高，土地退出农业，农村地区森林扩张，城市蔓延。量化结果显示，单就这一结构变化本身而言，它本会使更多土地退出农业，但偏向低生产率地区的农业补贴抑制了其中一部分。碳影响方向并不明确：重新造林储存碳，而蔓延的城市排放更多。在我们的实证设定中，后者占主导，使得结构变化之后的土地重新配置成为净排放源。",
+        "url": "https://www.nber.org/papers/w36119",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36138",
+        "title": "Unconditional Transfers, Food Security, and Newborn Health",
+        "title_cn": "无条件转移支付、粮食安全与新生儿健康",
+        "authors": [
+          "Pablo Blanchard",
+          "Noemí Katzkowicz",
+          "Victor Lavy"
+        ],
+        "abstract": "This paper assesses the impact of an unconditional, restricted-use transfer program implemented in Uruguay on newborn health outcomes. We estimate the effect on birth weight and the incidence of low birth weight among women whose household was enrolled in the program at conception or at birth. For identification, we exploit program assignment based on a discontinuous function of a poverty score. We find that the program increased birth weight by approximately 110 grams and reduced the incidence of low birth weight by around 5 percentage points. We also examine potential mechanisms behind these effects and find that they are accompanied by a large, persistent reduction in household food insecurity, consistent with a nutrition channel; evidence of increased prenatal care is weaker, and we find no detectable effect on fertility.",
+        "abstract_cn": "本文评估乌拉圭实施的一项无条件、限定用途的转移支付项目对新生儿健康结局的影响。我们估计了该项目对在受孕时或分娩时其家庭已加入该项目的女性的出生体重及低出生体重发生率的影响。在识别上，我们利用基于贫困评分的不连续函数进行项目分配这一特征。研究发现，该项目使出生体重增加约 110 克，并使低出生体重发生率降低约 5 个百分点。我们还考察了这些效应背后的潜在机制，发现其伴随着家庭食物不安全的大幅、持续性下降，这与营养渠道相一致；产前保健增加的证据较弱，且未发现对生育率有可检测的影响。",
+        "url": "https://www.nber.org/papers/w36138",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36116",
+        "title": "Human Capital Circulation among Israelis: Evidence from LinkedIn",
+        "title_cn": "以色列人的人力资本流动：来自 LinkedIn 的证据",
+        "authors": [
+          "Itai Ater",
+          "Paul Gompers",
+          "Zak Hirsch",
+          "Jonah Weiniger"
+        ],
+        "abstract": "As skilled emigration from Israel rises, we examine how Israelis’ attachments to Israel changed from 2015 to 2024. Using LinkedIn employment and education histories for about 1.16 million Israeli-classified profiles, we track new work and study starts in Israel and abroad. Among Israelis active abroad, the annual share beginning new work or study in Israel fell from 5.2% in 2022 to 2.5% in 2024, even as this population grew. The same decline is also evident among high-tech workers, STEM graduates, and IDF Unit 8200 alumni. New starts abroad fell less sharply, increasing the net outflow of activity starts. These patterns indicate a rebalancing of Israelis’ ties away from Israel, weakening the route through which experience gained abroad can benefit the country.",
+        "abstract_cn": "随着以色列高技能人才移民外流加剧，本文考察2015年至2024年间以色列人对以色列的联系如何变化。我们利用约116万个被归类为以色列的领英档案中的就业与教育经历，追踪在以色列和国外新开始的工作与学习。在活跃于国外的以色列人中，每年开始在以色列从事新工作或学习的人数占比从2022年的5.2%降至2024年的2.5%，尽管这一人群规模有所增长。在高科技从业者、STEM毕业生和IDF 8200部队校友中，同样的下降也很明显。国外新开始的数量下降幅度较小，从而增加了工作与学习活动开始的净流出。这些模式表明，以色列人的联系正在向远离以色列的方向再平衡，削弱了在国外获得的经验回馈并惠及该国的渠道。",
+        "url": "https://www.nber.org/papers/w36116",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36145",
+        "title": "Homeownership and the Cost of Living",
+        "title_cn": "住房自有与生活成本",
+        "authors": [
+          "Gabriel Chodorow-Reich",
+          "Edward L. Glaeser",
+          "Xavier Jaravel",
+          "Avi Lipton"
+        ],
+        "abstract": "How should price indices treat durable goods like housing, which are debt-financed, held for years, and resold? The U.S. Consumer Price Index equates owner costs with rental costs, which is correct if households are always indifferent between owning and renting. The substantial divergence of rents and one-period user cost of owner-occupied housing challenges that assumption. In this paper, we derive price indexes for shelter allowing for heterogeneous preferences and transaction costs, which can rationalize that divergence. Our preferred index first calculates the shift in the value function associated with changing housing market conditions, and then allocates that shift over time based on the time path of changes in non-durable consumption. We provide a tractable first-order approximation using a dynamic version of Shephard’s Lemma. To implement our approach, we calibrate a dynamic model of tenure choice using results from a custom survey and other empirical moments. Our shelter index rises nearly eight percentage points more than the official measure over the 2020-2025 period.",
+        "abstract_cn": "价格指数应如何处理像住房这样的耐用品？这类商品通过债务融资、持有多年并转售。美国消费者价格指数将自有住房成本等同于租金成本；若家庭在自有与租赁之间始终无差异，这一处理是正确的。租金与自住住房单期使用者成本之间的显著背离，对这一假设构成了挑战。本文推导允许异质性偏好和交易成本的住房价格指数，从而为这种背离提供合理解释。我们偏好的指数首先计算与住房市场条件变化相关的价值函数变动，然后根据非耐用品消费变化的时间路径，将该变动随时间分配。我们利用 Shephard 引理的动态版本，提供了一个易处理的一阶近似。为实施该方法，我们利用一项定制调查的结果和其他经验矩，校准了一个住房租买选择的动态模型。在 2020—2025 年期间，我们构建的住房价格指数比官方指标高出近 8 个百分点。",
+        "url": "https://www.nber.org/papers/w36145",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36135",
+        "title": "Him Too? Analyzing the Effects of Epstein Connections",
+        "title_cn": "“他也是吗？”——爱泼斯坦关联的影响分析",
+        "authors": [
+          "Marina Gertsberg",
+          "Michaela Pagel",
+          "Ekaterina Volkova"
+        ],
+        "abstract": "Who benefits from elite connections? We use the Epstein Files to reconstruct contacts between Jeffrey Epstein and directors of U.S. public companies. Firms with connected directors experience more misconduct incidents. Misconduct rises after a director's first contact, within firms and within directors, especially when emails indicate closer ties. When the connections became public in January 2026, investors penalized firms covered in the news. We find no benefits to firms or professional gains for directors. Instead, directors obtained non-pecuniary benefits such as hospitality, status, and prestigious non-profit positions. Elite connections thus appear to serve directors' private interests at their firms' expense.",
+        "abstract_cn": "谁从精英关系中受益？我们利用爱泼斯坦文件重构了杰弗里·爱泼斯坦与美国上市公司董事之间的联系。拥有此类关联董事的企业经历了更多不当行为事件。在首次接触之后，不当行为有所上升；这一结果在企业内部和董事个人层面均成立，且在邮件显示关系更紧密时尤为明显。当这些关系于 2026 年 1 月公开后，投资者惩罚了新闻报道中涉及的企业。我们发现企业并未获益，董事也未获得职业收益。相反，董事获得了款待、地位以及有声望的非营利组织职位等非货币利益。因此，精英关系似乎是以企业利益为代价服务于董事的私人利益。",
+        "url": "https://www.nber.org/papers/w36135",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36146",
+        "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+        "title_cn": "面向教师的生成式人工智能的影响：来自全国 K-12 的证据",
+        "authors": [
+          "Christopher Campos",
+          "Eric Chyn",
+          "Ryan Lee",
+          "John Singleton"
+        ],
+        "abstract": "Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing AI platforms on student achievement. Using newly collected procurement records linked to school-level achievement, we estimate impacts relying on variation in adoption timing in a staggered difference-indifferences framework. We find that district adoption increases achievement in both mathematics and English language arts, with gains reaching 0.066 standard deviations two years after adoption. The gains are largest in middle schools, where the estimated effect is 0.136 standard deviations after two years. An original survey of principals reveals greater teacher AI use in adopting districts, and administrative data from a leading teacher-facing platform show sharp increases in teacher activity following adoption. To explore mechanisms driving achievement gains, our analysis of the survey and platform records reveals two main findings. First, principals in adopting districts report more differentiated or small-group instruction, while the platform records show that teachers frequently use AI to tailor instructional materials to particular student needs. Second, adopting districts also report greater availability of AI-related training and professional development. In line with this finding, schools reporting more differentiation and stronger professional development tend to have larger achievement gains. Importantly, the achievement impacts we document are large relative to annual platform license costs, which are typically only a few dollars per student. More broadly, our findings demonstrate that generative AI can improve student learning by supporting teachers, even as concerns about the consequences of student-facing AI have prompted growing restrictions on its use in schools.",
+        "abstract_cn": "生成式人工智能（AI）正在迅速重塑学校和各类教育市场，但其对学生学习的影响仍不确定。我们首次提供了全国性证据，考察学区采用面向教师的人工智能平台对学生学业成绩的影响。我们利用新收集的采购记录，并将其与学校层面的成绩数据相匹配，在交错双重差分框架下依赖采用时点的差异进行估计。我们发现，学区采用这些平台提高了数学和英语语言艺术的成绩，采用两年后收益达到 0.066 个标准差。收益在初中最大，估计效应在两年后为 0.136 个标准差。一项针对校长的原创调查显示，采用学区的教师使用 AI 更多；来自一家领先的面向教师平台的行政数据则显示，采用后教师活动量急剧增加。为探究推动成绩提升的机制，我们对调查和平台记录的分析揭示了两项主要发现。第一，采用学区的校长报告了更多差异化教学或小组教学，而平台记录显示教师经常使用 AI 根据特定学生需求定制教学材料。第二，采用学区还报告了更多 AI 相关培训和专业发展资源。与这一发现一致，报告更多差异化教学和更强专业发展的学校往往取得更大的成绩提升。重要的是，我们记录的学业成绩影响相对于年度平台许可成本而言很大，而后者通常每名学生仅几美元。更广泛地说，我们的发现表明，生成式人工智能可以通过支持教师来改善学生学习，尽管对面向学生的人工智能后果的担忧已促使学校对其使用施加越来越多的限制。",
+        "url": "https://www.nber.org/papers/w36146",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36111",
+        "title": "Optimal Dose Stretching Under Vaccine Supply Constraints",
+        "title_cn": "疫苗供应约束下的最优剂量拉伸（dose stretching）",
+        "authors": [
+          "Michael Kremer",
+          "Christopher M. Snyder",
+          "Witold Więcek"
+        ],
+        "abstract": "The urgency to quell an epidemic by vaccinating a large population as quickly as possible can lead to shortages, which can be alleviated with fractional doses. Using a tractable model capturing the essence of more complex epidemiological studies, we show how the optimal dose varies with the scarcity of supplies, shape of the dose-response function, and extent of side effects and other vaccination costs. Quantitative results from a dynamic epidemiological model, allowing mortality and disease transmission to vary by age, calibrated to Covid-19 parameters, suggests fractional dosing can reduce mortality under full doses by as much as 28%.",
+        "abstract_cn": "为尽快遏制疫情而给大量人口接种疫苗的紧迫性可能导致疫苗短缺，而分剂量接种可以缓解这种短缺。我们使用一个刻画更复杂流行病学研究核心特征的易处理模型，说明最优剂量如何随供应稀缺程度、剂量-反应函数形状以及副作用程度和其他接种成本而变化。基于一个允许死亡率和疾病传播随年龄变化、并以 Covid-19 参数校准的动态流行病学模型，定量结果表明，与全剂量接种相比，分剂量接种最多可将死亡率降低 28%。",
+        "url": "https://www.nber.org/papers/w36111",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36130",
+        "title": "Majority Voting with Multidimensional Single-Crossing Preferences",
+        "title_cn": "多维单交叉偏好下的多数投票",
+        "authors": [
+          "Joshua S. Gans"
+        ],
+        "abstract": "With one characteristic, single-crossing preferences make the median voter decisive. With several, majorities can cycle even with single-crossing in each. A supermajority protects a type’s ideal policy exactly when the voters weakly below that type in every characteristic, and those weakly above, can each block a challenge. In two dimensions, a supermajority guarantees a stable policy exactly when it protects some type, not necessarily the median. Under independence, the supermajority that guarantees stability on every finite menu also guarantees a stable policy that rises with the electorate. Below it, an arbitrarily small upward shift in one characteristic can lower the only stable policy. This supermajority is three-quarters with two characteristics and approaches unanimity exponentially fast with more. Under positive association, two-step amendments restore three-quarters in any dimension. For each step limit and menu two, we find two clear quotas that differ only if the extreme policies can challenge each other.",
+        "abstract_cn": "在一个特征下，单交叉偏好使中位选民起决定作用。在多个特征下，即便每个特征上都满足单交叉性，多数循环仍可能出现。一个超级多数恰好在该类型在每个特征上都弱低于它的选民，以及弱高于它的选民，各自都能阻止挑战时，保护该类型的理想政策。在二维情形下，一个超级多数恰好在其保护某一类型（不一定是中位类型）时保证存在稳定政策。在独立性下，能够在每个有限菜单上保证稳定性的超级多数，也能保证存在一个随选民整体上升的稳定政策。低于这一超级多数时，某一特征上任意小的上移都可能降低唯一的稳定政策。该超级多数在两个特征时为四分之三，并随特征数增加以指数速度趋近一致同意。在正相关条件下，两步修正在任何维度都能恢复四分之三。对于每个步数上限和包含两个政策的菜单，我们找到两个明确的票数门槛，它们只有在极端政策能够相互挑战时才会不同。",
+        "url": "https://www.nber.org/papers/w36130",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36122",
+        "title": "Aggregating the Effect of Bank Credit Supply Shocks on Firms",
+        "title_cn": "加总银行信贷供给冲击对企业的影响",
+        "authors": [
+          "Juan Herreño"
+        ],
+        "abstract": "A body of compelling evidence shows that reductions in bank credit supply to corporate customers lead to declines in employment and credit at affected firms. I characterize the aggregate implications of these cross-sectional effects. I aggregate these effects using a model that connects firm-level, regional, and aggregate responses. The model explicitly incorporates the key general equilibrium effects that cross-sectional regressions difference out. Cross-sectional employment and credit elasticities are informative but insufficient to identify aggregate effects of credit supply shocks. Regional and spillover estimates discipline the strength of general equilibrium effects. These pieces of evidence put together imply that the macroeconomic elasticity of output to bank lending supply is large.",
+        "abstract_cn": "大量有力证据表明，银行对企业客户的信贷供给减少会导致受影响企业的就业和信贷下降。本文刻画这些横截面效应的总量含义。我将这些效应加总，所用模型将企业层面、地区层面和总量层面的反应联系起来。该模型明确纳入了横截面回归通过差分消除的关键一般均衡效应。横截面就业弹性和信贷弹性具有信息价值，但不足以识别信贷供给冲击的总量效应。地区层面估计和溢出估计约束了一般均衡效应的强度。综合这些证据意味着，产出对银行信贷供给的宏观经济弹性很大。",
+        "url": "https://www.nber.org/papers/w36122",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      },
+      {
+        "id": "w36123",
+        "title": "In Heels and Backwards: The Economic Cost of Women Doing More for Less",
+        "title_cn": "穿高跟鞋后退：女性付出更多却获得更少的经济成本",
+        "authors": [
+          "David Autor",
+          "Simen Markussen",
+          "Martin Nybom",
+          "Pascual Restrepo",
+          "Knut Røed",
+          "Anna M. Salomons"
+        ],
+        "abstract": "Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected where barriers are low. Instead, Norwegian and Swedish data on cognitive ability, measured from male relatives' military conscription tests, show that women in 1970 were cognitively overqualified across most jobs, exceeding men in the same occupations by $0.21σ in Norway and $0.18σ in Sweden, a gap that had vanished by 2020. We argue this overqualification reflects gender barriers that were highest in the most cognitively demanding occupations, creating a downward ability cascade: women deterred from top occupations were displaced into lower-ranked ones. Consistent with this, we estimate that pay and non-pay barriers were larger at the top and declined markedly by 2020, with non-pay barriers at least as large as pay barriers. Falling barriers redistributed earnings sharply: high-ability women gained substantially; high-ability men faced intensified competition; and low-ability men benefited from diminished competition with misallocated women. Aggregate output gains were modest because the cascade was local: as barriers fell, women moved a few rungs up the occupational ladder rather than across distant occupations. Barriers were thus far costlier to the women who faced them than to the economy as a whole.",
+        "abstract_cn": "关于性别错配的经典模型预测，女性在壁垒较高的职业中会被正向选择，而在壁垒较低的职业中会被负向选择。然而，挪威和瑞典基于男性亲属征兵测试所测得的认知能力数据显示，1970 年女性在大多数工作中都存在认知能力过度胜任，其认知能力比同一职业中的男性在挪威高 $0.21σ$、在瑞典高 $0.18σ$，而这一差距到 2020 年已经消失。我们认为，这种过度胜任反映的是性别壁垒在认知要求最高的职业中最高，从而形成了能力向下级联：被阻止进入顶尖职业的女性被挤入排名较低的职业。与此一致，我们估计薪酬壁垒与非薪酬壁垒在职业顶端更大，并在 2020 年前显著下降，且非薪酬壁垒至少与薪酬壁垒同样大。壁垒下降显著地重新分配了收入：高能力女性获益明显；高能力男性面临更激烈的竞争；低能力男性则因与错配女性的竞争减弱而受益。总量产出收益有限，因为这种级联是局部性的：随着壁垒下降，女性在职业阶梯上向上移动了几个层级，而不是跨越到相距较远的职业。因此，这些壁垒对面临壁垒的女性造成的成本远高于对整个经济造成的成本。",
+        "url": "https://www.nber.org/papers/w36123",
+        "public_date": "2026-12-14",
+        "translation_status": {
+          "title": "success",
+          "abstract": "success"
+        },
+        "translation_error": null,
+        "translation_prompt_version": "econ-zh-v7-f0ad525007",
+        "fetched_at": "2026-12-14T21:25:22Z"
+      }
+    ]
+  },
+  {
     "batch_date": "2026-12-07",
     "last_updated": "2026-12-07T23:56:08Z",
     "paper_count": 25,

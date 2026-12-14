@@ -1,7 +1,7 @@
 # Translation Audit
 
-- Generated at: `2026-12-07T23:56:08Z`
-- Paper count: `25`
+- Generated at: `2026-12-14T21:25:22Z`
+- Paper count: `37`
 - Glossary version: `econ-zh-v7-f0ad525007`
 - Suspect translation hits: `0`
 - Preferred-term misses: `0`
@@ -35,23 +35,43 @@ No structural translation quality warnings were found.
 
 | Fragment | Papers |
 | --- | --- |
-| Mincer | w36094, w36101 |
-| Competition Bureau | w36092 |
-| CPS | w36101 |
-| Employment and Wages | w36093 |
-| FAST | w36109 |
-| Firearm Assault Shoot | w36109 |
-| HCEF | w36101 |
-| HCV | w36097 |
-| K-12 | w36095 |
-| Master Equation | w36091 |
-| Mirrlees | w36090 |
-| Occupational Employment and | w36093 |
-| PAYG | w36100 |
-| Quarterly Census | w36093 |
-| Team | w36109 |
-| VAMs | w36107 |
-| Wage Statistics | w36093 |
+| ACS | w36118 |
+| AFQT | w36128 |
+| Amazon | w36129 |
+| American Community Survey | w36141 |
+| ASEC | w36141 |
+| Census | w36118 |
+| CPS | w36141 |
+| Current Population Survey | w36115 |
+| dose stretching | w36111 |
+| doula | w36142 |
+| DPE | w36120 |
+| EEG | w36113 |
+| elicits | w36124 |
+| ENDS | w36134 |
+| fVAR | w36131 |
+| GPA | w36140 |
+| H-1B | w36141 |
+| Income and Program | w36141 |
+| K-12 | w36146 |
+| Kaplan and | w36114 |
+| LEHD | w36118 |
+| LinkedIn | w36116 |
+| MVPF | w36128 |
+| National Compensation Survey | w36115 |
+| National Provider Identifiers | w36142 |
+| NET | w36136 |
+| ORG | w36141 |
+| Participation | w36141 |
+| PFML | w36115 |
+| RML | w36134 |
+| RMLs | w36134 |
+| Shephard | w36145 |
+| SIAB | w36131 |
+| Survey | w36141 |
+| VAR | w36131 |
+| VCs | w36114 |
+| WFH | w36132 |
 
 ## Maintenance Notes
 
